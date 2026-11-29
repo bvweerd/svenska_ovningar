@@ -92,8 +92,10 @@ Elke nieuwe oefening, oefenvorm of functie past in deze lijn. Wat meetbaar is, c
      (`kind: situatie`, minstens 4 vragen): een situatie in het Nederlands, de leerling zegt het in het
      Zweeds; meer goede antwoorden toestaan;
    - *vloeiendheid*: de vloeiendheidsronde (snelle ronde met alleen al gekende stof) en de snelle rondes.
-2. **Ophalen, spreiden en afwisselen**: elke nagekeken vraag komt in de dagelijkse herhaling; nieuwe
-   oefenvormen gebruiken de Leitner-dozen, niet hun eigen geheugen.
+2. **Ophalen, spreiden en afwisselen**: elke nagekeken vraag of elk woord komt in de dagelijkse herhaling
+   (de vragen over één woord delen één kaart); nieuwe oefenvormen gebruiken de Leitner-dozen, niet hun eigen
+   geheugen. De herhaling moet bij te houden zijn: ruime wachttijden, een fout kost twee dozen, vroeg
+   ophalen telt niet, en het dagdoel is wat klaarstaat (hooguit 60), zonder achterstand te tonen.
 3. **Feedback in lagen**: tip (foutregel of diagnose) → regel met link naar de uitleg → antwoord. Bij een
    nieuwe vraag horen foutregels voor de te verwachten fouten.
 4. **De app kijkt na**: geen zelfbeoordeling; wat niet na te kijken is, is oefenen zonder oordeel.
@@ -134,7 +136,7 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 - **Opbouw**: A-site H0–H12 en B-site H13–H30 (Vite, vanilla JS, YAML, PWA, GitHub Pages); nakijker met
   foutanalyse, oplopende hulp en `retry`-regels; dagelijkse herhaling (Leitner), toetsen, flitskaarten (nagekeken),
   snelle rondes, werkwoordtrainer, hand-outs, prestaties, statistieken, pagina Verantwoording.
-- **Didactiek**: kan-doen-uitspraken (afgevinkt bij 80% in doos 3+), vaste volgorde en moeilijkheidslijn met
+- **Didactiek**: kan-doen-uitspraken (afgevinkt bij 80% in doos 4+), vaste volgorde en moeilijkheidslijn met
   rapporten (`difficulty-report`, `content-report`, beide op 0), keuzeoefeningen met „Waarom?”, geleid schrijven,
   doeltaken, 4 makkelijke teksten en „Wat zeg je?” per hoofdstuk, luisterdialogen, Zweeds → Zweeds, ontdek de
   regel, woorden en onderwerpen komen terug in latere herhalingen, instaptoets, woordaccent.
@@ -144,6 +146,8 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 - **Antwoordzinnen A2**: 50 lange zinsbouw- en omvormvragen in H10–H12.
 - **Hints A** (H0–H12): de regel of denkstap in plaats van beginletters; `hint` op de grammaticakaart, `help` op
   oefening of vraag; `npm test` controleert dat een hint het antwoord niet bevat.
+- **Herhaling bij te houden**: één kaart per woord, wachttijden 1–365 dagen, fout = twee dozen terug, dagdoel
+  ≤ 60; oude voortgang omgezet en achterstand gespreid (`migrateSrs`).
 - **Browsers tellen**: één anoniem event per browser (`nieuw/<jjjj-mm>`, `nieuw/al-bezig`), in `npm run stats`.
 - **Techniek**: code in lagen met register van vraagtypen (`ARCHITECTURE.md`), store, rooktest in de browser,
   UI-tests (dekking ±85%), spellingtest (hunspell); voortgang samenvoegen en synchroniseren via de Worker en
