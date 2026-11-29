@@ -145,7 +145,7 @@ sections:
           - { id: m5u7, type: translate, prompt: "Deze zomer gaan we naar Gotland.", answers: ["I sommar ska vi [åka ]till Gotland.", "I sommar åker vi till Gotland.", "Vi {ska åka|ska|åker} till Gotland i sommar."], feedback: [{ contains: "i somras", tip: "i somras is afgelopen zomer. Voor deze (komende) zomer: i sommar." }] }
           - { id: ajdd, type: translate, prompt: "Over twee weken begint de cursus.", answers: ["Om två veckor börjar kursen.", "Kursen börjar om två veckor."], feedback: [{ contains: "i två veckor", tip: "Over een tijd (toekomst) = om." }, { contains: "veckor kursen börjar", tip: "Na de tijdsbepaling vooraan komt eerst het werkwoord." }] }
           - { id: wur3, type: translate, prompt: "Een week geleden was ik in Uppsala.", answers: ["För en vecka {sedan|sen} var jag i Uppsala.", "Jag var i Uppsala för en vecka {sedan|sen}."], feedback: [{ contains: ["sedan jag var", "sen jag var"], tip: "Na de tijdsbepaling vooraan komt eerst het werkwoord." }] }
-          - { id: bnr7, type: translate, prompt: "We hebben twee uur gewacht.", answers: ["Vi har väntat [i ]två timmar.", "Vi väntade [i ]två timmar."], feedback: [{ contains: "på två timmar", tip: "Een duur zonder ontkenning: i två timmar (of zonder voorzetsel)." }] }
+          - { id: bnr7, type: translate, prompt: "We hebben twee uur gewacht.", answers: ["Vi har väntat [i ]två timmar.", "Vi väntade [i ]två timmar."], feedback: [{ contains: "på två timmar", tip: "Een duur zonder ontkenning: *två timmar* of *i två timmar*, niet *på*." }] }
 
       - id: tidsprep-kiezen-maken
         title: Over, geleden of lang? Kies en vertaal
@@ -168,7 +168,7 @@ sections:
             type: steps
             steps:
               - { type: mc, prompt: "We wonen hier al twee jaar. Welke uitdrukking?", options: ["om", "för … sedan", "i", "på"], answer: 2, shuffle: false, tip: "Hoe lang iets al duurt: i." }
-              - { type: translate, prompt: "Vertaal: We wonen hier al twee jaar.", answers: ["Vi har bott här [i ]två år."], feedback: [{ contains: "på två år", tip: "(Al) twee jaar lang: i två år." }, { contains: "Vi bor här", tip: "Het loopt tot nu door: perfekt, Vi har bott." }] }
+              - { type: translate, prompt: "Vertaal: We wonen hier al twee jaar.", answers: ["Vi har bott här [i ]två år."], feedback: [{ contains: "på två år", tip: "(Al) twee jaar lang: *två år* of *i två år*, niet *på*." }, { contains: "Vi bor här", tip: "Het loopt tot nu door: perfekt, Vi har bott." }] }
           - id: ecmc
             type: steps
             steps:
@@ -193,7 +193,7 @@ sections:
             type: steps
             steps:
               - { type: mc, prompt: "Wilma las een uur lang. Welke uitdrukking?", options: ["om", "för … sedan", "i", "på"], answer: 2, shuffle: false, tip: "Hoe lang iets duurde: i." }
-              - { type: translate, prompt: "Vertaal: Wilma las een uur lang.", answers: ["Wilma läste [i ]en timme."], feedback: [{ contains: "på en timme", tip: "Hoe lang ze las: i en timme. På en timme = binnen een uur." }] }
+              - { type: translate, prompt: "Vertaal: Wilma las een uur lang.", answers: ["Wilma läste [i ]en timme."], feedback: [{ contains: "på en timme", tip: "Hoe lang ze las: *en timme* of *i en timme*. *På en timme* = binnen een uur." }] }
           - id: yqxk
             type: steps
             steps:
