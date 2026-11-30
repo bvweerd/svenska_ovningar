@@ -801,7 +801,7 @@ vocab:
   - { sv: "att sticka", nl: "breien", ex: "Jag **stickar** vantar till hela familjen.", exNl: "Ik brei wanten voor de hele familie." }
   - { sv: "att pynta", nl: "versieren", ex: "Vi **pyntar** huset till jul.", exNl: "We versieren het huis voor kerst." }
   - { sv: "att tända", nl: "aansteken", ex: "Vi **tänder** ett ljus varje söndag i advent.", exNl: "In de advent steken we elke zondag een kaars aan." }
-  - { sv: "vacker", nl: "mooi", ex: "Granen är så **vacker**!", exNl: "De kerstboom is zo mooi!" }
+  - { sv: "vacker", nl: "mooi", ex: "Granen är så **{vacker|fin}**!", exNl: "De kerstboom is zo mooi!" }
   - { sv: "ny", nl: "nieuw", ex: "Snart börjar ett **nytt** år.", exNl: "Binnenkort begint een nieuw jaar." }
   - { sv: "gammal", nl: "oud", ex: "Vi bor i ett **gammalt** hus.", exNl: "We wonen in een oud huis." }
   - { sv: "liten", nl: "klein", ex: "I år har vi en **liten** gran.", exNl: "Dit jaar hebben we een kleine kerstboom." }
@@ -838,11 +838,11 @@ vocab:
   - { sv: "att tacka", nl: "bedanken", ex: "Vi **tackar** för maten.", exNl: "We bedanken voor het eten." }
   - { sv: "God jul!", nl: "Vrolijk kerstfeest!", ex: "**God jul** och gott nytt år!", exNl: "Vrolijk kerstfeest en een gelukkig nieuwjaar!" }
   - { sv: "Gott nytt år!", nl: "Gelukkig nieuwjaar!", ex: "**Gott nytt år**, allihop!", exNl: "Gelukkig nieuwjaar, allemaal!" }
-  - { sv: "fin", nl: "fijn, mooi, netjes", ex: "Vilken **fin** gran ni har!", exNl: "Wat hebben jullie een mooie kerstboom!" }
+  - { sv: "fin", nl: "fijn, mooi, netjes", ex: "Vilken **{fin|vacker}** gran ni har!", exNl: "Wat hebben jullie een mooie kerstboom!" }
   - { sv: "härlig", nl: "heerlijk", ex: "Vilken **härlig** dag!", exNl: "Wat een heerlijke dag!" }
   - { sv: "lång", nl: "lang", ex: "I december är nätterna **längre** än dagarna.", exNl: "In december zijn de nachten langer dan de dagen." }
   - { sv: "tung", nl: "zwaar", ex: "Paketet är ganska **tungt**.", exNl: "Het pakje is vrij zwaar." }
-  - { sv: "lätt", nl: "makkelijk, licht (van gewicht)", ex: "Det är **lätt** att baka pepparkakor.", exNl: "Het is makkelijk om gemberkoekjes te bakken." }
+  - { sv: "lätt", nl: "makkelijk, licht (van gewicht)", ex: "Det är **{lätt|enkelt}** att baka pepparkakor.", exNl: "Het is makkelijk om gemberkoekjes te bakken." }
   - { sv: "en julgran", nl: "een kerstboom", alt: ["en gran"], def: "julgranen", pl: "julgranar", plDef: "julgranarna", ex: "**{Julgranen|Granen}** står i vardagsrummet.", exNl: "De kerstboom staat in de woonkamer." }
   - { sv: "en kula", nl: "een (kerst)bal, een bolletje", def: "kulan", pl: "kulor", plDef: "kulorna", ex: "Vi hänger röda **kulor** i granen.", exNl: "We hangen rode ballen in de boom." }
   - { sv: "en ljusstake", nl: "een kandelaar", def: "ljusstaken", pl: "ljusstakar", plDef: "ljusstakarna", ex: "I fönstret står en **ljusstake** med sju ljus.", exNl: "In het raam staat een kandelaar met zeven kaarsen." }
@@ -876,11 +876,11 @@ vocab:
   - { sv: "rädd", nl: "bang (rädd för = bang voor)", ex: "Jag är **rädd** för ormar.", exNl: "Ik ben bang voor slangen." }
   - { sv: "stolt", nl: "trots", ex: "Hon är **stolt** över sitt nya jobb.", exNl: "Ze is trots op haar nieuwe baan." }
   - { sv: "nöjd", nl: "tevreden", ex: "Är du **nöjd** med din nya cykel?", exNl: "Ben je tevreden met je nieuwe fiets?" }
-  - { sv: "elak", nl: "gemeen", ex: "Var inte **elak** mot din lillebror!", exNl: "Doe niet gemeen tegen je broertje!" }
+  - { sv: "elak", nl: "gemeen", ex: "Var inte **{elak|dum}** mot din lillebror!", exNl: "Doe niet gemeen tegen je broertje!" }
   - { sv: "fattig", nl: "arm", ex: "För länge sedan var många familjer **fattiga**.", exNl: "Lang geleden waren veel gezinnen arm." }
   - { sv: "rik", nl: "rijk", ex: "Hon blev **rik** på sitt företag.", exNl: "Ze werd rijk met haar bedrijf." }
   - { sv: "konstig", nl: "raar, vreemd", ex: "Glöggen smakar **konstigt**.", exNl: "De glühwein smaakt raar." }
-  - { sv: "underbar", nl: "geweldig, prachtig", ex: "Maten var **underbar**.", exNl: "Het eten was geweldig." }
+  - { sv: "underbar", nl: "geweldig, prachtig", ex: "Maten var **{underbar|fantastisk}**.", exNl: "Het eten was geweldig." }
   - { sv: "perfekt", nl: "perfect", ex: "Tröjan passar **perfekt**.", exNl: "De trui past perfect." }
   - { sv: "vanlig", nl: "gewoon, normaal, vaak voorkomend", ex: "Det är **vanligt** att äta skinka på julafton.", exNl: "Het is gebruikelijk om op kerstavond ham te eten." }
   - { sv: "hel", nl: "heel (compleet)", ex: "Vi var hemma **hela** julen.", exNl: "We waren de hele kerst thuis." }

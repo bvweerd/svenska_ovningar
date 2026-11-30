@@ -704,8 +704,8 @@ vocab:
   - { sv: "ett radhus", nl: "een rijtjeshuis", def: "radhuset", pl: "radhus", ex: "Vi har köpt ett **radhus**.", exNl: "We hebben een rijtjeshuis gekocht." }
   - { sv: "att tvätta", nl: "wassen (kleren, handen)", ex: "Jag **tvättar** kläder på söndagar.", exNl: "Op zondag was ik kleren." }
   - { sv: "att dammsuga", nl: "stofzuigen", ex: "Han **dammsuger** vardagsrummet.", exNl: "Hij stofzuigt de woonkamer." }
-  - { sv: "att laga", nl: "repareren, maken", alt: ["att reparera"], ex: "Kan du **laga** diskmaskinen?", exNl: "Kun je de vaatwasser repareren?" }
-  - { sv: "att möblera", nl: "inrichten (met meubels)", alt: ["att inreda"], ex: "Hon har **möblerat** lägenheten själv.", exNl: "Zij heeft het appartement zelf ingericht." }
+  - { sv: "att laga", nl: "repareren, maken", alt: ["att reparera"], ex: "Kan du **{laga|reparera|fixa}** diskmaskinen?", exNl: "Kun je de vaatwasser repareren?" }
+  - { sv: "att möblera", nl: "inrichten (met meubels)", alt: ["att inreda"], ex: "Hon har **{möblerat|inrett}** lägenheten själv.", exNl: "Zij heeft het appartement zelf ingericht." }
   - { sv: "att trivas", nl: "het naar zijn zin hebben, zich thuis voelen", ex: "Vi **trivs** bra i Uppsala.", exNl: "We hebben het goed naar ons zin in Uppsala." }
   - { sv: "att bädda", nl: "(het bed) opmaken", ex: "**Bädda** sängen, är du snäll!", exNl: "Maak je bed even op, alsjeblieft!" }
   - { sv: "att hänga", nl: "hangen, ophangen", ex: "Vi **{hänger|hänger upp}** tavlan i hallen.", exNl: "We hangen het schilderij op in de gang." }
@@ -748,12 +748,12 @@ vocab:
   - { sv: "att släcka", nl: "uitdoen (licht), blussen", ex: "Glöm inte att **släcka** lampan när du går och lägger dig.", exNl: "Vergeet niet het licht uit te doen als je gaat slapen." }
   - { sv: "att bygga", nl: "bouwen", ex: "De **byggde** huset själva för tjugo år sedan.", exNl: "Ze hebben het huis twintig jaar geleden zelf gebouwd." }
   - { sv: "att bära", nl: "dragen", ex: "Kan du hjälpa mig att **bära** soffan?", exNl: "Kun je me helpen de bank te dragen?" }
-  - { sv: "att slänga", nl: "weggooien", ex: "Vi **slängde** mycket när vi flyttade.", exNl: "We gooiden veel weg toen we verhuisden." }
+  - { sv: "att slänga", nl: "weggooien", ex: "Vi **{slängde|kastade}** mycket när vi flyttade.", exNl: "We gooiden veel weg toen we verhuisden." }
   - { sv: "att torka", nl: "afdrogen, afvegen; drogen", ex: "Jag diskar och du **torkar**.", exNl: "Ik was af en jij droogt af." }
   - { sv: "att vattna", nl: "water geven (aan planten)", ex: "Kan du **vattna** blommorna medan vi är i Spanien?", exNl: "Kun jij de bloemen water geven terwijl wij in Spanje zijn?" }
   - { sv: "att fixa", nl: "regelen, fiksen (informeel)", ex: "Pappa **{fixade|har fixat}** lampan i hallen.", exNl: "Papa heeft de lamp in de gang gefikst." }
   - { sv: "smutsig", nl: "vies, vuil", ex: "Golvet är **smutsigt**, så vi måste städa.", exNl: "De vloer is vies, dus we moeten schoonmaken." }
-  - { sv: "rörig", nl: "rommelig", ex: "Mitt rum är alltid **rörigt**.", exNl: "Mijn kamer is altijd rommelig." }
+  - { sv: "rörig", nl: "rommelig", ex: "Mitt rum är alltid **{rörigt|stökigt}**.", exNl: "Mijn kamer is altijd rommelig." }
   - { sv: "trång", nl: "krap, klein (weinig ruimte)", ex: "Lägenheten är lite **{trång|liten}** för en familj med tre barn.", exNl: "Het appartement is wat krap voor een gezin met drie kinderen." }
   - { sv: "modern", nl: "modern", ex: "Köket är nytt och **modernt**.", exNl: "De keuken is nieuw en modern." }
   - { sv: "bekväm", nl: "comfortabel, lekker (om in te zitten)", ex: "Soffan är väldigt **{bekväm|skön}**.", exNl: "De bank zit heel lekker." }

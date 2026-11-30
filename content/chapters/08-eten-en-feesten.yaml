@@ -624,7 +624,7 @@ vocab:
   - { sv: "ett ägg", nl: "een ei", def: "ägget", pl: "ägg", plDef: "äggen", ex: "Jag kokar två **ägg** till frukost.", exNl: "Ik kook twee eieren voor het ontbijt." }
   - { sv: "en restaurang", nl: "een restaurant", def: "restaurangen", pl: "restauranger", plDef: "restaurangerna", ex: "Vi åt middag på en italiensk **restaurang**.", exNl: "We aten 's avonds in een Italiaans restaurant." }
   - { sv: "en meny", nl: "een menukaart", def: "menyn", pl: "menyer", plDef: "menyerna", ex: "Kan vi få **menyn**, tack?", exNl: "Mogen we de menukaart, alstublieft?" }
-  - { sv: "en nota", nl: "een rekening", def: "notan", pl: "notor", plDef: "notorna", ex: "Jag betalar **notan** idag.", exNl: "Ik betaal vandaag de rekening." }
+  - { sv: "en nota", nl: "een rekening", def: "notan", pl: "notor", plDef: "notorna", ex: "Jag betalar **{notan|räkningen}** idag.", exNl: "Ik betaal vandaag de rekening." }
   - { sv: "en gäst", nl: "een gast", def: "gästen", pl: "gäster", plDef: "gästerna", ex: "Vi hade tjugo **gäster** på festen.", exNl: "We hadden twintig gasten op het feest." }
   - { sv: "ett kylskåp", nl: "een koelkast", def: "kylskåpet", pl: "kylskåp", plDef: "kylskåpen", alt: ["en kyl"], ex: "Mjölken står i **{kylskåpet|kylen}**.", exNl: "De melk staat in de koelkast." }
   - { sv: "en efterrätt", nl: "een toetje, een dessert", def: "efterrätten", pl: "efterrätter", plDef: "efterrätterna", alt: ["en dessert"], ex: "Vad vill du ha till **{efterrätt|dessert}**?", exNl: "Wat wil je als toetje?" }
@@ -658,7 +658,7 @@ vocab:
   - { sv: "en kock", nl: "een kok", def: "kocken", pl: "kockar", ex: "**Kocken** lagar mat i köket.", exNl: "De kok kookt in de keuken." }
   - { sv: "en frukt", nl: "fruit, een vrucht", def: "frukten", pl: "frukter", ex: "Barnen äter mycket **frukt**.", exNl: "De kinderen eten veel fruit." }
   - { sv: "en grönsak", nl: "een groente", def: "grönsaken", pl: "grönsaker", ex: "Du borde äta mer **grönsaker**.", exNl: "Je zou meer groente moeten eten." }
-  - { sv: "ett kalas", nl: "een (verjaardags)feestje", def: "kalaset", pl: "kalas", ex: "Wilma har **kalas** på lördag.", exNl: "Wilma geeft zaterdag een feestje." }
+  - { sv: "ett kalas", nl: "een (verjaardags)feestje", def: "kalaset", pl: "kalas", ex: "Wilma har **{kalas|fest}** på lördag.", exNl: "Wilma geeft zaterdag een feestje." }
   - { sv: "en dricks", nl: "een fooi", def: "dricksen", ex: "Vi lämnade tio procent i **dricks**.", exNl: "We gaven tien procent fooi." }
   - { sv: "en kräftskiva", nl: "een kreeftenfeest", def: "kräftskivan", pl: "kräftskivor", ex: "I augusti har vi **kräftskiva**.", exNl: "In augustus houden we een kreeftenfeest." }
   - { sv: "att koka", nl: "koken (in water), aan de kook brengen", ex: "Vattnet **kokar**.", exNl: "Het water kookt." }
@@ -678,7 +678,7 @@ vocab:
   - { sv: "törstig", nl: "dorstig", ex: "Jag är så **törstig**!", exNl: "Ik heb zo'n dorst!" }
   - { sv: "vegetarisk", nl: "vegetarisch", ex: "Har ni **vegetarisk** mat?", exNl: "Hebben jullie vegetarisch eten?" }
   - { sv: "lagom", nl: "precies goed, niet te veel en niet te weinig", ex: "Kaffet är **lagom** varmt.", exNl: "De koffie is precies warm genoeg." }
-  - { sv: "till slut", nl: "uiteindelijk, tot slot", ex: "**Till slut** åt vi tårta.", exNl: "Tot slot aten we taart." }
+  - { sv: "till slut", nl: "uiteindelijk, tot slot", ex: "**{Till slut|Till sist}** åt vi tårta.", exNl: "Tot slot aten we taart." }
   - { sv: "ett te", nl: "thee", def: "teet", mass: true, ex: "Jag tycker inte om kaffe, jag dricker **te** i stället.", exNl: "Ik hou niet van koffie, ik drink liever thee." }
   - { sv: "ett kaffe", nl: "koffie", def: "kaffet", mass: true, ex: "**Kaffet** är för starkt för mig.", exNl: "De koffie is te sterk voor mij." }
   - { sv: "ett socker", nl: "suiker", def: "sockret", mass: true, ex: "Vill du ha **socker** i kaffet?", exNl: "Wil je suiker in je koffie?" }
@@ -707,12 +707,12 @@ vocab:
   - { sv: "en hatt", nl: "een hoed", def: "hatten", pl: "hattar", plDef: "hattarna", ex: "På kräftskivan har alla gäster en rolig **hatt**.", exNl: "Op het kreeftenfeest hebben alle gasten een grappige hoed op." }
   - { sv: "en lykta", nl: "een lantaarn", def: "lyktan", pl: "lyktor", plDef: "lyktorna", ex: "Det fanns **lyktor** i trädgården.", exNl: "Er waren lantaarns in de tuin." }
   - { sv: "en inbjudan", nl: "een uitnodiging", def: "inbjudan", pl: "inbjudningar", plDef: "inbjudningarna", ex: "Vi fick en **inbjudan** till Annas bröllop.", exNl: "We kregen een uitnodiging voor de bruiloft van Anna." }
-  - { sv: "en affär", nl: "een winkel", def: "affären", pl: "affärer", plDef: "affärerna", ex: "Jag går till **affären** och köper mjölk.", exNl: "Ik ga naar de winkel en koop melk." }
+  - { sv: "en affär", nl: "een winkel", def: "affären", pl: "affärer", plDef: "affärerna", ex: "Jag går till **{affären|butiken}** och köper mjölk.", exNl: "Ik ga naar de winkel en koop melk." }
   - { sv: "att blanda", nl: "mengen", ex: "**Blanda** socker och smör och baka sedan kakorna.", exNl: "Meng suiker en boter en bak dan de koekjes." }
   - { sv: "att hälla", nl: "gieten, schenken", ex: "Hon **häller** mjölk i kaffet.", exNl: "Ze schenkt melk in haar koffie." }
-  - { sv: "nyttig", nl: "gezond (om te eten)", ex: "Det är **nyttigt** att äta fisk.", exNl: "Het is gezond om vis te eten." }
+  - { sv: "nyttig", nl: "gezond (om te eten)", ex: "Det är **{nyttigt|hälsosamt}** att äta fisk.", exNl: "Het is gezond om vis te eten." }
   - { sv: "sur", nl: "zuur; chagrijnig", ex: "Mjölken är **sur**, vi måste köpa ny.", exNl: "De melk is zuur, we moeten nieuwe kopen." }
   - { sv: "kvar", nl: "over, nog (aanwezig)", ex: "Det finns tre kakor **kvar**.", exNl: "Er zijn nog drie koekjes over." }
   - { sv: "själv", nl: "zelf", ex: "Har du lagat maten **själv**?", exNl: "Heb je het eten zelf gemaakt?" }
-  - { sv: "ungefär", nl: "ongeveer", ex: "Det kom **ungefär** trettio gäster till festen.", exNl: "Er kwamen ongeveer dertig gasten op het feest." }
+  - { sv: "ungefär", nl: "ongeveer", ex: "Det kom **{ungefär|cirka}** trettio gäster till festen.", exNl: "Er kwamen ongeveer dertig gasten op het feest." }
   - { sv: "egentligen", nl: "eigenlijk", ex: "Jag är **egentligen** inte hungrig, men tårtan ser god ut.", exNl: "Ik heb eigenlijk geen honger, maar de taart ziet er lekker uit." }

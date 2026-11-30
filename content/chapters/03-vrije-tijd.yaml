@@ -526,7 +526,7 @@ vocab:
   - { sv: "ett spel", nl: "een spel, een spelletje", def: "spelet", pl: "spel", ex: "Ska vi spela ett **spel**?", exNl: "Zullen we een spelletje doen?" }
   - { sv: "en gitarr", nl: "een gitaar", def: "gitarren", pl: "gitarrer", ex: "Wilma spelar **gitarr**.", exNl: "Wilma speelt gitaar." }
   - { sv: "ett piano", nl: "een piano", def: "pianot", pl: "pianon", ex: "Nils spelar **piano**.", exNl: "Nils speelt piano." }
-  - { sv: "en låt", nl: "een liedje, een nummer", def: "låten", pl: "låtar", ex: "Vilken **låt** sjunger ni?", exNl: "Welk liedje zingen jullie?" }
+  - { sv: "en låt", nl: "een liedje, een nummer", def: "låten", pl: "låtar", ex: "Vilken **{låt|sång}** sjunger ni?", exNl: "Welk liedje zingen jullie?" }
   - { sv: "ett gym", nl: "een sportschool", def: "gymmet", pl: "gym", ex: "Hon tränar på **{gymmet|gym}** tre gånger i veckan.", exNl: "Zij traint drie keer per week in de sportschool." }
   - { sv: "en simhall", nl: "een zwembad (overdekt)", def: "simhallen", pl: "simhallar", ex: "**Simhallen** öppnar klockan sju.", exNl: "Het zwembad gaat om zeven uur open." }
   - { sv: "en teater", nl: "een theater, een schouwburg", def: "teatern", pl: "teatrar", ex: "Ingrid går ofta på **{teater|teatern}**.", exNl: "Ingrid gaat vaak naar het theater." }
@@ -550,7 +550,7 @@ vocab:
   - { sv: "att fotografera", nl: "fotograferen", ex: "Bram **fotograferar** gärna.", exNl: "Bram fotografeert graag." }
   - { sv: "att vinna", nl: "winnen", ex: "Vem **vinner** matchen?", exNl: "Wie wint de wedstrijd?" }
   - { sv: "att förlora", nl: "verliezen (een wedstrijd)", ex: "Ibland **förlorar** vi.", exNl: "Soms verliezen we." }
-  - { sv: "att koppla av", nl: "ontspannen", ex: "Jag **kopplar av** med en bok.", exNl: "Ik ontspan met een boek." }
+  - { sv: "att koppla av", nl: "ontspannen", ex: "Jag **{kopplar av|slappnar av}** med en bok.", exNl: "Ik ontspan met een boek." }
   - { sv: "att öva", nl: "oefenen", ex: "Wilma **övar** på gitarren varje dag.", exNl: "Wilma oefent elke dag op haar gitaar." }
   - { sv: "alltid", nl: "altijd", ex: "Olle dricker **alltid** kaffe på morgonen.", exNl: "Olle drinkt 's ochtends altijd koffie." }
   - { sv: "ofta", nl: "vaak", ex: "Vi äter **ofta** pizza på fredagar.", exNl: "Op vrijdag eten we vaak pizza." }

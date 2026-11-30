@@ -586,7 +586,7 @@ vocab:
   - { sv: "en vind", nl: "een wind", def: "vinden", pl: "vindar", plDef: "vindarna", ex: "**Vinden** är kall idag.", exNl: "De wind is koud vandaag." }
   - { sv: "ett moln", nl: "een wolk", def: "molnet", pl: "moln", plDef: "molnen", ex: "Solen gick in bakom ett **moln**.", exNl: "De zon ging achter een wolk." }
   - { sv: "en grad", nl: "een graad", def: "graden", pl: "grader", plDef: "graderna", ex: "Det är tjugofem **grader** idag.", exNl: "Het is vandaag vijfentwintig graden." }
-  - { sv: "en stuga", nl: "een (zomer)huisje", def: "stugan", pl: "stugor", plDef: "stugorna", ex: "Vi har en **stuga** i Dalarna.", exNl: "We hebben een zomerhuisje in Dalarna." }
+  - { sv: "en stuga", nl: "een (zomer)huisje", def: "stugan", pl: "stugor", plDef: "stugorna", ex: "Vi har en **{stuga|sommarstuga}** i Dalarna.", exNl: "We hebben een zomerhuisje in Dalarna." }
   - { sv: "ett hav", nl: "een zee", def: "havet", pl: "hav", plDef: "haven", ex: "Barnen badar i **havet**.", exNl: "De kinderen zwemmen in de zee." }
   - { sv: "en strand", nl: "een strand", def: "stranden", pl: "stränder", plDef: "stränderna", ex: "Barnen leker på **stranden**.", exNl: "De kinderen spelen op het strand." }
   - { sv: "ett blåbär", nl: "een bosbes", def: "blåbäret", pl: "blåbär", plDef: "blåbären", ex: "Vi plockar **blåbär** i skogen.", exNl: "We plukken bosbessen in het bos." }
@@ -597,7 +597,7 @@ vocab:
   - { sv: "att snöa", nl: "sneeuwen", ex: "Titta, det **snöar** ute!", exNl: "Kijk, het sneeuwt buiten!" }
   - { sv: "att blåsa", nl: "waaien", ex: "Det **blåser** mycket vid havet.", exNl: "Het waait hard aan zee." }
   - { sv: "att skina", nl: "schijnen", ex: "Solen **sken** hela dagen.", exNl: "De zon scheen de hele dag." }
-  - { sv: "att bada", nl: "baden, zwemmen (buiten)", ex: "Vi **badade** i sjön varje dag.", exNl: "We zwommen elke dag in het meer." }
+  - { sv: "att bada", nl: "baden, zwemmen (buiten)", ex: "Vi **{badade|simmade}** i sjön varje dag.", exNl: "We zwommen elke dag in het meer." }
   - { sv: "att plocka", nl: "plukken", ex: "Barnen **plockar** blommor.", exNl: "De kinderen plukken bloemen." }
   - { sv: "att tälta", nl: "kamperen (in een tent)", ex: "Man får **tälta** en natt i naturen.", exNl: "Je mag een nacht in de natuur kamperen." }
   - { sv: "ändå", nl: "toch", ex: "Det regnade, men vi badade **ändå**.", exNl: "Het regende, maar we zwommen toch." }
@@ -638,7 +638,7 @@ vocab:
   - { sv: "kall", nl: "koud", ex: "Det är **kallt** ute idag.", exNl: "Het is koud buiten vandaag." }
   - { sv: "solig", nl: "zonnig", ex: "Imorgon blir det **soligt**.", exNl: "Morgen wordt het zonnig." }
   - { sv: "molnig", nl: "bewolkt", ex: "Idag är det **molnigt**.", exNl: "Vandaag is het bewolkt." }
-  - { sv: "blöt", nl: "nat", ex: "Min jacka är alldeles **blöt**.", exNl: "Mijn jas is helemaal nat." }
+  - { sv: "blöt", nl: "nat", ex: "Min jacka är alldeles **{blöt|våt}**.", exNl: "Mijn jas is helemaal nat." }
   - { sv: "skön", nl: "fijn, heerlijk (aangenaam)", ex: "Det är så **skönt** att bada!", exNl: "Het is zo fijn om te zwemmen!" }
   - { sv: "tyst", nl: "stil", ex: "Det är så **tyst** i skogen.", exNl: "Het is zo stil in het bos." }
   - { sv: "inte heller", nl: "ook niet", ex: "Jag kan **inte heller** simma.", exNl: "Ik kan ook niet zwemmen." }

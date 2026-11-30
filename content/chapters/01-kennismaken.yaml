@@ -873,7 +873,7 @@ vocab:
   - { sv: "att komma", nl: "komen", ex: "Jag **kommer** från Nederländerna.", exNl: "Ik kom uit Nederland." }
   - { sv: "att läsa", nl: "lezen", ex: "Wilma **läser** en bok.", exNl: "Wilma leest een boek." }
   - { sv: "att köpa", nl: "kopen", ex: "Var **köper** du kaffe?", exNl: "Waar koop jij koffie?" }
-  - { sv: "att gilla", nl: "leuk vinden", ex: "Jag **gillar** Västerås.", exNl: "Ik vind Västerås leuk." }
+  - { sv: "att gilla", nl: "leuk vinden", ex: "Jag **{gillar|tycker om}** Västerås.", exNl: "Ik vind Västerås leuk." }
   - { sv: "att vara", nl: "zijn", ex: "Var **är** katten?", exNl: "Waar is de kat?" }
   - { sv: "att ha", nl: "hebben", ex: "Nils **har** en katt.", exNl: "Nils heeft een kat." }
   - { sv: "att studera", nl: "studeren", alt: ["att plugga"], ex: "**{Studerar|Pluggar}** du eller jobbar du?", exNl: "Studeer je of werk je?" }
@@ -886,11 +886,11 @@ vocab:
   - { sv: "lite", nl: "een beetje", ex: "Jag talar **lite** svenska.", exNl: "Ik spreek een beetje Zweeds." }
   - { sv: "svenska", nl: "Zweeds (de taal)", ex: "Ingrid talar **svenska** med Fleur.", exNl: "Ingrid spreekt Zweeds met Fleur." }
   - { sv: "hej", nl: "hallo, hoi", ex: "**Hej**, jag heter Fleur!", exNl: "Hallo, ik heet Fleur!" }
-  - { sv: "hej då", nl: "doei, dag (bij afscheid)", ex: "**Hej då**, vi ses!", exNl: "Doei, tot ziens!" }
+  - { sv: "hej då", nl: "doei, dag (bij afscheid)", ex: "**{Hej då|Hejdå}**, vi ses!", exNl: "Doei, tot ziens!" }
   - { sv: "tack", nl: "dank je, bedankt", ex: "**Tack** för kaffet!", exNl: "Bedankt voor de koffie!" }
   - { sv: "ursäkta", nl: "pardon, excuseer", ex: "**Ursäkta**, talar du engelska?", exNl: "Pardon, spreekt u Engels?" }
   - { sv: "välkommen", nl: "welkom", ex: "**Välkommen** till Västerås!", exNl: "Welkom in Västerås!" }
-  - { sv: "trevligt att träffas", nl: "leuk je te ontmoeten, aangenaam", ex: "Hej Olle, **trevligt att träffas**!", exNl: "Hoi Olle, leuk je te ontmoeten!" }
+  - { sv: "trevligt att träffas", nl: "leuk je te ontmoeten, aangenaam", ex: "Hej Olle, **{trevligt att träffas|trevligt att träffa dig|kul att träffas}**!", exNl: "Hoi Olle, leuk je te ontmoeten!" }
   - { sv: "bra", nl: "goed", ex: "Hur mår du? – **Bra**, tack!", exNl: "Hoe gaat het met je? – Goed, dank je!" }
   - { sv: "gärna", nl: "graag", ex: "Jag dricker **gärna** kaffe.", exNl: "Ik drink graag koffie." }
   - { sv: "mycket", nl: "veel, erg, heel", ex: "Tack så **mycket**!", exNl: "Heel erg bedankt!" }

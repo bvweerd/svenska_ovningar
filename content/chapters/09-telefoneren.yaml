@@ -616,7 +616,7 @@ vocab:
   - { sv: "ett videosamtal", nl: "een videogesprek", def: "videosamtalet", pl: "videosamtal", ex: "Vi har ett **videosamtal** varje söndag.", exNl: "We hebben elke zondag een videogesprek." }
   - { sv: "en täckning", nl: "bereik (van het mobiele netwerk)", def: "täckningen", ex: "Jag har ingen **täckning** här.", exNl: "Ik heb hier geen bereik." }
   - { sv: "ett ögonblick", nl: "een ogenblik, een moment", def: "ögonblicket", pl: "ögonblick", ex: "Vänta ett **ögonblick**, jag hämtar henne.", exNl: "Wacht een ogenblik, ik haal haar even." }
-  - { sv: "att prata", nl: "praten", ex: "Kan jag få **prata** med Ingrid?", exNl: "Mag ik Ingrid spreken?" }
+  - { sv: "att prata", nl: "praten", ex: "Kan jag få **{prata|tala}** med Ingrid?", exNl: "Mag ik Ingrid spreken?" }
   - { sv: "att ladda", nl: "opladen", ex: "Jag måste **ladda** mobilen.", exNl: "Ik moet mijn mobiel opladen." }
   - { sv: "att lägga på", nl: "ophangen (de telefoon)", ex: "Hon blev arg och **{lade på|la på}**.", exNl: "Ze werd boos en hing op." }
   - { sv: "att upprepa", nl: "herhalen", ex: "Kan du **upprepa** numret, tack?", exNl: "Kun je het nummer herhalen, alsjeblieft?" }
@@ -626,11 +626,11 @@ vocab:
   - { sv: "upptagen", nl: "bezet, bezig (niet beschikbaar)", ex: "Chefen är **upptagen** just nu.", exNl: "De baas is op dit moment bezig." }
   - { sv: "tyvärr", nl: "helaas", ex: "**Tyvärr** kan jag inte komma.", exNl: "Helaas kan ik niet komen." }
   - { sv: "vi hörs", nl: "we spreken elkaar (nog)", ex: "Tack för samtalet, **vi hörs**!", exNl: "Bedankt voor het gesprek, we spreken elkaar!" }
-  - { sv: "hallå", nl: "hallo (aan de telefoon)", ex: "**Hallå**, det är Fleur.", exNl: "Hallo, met Fleur." }
+  - { sv: "hallå", nl: "hallo (aan de telefoon)", ex: "**{Hallå|Hej}**, det är Fleur.", exNl: "Hallo, met Fleur." }
   - { sv: "tydligt", nl: "duidelijk", ex: "Han pratar alltid väldigt **tydligt**.", exNl: "Hij praat altijd heel duidelijk." }
   - { sv: "långsamt", nl: "langzaam", ex: "Kan du prata **långsamt**? Jag förstår inte.", exNl: "Kun je langzaam praten? Ik begrijp het niet." }
   - { sv: "igen", nl: "opnieuw, weer", ex: "Kan du ringa **igen** imorgon?", exNl: "Kun je morgen opnieuw bellen?" }
-  - { sv: "direkt", nl: "meteen, direct", ex: "Jag ringer dig **direkt**.", exNl: "Ik bel je meteen." }
+  - { sv: "direkt", nl: "meteen, direct", ex: "Jag ringer dig **{direkt|genast}**.", exNl: "Ik bel je meteen." }
   - { sv: "dåligt", nl: "slecht", ex: "Jag hör dig väldigt **dåligt**.", exNl: "Ik hoor je heel slecht." }
   - { sv: "att använda", nl: "gebruiken", ex: "Jag **använder** datorn varje dag på jobbet.", exNl: "Ik gebruik de computer elke dag op mijn werk." }
   - { sv: "att försöka", nl: "proberen", ex: "Jag **försöker** lära mig svenska.", exNl: "Ik probeer Zweeds te leren." }
@@ -638,12 +638,12 @@ vocab:
   - { sv: "att hjälpa", nl: "helpen", ex: "Kan du **hjälpa** mig med datorn?", exNl: "Kun je me helpen met de computer?" }
   - { sv: "att behöva", nl: "nodig hebben, moeten", ex: "Jag **behöver** en ny laddare.", exNl: "Ik heb een nieuwe oplader nodig." }
   - { sv: "att välja", nl: "kiezen", ex: "Vilken app ska jag **välja**?", exNl: "Welke app moet ik kiezen?" }
-  - { sv: "att söka", nl: "zoeken", ex: "Jag **söker** information på internet.", exNl: "Ik zoek informatie op internet." }
+  - { sv: "att söka", nl: "zoeken", ex: "Jag **{söker|letar efter}** information på internet.", exNl: "Ik zoek informatie op internet." }
   - { sv: "att klicka", nl: "klikken", ex: "**Klicka** på länken i mejlet.", exNl: "Klik op de link in de e-mail." }
   - { sv: "att kolla", nl: "checken, (even) kijken", ex: "Jag ska bara **kolla** mejlen.", exNl: "Ik ga even mijn e-mail checken." }
   - { sv: "att logga in", nl: "inloggen", ex: "Jag kan inte **logga in**, jag har glömt lösenordet.", exNl: "Ik kan niet inloggen, ik ben mijn wachtwoord vergeten." }
   - { sv: "att spara", nl: "opslaan; sparen", ex: "Glöm inte att **spara** filen!", exNl: "Vergeet niet het bestand op te slaan!" }
-  - { sv: "att radera", nl: "wissen, verwijderen", ex: "Jag **{raderade|har raderat}** mejlet, så jag kan inte läsa det igen.", exNl: "Ik heb de e-mail verwijderd, dus ik kan hem niet meer lezen." }
+  - { sv: "att radera", nl: "wissen, verwijderen", ex: "Jag **{raderade|har raderat|tog bort|har tagit bort}** mejlet, så jag kan inte läsa det igen.", exNl: "Ik heb de e-mail verwijderd, dus ik kan hem niet meer lezen." }
   - { sv: "att installera", nl: "installeren", ex: "Du måste **installera** appen först.", exNl: "Je moet eerst de app installeren." }
   - { sv: "ett papper", nl: "een (vel) papier, een papiertje", def: "pappret", pl: "papper", plDef: "pappren", ex: "Skriv numret på ett **papper**.", exNl: "Schrijf het nummer op een papiertje." }
   - { sv: "att ändra", nl: "veranderen, wijzigen", ex: "Jag vill **{ändra|byta}** mitt lösenord.", exNl: "Ik wil mijn wachtwoord wijzigen." }
@@ -673,6 +673,6 @@ vocab:
   - { sv: "svår", nl: "moeilijk", ex: "Det är **svårt** att förstå honom i telefon.", exNl: "Het is moeilijk om hem aan de telefoon te verstaan." }
   - { sv: "enkel", nl: "eenvoudig, makkelijk", ex: "Appen är väldigt **{enkel|lätt}**.", exNl: "De app is heel eenvoudig." }
   - { sv: "snabb", nl: "snel", ex: "Datorn är gammal men **snabb**.", exNl: "De computer is oud maar snel." }
-  - { sv: "trasig", nl: "kapot", ex: "Min mobil är **trasig**, så jag kan inte ringa.", exNl: "Mijn mobiel is kapot, dus ik kan niet bellen." }
-  - { sv: "nog", nl: "wel, waarschijnlijk; genoeg", ex: "Hon kommer **nog** snart.", exNl: "Ze komt vast zo." }
+  - { sv: "trasig", nl: "kapot", ex: "Min mobil är **{trasig|sönder}**, så jag kan inte ringa.", exNl: "Mijn mobiel is kapot, dus ik kan niet bellen." }
+  - { sv: "nog", nl: "wel, waarschijnlijk; genoeg", ex: "Hon kommer **{nog|säkert}** snart.", exNl: "Ze komt vast zo." }
   - { sv: "noga", nl: "zorgvuldig, goed", ex: "Lyssna **noga**!", exNl: "Luister aandachtig!" }

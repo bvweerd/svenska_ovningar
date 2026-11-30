@@ -641,7 +641,7 @@ vocab:
   - { sv: "en hållplats", nl: "een halte", def: "hållplatsen", pl: "hållplatser", plDef: "hållplatserna", ex: "Var är **hållplatsen**?", exNl: "Waar is de halte?" }
   - { sv: "ett spår", nl: "een spoor", def: "spåret", pl: "spår", plDef: "spåren", ex: "Tåget går från **spår** fyra.", exNl: "De trein vertrekt van spoor vier." }
   - { sv: "en färja", nl: "een veerboot", def: "färjan", pl: "färjor", plDef: "färjorna", ex: "Vi tar **färjan** till Gotland.", exNl: "We nemen de veerboot naar Gotland." }
-  - { sv: "ett flygplan", nl: "een vliegtuig", def: "flygplanet", pl: "flygplan", plDef: "flygplanen", ex: "**Flygplanet** är försenat.", exNl: "Het vliegtuig is vertraagd." }
+  - { sv: "ett flygplan", nl: "een vliegtuig", def: "flygplanet", pl: "flygplan", plDef: "flygplanen", ex: "**{Flygplanet|Planet}** är försenat.", exNl: "Het vliegtuig is vertraagd." }
   - { sv: "en krona", nl: "een kroon (munt)", def: "kronan", pl: "kronor", plDef: "kronorna", ex: "Kaffet kostar trettio **kronor**.", exNl: "De koffie kost dertig kronen." }
   - { sv: "ett kort", nl: "een (bank)pas, een kaart", def: "kortet", pl: "kort", plDef: "korten", ex: "Kan jag betala med **{kort|kortet}**?", exNl: "Kan ik met de kaart betalen?" }
   - { sv: "ett kvitto", nl: "een bonnetje, een bon", def: "kvittot", pl: "kvitton", plDef: "kvittona", ex: "Kan jag få **kvittot**?", exNl: "Mag ik het bonnetje?" }
@@ -656,7 +656,7 @@ vocab:
   - { sv: "att kosta", nl: "kosten", ex: "Vad **kostar** biljetten?", exNl: "Wat kost het kaartje?" }
   - { sv: "att boka", nl: "boeken, reserveren", ex: "Jag har **bokat** ett rum på hotellet.", exNl: "Ik heb een kamer in het hotel geboekt." }
   - { sv: "att byta", nl: "overstappen, ruilen", ex: "Du måste **byta** tåg i Göteborg.", exNl: "Je moet in Göteborg overstappen." }
-  - { sv: "att stiga av", nl: "uitstappen", ex: "Jag **stiger av** vid nästa hållplats.", exNl: "Ik stap bij de volgende halte uit." }
+  - { sv: "att stiga av", nl: "uitstappen", ex: "Jag **{stiger av|går av}** vid nästa hållplats.", exNl: "Ik stap bij de volgende halte uit." }
   - { sv: "försenad", nl: "vertraagd", ex: "Bussen är tio minuter **försenad**.", exNl: "De bus heeft tien minuten vertraging." }
   - { sv: "tur och retur", nl: "retour", ex: "En biljett **tur och retur**, tack.", exNl: "Een retourkaartje, graag." }
   - { sv: "en flygplats", nl: "een vliegveld, een luchthaven", def: "flygplatsen", pl: "flygplatser", ex: "Hur kommer jag till **flygplatsen**?", exNl: "Hoe kom ik bij het vliegveld?" }
@@ -679,7 +679,7 @@ vocab:
   - { sv: "ett pris", nl: "een prijs", def: "priset", pl: "priser", plDef: "priserna", ex: "**Priset** är tvåhundra kronor.", exNl: "De prijs is tweehonderd kronen." }
   - { sv: "ett datum", nl: "een datum", def: "datumet", pl: "datum", ex: "Vilket **datum** är det idag?", exNl: "Welke datum is het vandaag?" }
   - { sv: "en båt", nl: "een boot", def: "båten", pl: "båtar", ex: "Vi åker **båt** till Åland.", exNl: "We gaan met de boot naar Åland." }
-  - { sv: "att stiga på", nl: "instappen", ex: "Vi **steg på** tåget i Lund.", exNl: "We stapten in Lund in de trein." }
+  - { sv: "att stiga på", nl: "instappen", ex: "Vi **{steg på|gick på}** tåget i Lund.", exNl: "We stapten in Lund in de trein." }
   - { sv: "att missa", nl: "missen", ex: "Jag **missade** bussen igår.", exNl: "Ik miste gisteren de bus." }
   - { sv: "att landa", nl: "landen", ex: "Flygplanet **landar** klockan fem.", exNl: "Het vliegtuig landt om vijf uur." }
   - { sv: "att packa", nl: "inpakken", ex: "Har du **packat** resväskan?", exNl: "Heb je je koffer ingepakt?" }
