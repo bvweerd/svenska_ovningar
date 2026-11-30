@@ -672,7 +672,7 @@ vocab:
   - { sv: "en bebis", nl: "een baby", def: "bebisen", pl: "bebisar", alt: ["en baby"], ex: "Min syster fick en **{bebis|baby}** i maj.", exNl: "Mijn zus kreeg in mei een baby." }
   - { sv: "en tvilling", nl: "een tweelingbroer, een tweelingzus", def: "tvillingen", pl: "tvillingar", ex: "Anna och Eva är **tvillingar**.", exNl: "Anna en Eva zijn tweelingzussen." }
   - { sv: "en födelsedag", nl: "een verjaardag", def: "födelsedagen", pl: "födelsedagar", ex: "Grattis på **födelsedagen**!", exNl: "Gefeliciteerd met je verjaardag!" }
-  - { sv: "en släkt", nl: "de familie (alle verwanten)", def: "släkten", pl: "släkter", ex: "Hela **släkten** kom till festen.", exNl: "De hele familie kwam naar het feest." }
+  - { sv: "en släkt", nl: "de familie (alle verwanten)", def: "släkten", pl: "släkter", ex: "Hela **{släkten|familjen}** kom till festen.", exNl: "De hele familie kwam naar het feest." }
   - { sv: "ett bröllop", nl: "een bruiloft", def: "bröllopet", pl: "bröllop", plDef: "bröllopen", ex: "**Bröllopet** var i juni.", exNl: "De bruiloft was in juni." }
   - { sv: "att fylla år", nl: "jarig zijn", ex: "Wilma **fyllde år** igår.", exNl: "Wilma was gisteren jarig." }
   - { sv: "att fira", nl: "vieren", ex: "Vi **firade** mammas födelsedag.", exNl: "We vierden mama's verjaardag." }
@@ -682,7 +682,7 @@ vocab:
   - { sv: "att gifta sig", nl: "trouwen", ex: "Ingrid och Olle **gifte sig** 2005.", exNl: "Ingrid en Olle trouwden in 2005." }
   - { sv: "att födas", nl: "geboren worden", ex: "Jag **föddes** i Leiden.", exNl: "Ik ben in Leiden geboren." }
   - { sv: "att växa upp", nl: "opgroeien", ex: "Bram **växte upp** i Groningen.", exNl: "Bram groeide op in Groningen." }
-  - { sv: "att hälsa på", nl: "op bezoek gaan (bij)", ex: "Vi **hälsade på** mormor i helgen.", exNl: "Afgelopen weekend gingen we bij oma op bezoek." }
+  - { sv: "att hälsa på", nl: "op bezoek gaan (bij)", ex: "Vi **{hälsade på|hälsade på hos|besökte|var hos}** mormor i helgen.", exNl: "Afgelopen weekend gingen we bij oma op bezoek." }
   - { sv: "att likna", nl: "lijken op", ex: "Du **liknar** din pappa!", exNl: "Jij lijkt op je vader!" }
   - { sv: "att ta hand om", nl: "zorgen voor", ex: "Morfar **tog hand om** barnen.", exNl: "Opa zorgde voor de kinderen." }
   - { sv: "att ge", nl: "geven", ex: "Vi **gav** henne en bok.", exNl: "We gaven haar een boek." }
