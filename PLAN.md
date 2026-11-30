@@ -147,7 +147,9 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 - **Hints A** (H0–H12): de regel of denkstap in plaats van beginletters; `hint` op de grammaticakaart, `help` op
   oefening of vraag; `npm test` controleert dat een hint het antwoord niet bevat.
 - **Herhaling bij te houden**: één kaart per woord, wachttijden 1–365 dagen, fout = twee dozen terug, dagdoel
-  ≤ 60; oude voortgang omgezet en achterstand gespreid (`migrateSrs`).
+  ≤ 60; oude voortgang omgezet en gespreid (`migrateSrs`); herkennen niet in de herhaling; herhaling per doos geteld
+  (`herhaling/…/doos-N/…`). Open: na 1–2 weken tellingen beslissen over eerste wachttijd (10 dagen) en één kaart per
+  oefening × onderwerp voor grammatica (kan-doen dan per kaart tellen).
 - **Browsers tellen**: één anoniem event per browser (`nieuw/<jjjj-mm>`, `nieuw/al-bezig`), in `npm run stats`.
 - **Techniek**: code in lagen met register van vraagtypen (`ARCHITECTURE.md`), store, rooktest in de browser,
   UI-tests (dekking ±85%), spellingtest (hunspell); voortgang samenvoegen en synchroniseren via de Worker en
