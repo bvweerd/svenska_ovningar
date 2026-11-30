@@ -150,6 +150,8 @@ Geen grammatica uit een later hoofdstuk (ook getest).
   ≤ 60; oude voortgang omgezet en gespreid (`migrateSrs`); herkennen niet in de herhaling; herhaling per doos geteld
   (`herhaling/…/doos-N/…`). Open: na 1–2 weken tellingen beslissen over eerste wachttijd (10 dagen) en één kaart per
   oefening × onderwerp voor grammatica (kan-doen dan per kaart tellen).
+- **Uitslag** (#39): een vraag met meer vakjes of stappen die deels meteen goed was, staat onder „Bijna goed”
+  met het percentage, niet als fout; een tabel heet in de lijst naar zijn eerste kolom.
 - **Browsers tellen**: één anoniem event per browser (`nieuw/<jjjj-mm>`, `nieuw/al-bezig`), in `npm run stats`.
 - **Techniek**: code in lagen met register van vraagtypen (`ARCHITECTURE.md`), store, rooktest in de browser,
   UI-tests (dekking ±85%), spellingtest (hunspell); voortgang samenvoegen en synchroniseren via de Worker en
