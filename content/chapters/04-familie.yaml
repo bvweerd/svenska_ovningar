@@ -664,7 +664,7 @@ vocab:
   - { sv: "ett syskon", nl: "een broer of zus", def: "syskonet", pl: "syskon", ex: "Har du några **syskon**?", exNl: "Heb jij broers of zussen?" }
   - { sv: "en farbror", nl: "een oom (broer van je vader; van moederskant: morbror)", def: "farbrodern", pl: "farbröder", alt: ["en morbror"], ex: "Min **{farbror|morbror}** heter Kees.", exNl: "Mijn oom heet Kees." }
   - { sv: "en faster", nl: "een tante (zus van je vader; van moederskant: moster)", def: "fastern", pl: "fastrar", alt: ["en moster"], ex: "Min **{faster|moster}** bor i Malmö.", exNl: "Mijn tante woont in Malmö." }
-  - { sv: "en sambo", nl: "een partner (samenwonend, niet getrouwd)", def: "sambon", pl: "sambor", plDef: "samborna", ex: "Min bror och hans **sambo** har en hund.", exNl: "Mijn broer en zijn partner hebben een hond." }
+  - { sv: "en sambo", nl: "een partner (samenwonend, niet getrouwd)", def: "sambon", pl: "sambor", plDef: "samborna", ex: "Min bror och hans **{sambo|partner}** har en hund.", exNl: "Mijn broer en zijn partner hebben een hond." }
   - { sv: "en pojkvän", nl: "een vriendje (relatie), een vriend", def: "pojkvännen", pl: "pojkvänner", ex: "Wilma har en **pojkvän**.", exNl: "Wilma heeft een vriendje." }
   - { sv: "en flickvän", nl: "een vriendinnetje (relatie), een vriendin", def: "flickvännen", pl: "flickvänner", ex: "Min bror har en ny **flickvän**.", exNl: "Mijn broer heeft een nieuw vriendinnetje." }
   - { sv: "en pojke", nl: "een jongen", def: "pojken", pl: "pojkar", alt: ["en kille"], ex: "Nils är en glad **{pojke|kille}**.", exNl: "Nils is een vrolijke jongen." }
