@@ -354,7 +354,7 @@ sections:
                 topic: frekvens
                 prompt: "**Körledaren:** Sjunger du ofta? — *Zeg dat je vaak thuis zingt, maar nooit in een koor.*"
                 answers:
-                  - "[Ja, ]jag sjunger ofta hemma[,] men {aldrig i {[en ]|någon }kör|jag sjunger aldrig i {[en ]|någon }kör}."
+                  - "[Ja, ]jag sjunger ofta hemma[,] men {aldrig i {en |någon |}kör|jag sjunger aldrig i {en |någon |}kör}."
                 feedback:
                   - { contains: ["jag ofta sjunger", "jag aldrig sjunger"], tip: "*ofta* en *aldrig* staan ná het werkwoord: *jag sjunger ofta*." }
                   - { contains: ["inte i en kör", "aldrig i ett kör"], tip: "Nooit = *aldrig*, en *kör* is een en-woord: *aldrig i en kör*." }
