@@ -156,6 +156,7 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 - **Techniek**: code in lagen met register van vraagtypen (`ARCHITECTURE.md`), store, rooktest in de browser,
   UI-tests (dekking ±85%), spellingtest (hunspell); voortgang samenvoegen en synchroniseren via de Worker en
   Cloudflare D1 (`worker/README.md` in de B-repo).
+- **Toon antwoord** staat er al na de eerste fout (opnieuw proberen kan ook; telt dan niet als in één keer goed).
 
 Alles met taalreview.
 
