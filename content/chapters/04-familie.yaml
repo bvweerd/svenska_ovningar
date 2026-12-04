@@ -337,7 +337,7 @@ sections:
           - { id: 4vs7, type: gap, text: "Min pappas bror är min ___.", gaps: [{ answers: ["farbror"], feedback: [{ match: "morbror", tip: "Van vaderskant: far-." }] }] }
           - { id: t56g, type: gap, text: "Min mammas syster är min ___.", gaps: [{ answers: ["moster"], feedback: [{ match: "faster", tip: "Van moederskant: moster." }] }] }
           - { id: 6k7t, type: gap, text: "Min pappas pappa är min ___.", gaps: [{ answers: ["farfar"] }] }
-          - { id: 4n7p, type: gap, text: "Min fasters barn är min ___.", gaps: [{ answers: ["kusin"], feedback: [{ match: ["kusiner", "kusinerna"], tip: "Na *min* komt enkelvoud: *min kusin*. Bij meer kinderen zeg je *mina kusiner*." }] }] }
+          - { id: 4n7p, type: gap, text: "Min fasters barn är min ___.", gaps: [{ answers: ["kusin"], feedback: [{ match: ["kusiner", "kusinerna"], tip: "Na *min* komt één persoon (enkelvoud): *min kusin*. Zijn het meer kinderen, dan zeg je *mina kusiner*." }] }] }
           - { id: zb9h, type: gap, text: "Min bror och min syster är mina ___.", gaps: [{ answers: ["syskon"] }] }
           - { id: 4fy5, type: gap, text: "Min mammas bror är min ___.", gaps: [{ answers: ["morbror"], feedback: [{ match: "farbror", tip: "Van moederskant: mor-." }] }] }
           - { id: ck65, type: gap, text: "Min pappas mamma är min ___.", gaps: [{ answers: ["farmor"], feedback: [{ match: "mormor", tip: "Van vaderskant: far-." }] }] }
