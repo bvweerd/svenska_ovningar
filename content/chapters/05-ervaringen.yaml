@@ -651,7 +651,7 @@ vocab:
   - { sv: "ett körkort", nl: "een rijbewijs", def: "körkortet", pl: "körkort", ex: "Jag har glömt **körkortet** hemma.", exNl: "Ik heb mijn rijbewijs thuis laten liggen." }
   - { sv: "ett problem", nl: "een probleem", def: "problemet", pl: "problem", ex: "Vi har haft ett **problem** med bilen.", exNl: "We hebben een probleem met de auto gehad." }
   - { sv: "en olycka", nl: "een ongeluk", def: "olyckan", pl: "olyckor", plDef: "olyckorna", ex: "Har du någonsin varit med om en **olycka**?", exNl: "Heb jij ooit een ongeluk meegemaakt?" }
-  - { sv: "en tur", nl: "geluk (toeval)", def: "turen", ex: "Vi har haft **tur** med vädret.", exNl: "We hebben geluk gehad met het weer." }
+  - { sv: "en tur", nl: "geluk, mazzel (toeval)", def: "turen", mass: true, ex: "Vi har haft **tur** med vädret.", exNl: "We hebben geluk gehad met het weer." }
   - { sv: "ett vykort", nl: "een ansichtkaart", def: "vykortet", pl: "vykort", ex: "Vi har skickat ett **vykort** till farmor.", exNl: "We hebben oma een ansichtkaart gestuurd." }
   - { sv: "en värld", nl: "een wereld", def: "världen", pl: "världar", ex: "Hon har rest runt hela **världen**.", exNl: "Zij heeft de hele wereld rondgereisd." }
   - { sv: "att resa", nl: "reizen", ex: "Har du **rest** mycket?", exNl: "Heb jij veel gereisd?" }
