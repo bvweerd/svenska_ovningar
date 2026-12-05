@@ -158,6 +158,7 @@ Geen grammatica uit een later hoofdstuk (ook getest).
   Cloudflare D1 (`worker/README.md` in de B-repo).
 - **Toon antwoord** staat er al na de eerste fout (opnieuw proberen kan ook; telt dan niet als in één keer goed).
 - **Instaptoets**: vragen van overgeslagen oefeningen tellen als gedaan; zelf afmaken vervangt „✓ instap” door je score.
+- **Opdracht boven een vraag** altijd helemaal zichtbaar (ook op de telefoon); grammaticatermen met Nederlandse uitleg (preteritum = verleden tijd …).
 
 Alles met taalreview.
 

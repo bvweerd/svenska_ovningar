@@ -115,7 +115,7 @@ sections:
 
       - id: pluskvamperfekt
         title: Was al gebeurd
-        instruction: Vul de supinum in. Samen met *hade* maak je de pluskvamperfekt.
+        instruction: Vul het supinum in. Samen met *hade* maak je de pluskvamperfekt (voltooid verleden tijd).
         topic: tempus
         shuffle: true
         items:

@@ -114,7 +114,7 @@ sections:
 
       - id: pret-regelmatig
         title: Verleden tijd – regelmatig
-        instruction: Vul de preteritum in van het werkwoord tussen haakjes.
+        instruction: Vul de preteritum (verleden tijd) in van het werkwoord tussen haakjes.
         topic: preteritum
         items:
           - { id: 95y5, type: gap, text: "Igår ___ (jobba) Fleur hemma.", gaps: [{ answers: ["jobbade"] }] }
@@ -129,7 +129,7 @@ sections:
 
       - id: pret-tabel
         title: Presens en preteritum
-        instruction: Vul de preteritum in.
+        instruction: Vul de preteritum (verleden tijd) in.
         topic: preteritum
         items:
           - id: um4z
@@ -146,7 +146,7 @@ sections:
 
       - id: sterk-tabel
         title: Sterke werkwoorden
-        instruction: Vul de preteritum in. Deze werkwoorden zijn onregelmatig.
+        instruction: Vul de preteritum (verleden tijd) in. Deze werkwoorden zijn onregelmatig.
         topic: starka-verb
         items:
           - id: r65f
@@ -164,7 +164,7 @@ sections:
 
       - id: sterk-in-zin
         title: Sterke werkwoorden in een zin
-        instruction: Vul de preteritum in.
+        instruction: Vul de preteritum (verleden tijd) in.
         topic: starka-verb
         shuffle: true
         items:

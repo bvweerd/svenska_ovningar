@@ -223,7 +223,7 @@ sections:
 
       - id: vertellen-verleden
         title: Vertellen over vroeger
-        instruction: Zet de werkwoorden in de preteritum.
+        instruction: Zet de werkwoorden in de preteritum (verleden tijd).
         topic: berattande
         items:
           - id: 5yxn
