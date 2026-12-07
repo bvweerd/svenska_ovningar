@@ -496,12 +496,12 @@ sections:
 
       - id: herhaling-uitspraak
         title: Uitspraak herhalen
-        instruction: Uitspraak uit hoofdstuk 0. Bij de luistervraag spreekt de computerstem het woord uit; die klinkt niet altijd helemaal natuurlijk.
+        instruction: Uitspraak uit hoofdstuk 0.
         shuffle: true
         items:
           - { id: ekqe, type: mc, topic: klinkerlengte, prompt: "Is de o in **bok** (boek) lang of kort?", options: ["lang", "kort"], answer: 0, shuffle: false, tip: "Na de o staat maar één medeklinker." }
           - { id: udvk, type: mc, topic: klinkerlengte, prompt: "Is de u in **buss** (bus) lang of kort?", options: ["lang", "kort"], answer: 1, shuffle: false, tip: "Na de u staan twee medeklinkers (ss)." }
-          - { id: u5yf, type: listen, topic: klinkerlengte, say: "tack", prompt: "Welk woord hoor je?", options: ["tak", "tack"], answer: 1, shuffle: false }
+          - { id: a2xk, type: mc, topic: klinkerlengte, prompt: "Is de a in **katt** (kat) lang of kort?", options: ["lang", "kort"], answer: 1, shuffle: false, tip: "Na de a staan twee medeklinkers (tt)." }
           - { id: dvvx, type: mc, topic: klemtoon, prompt: "Waar ligt de klemtoon in **studera** (studeren)?", options: ["STU-de-ra", "stu-DE-ra", "stu-de-RA"], answer: 1, shuffle: false, tip: "Werkwoorden op -era: klemtoon op de e van -era." }
           - { id: gndu, type: mc, topic: klemtoon, prompt: "Waar ligt de klemtoon in **kafé** (café)?", options: ["KA-fé", "ka-FÉ"], answer: 1, shuffle: false, tip: "Een leenwoord: klemtoon achteraan, net als in het Nederlands." }
           - { id: zcvb, type: mc, topic: klemtoon, prompt: "Waar ligt de klemtoon in **lärare** (leraar)?", options: ["LÄ-ra-re", "lä-RA-re", "lä-ra-RE"], answer: 0, shuffle: false, tip: "Een gewoon Zweeds woord: klemtoon vooraan." }
