@@ -613,7 +613,7 @@ sections:
         instruction: Beantwoord de vragen. Ze gaan over hoofdstuk 1 tot en met 5 door elkaar.
         shuffle: true
         items:
-          - { id: duv7, type: gap, topic: preteritum, text: "I fredags ___ (ringa) Fleur sin mamma.", gaps: [{ answers: ["ringde"] }] }
+          - { id: duv7, type: gap, topic: preteritum, text: "I fredags ___ (ringa) Fleur sin mamma.", gaps: [{ answers: ["ringde"], feedback: [{ match: "ringer", tip: "*I fredags* (afgelopen vrijdag) is voorbij: gebruik de verleden tijd (preteritum)." }, { match: "ringt", tip: "*I fredags* is een afgesloten moment in het verleden: dan gebruik je preteritum (*ringde*), geen perfekt (*har ringt*)." }] }], explain: "Het signaal is *i fredags* (afgelopen vrijdag): dat is voorbij, dus preteritum." }
           - { id: 7gcz, type: gap, topic: supinum, text: "Har du ___ (dricka) kaffe idag?", gaps: [{ answers: ["druckit"] }] }
           - { id: zqxk, type: gap, topic: possessiv, text: "Är det här ___ jacka? (jouw)", gaps: [{ answers: ["din"], options: ["din", "ditt", "dina"] }] }
           - { id: kgr3, type: gap, topic: hem-hemma, text: "Efter skolan går Nils direkt ___.", gaps: [{ answers: ["hem"], options: ["hem", "hemma"], shuffle: false }] }
@@ -663,7 +663,7 @@ vocab:
   - { sv: "att höra", nl: "horen", ex: "Har du **hört** något om Olle?", exNl: "Heb jij iets over Olle gehoord?" }
   - { sv: "att göra", nl: "doen, maken", ex: "Vad har du **gjort** idag?", exNl: "Wat heb jij vandaag gedaan?" }
   - { sv: "att bli", nl: "worden", ex: "Det har **blivit** kallt.", exNl: "Het is koud geworden." }
-  - { sv: "att prova", nl: "proberen", alt: ["att testa"], ex: "Jag har aldrig **{provat|testat}** att åka skidor.", exNl: "Ik heb nog nooit geprobeerd te skiën." }
+  - { sv: "att prova", nl: "proberen", alt: ["att testa"], ex: "Jag har aldrig **{provat|prövat|testat|försökt}** att åka skidor.", exNl: "Ik heb nog nooit geprobeerd te skiën." }
   - { sv: "att uppleva", nl: "beleven, meemaken", ex: "Vi har **upplevt** mycket i Sverige.", exNl: "We hebben veel meegemaakt in Zweden." }
   - { sv: "att lämna", nl: "achterlaten, verlaten, afgeven", ex: "Har du **lämnat** nyckeln hos grannen?", exNl: "Heb je de sleutel bij de buurman achtergelaten?" }
   - { sv: "att drömma", nl: "dromen", ex: "Jag har alltid **drömt** om att se norrsken.", exNl: "Ik heb er altijd van gedroomd het noorderlicht te zien." }
