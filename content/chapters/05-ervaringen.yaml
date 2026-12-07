@@ -95,7 +95,7 @@ sections:
     exercises:
       - id: perfekt-regelmatig
         title: Perfekt – regelmatig
-        instruction: Vul de supinum in van het werkwoord tussen haakjes.
+        instruction: Vul het supinum in van het werkwoord tussen haakjes (de vorm na *har* in de voltooide tijd).
         topic: supinum
         items:
           - { id: j7dr, type: gap, text: "Jag har ___ (arbeta) länge idag.", gaps: [{ answers: ["arbetat"] }] }
@@ -109,7 +109,7 @@ sections:
 
       - id: supinum-tabel
         title: Sterke en onregelmatige werkwoorden
-        instruction: Vul de supinum in.
+        instruction: Vul het supinum in (de vorm na *har* in de voltooide tijd).
         topic: supinum
         items:
           - id: 6aft
@@ -129,7 +129,7 @@ sections:
 
       - id: perfekt-sterk
         title: Perfekt in een zin
-        instruction: Vul de supinum in.
+        instruction: Vul het supinum in (de vorm na *har* in de voltooide tijd).
         topic: supinum
         shuffle: true
         items:
@@ -613,7 +613,7 @@ sections:
         instruction: Beantwoord de vragen. Ze gaan over hoofdstuk 1 tot en met 5 door elkaar.
         shuffle: true
         items:
-          - { id: duv7, type: gap, topic: preteritum, text: "I fredags ___ (ringa) Fleur sin mamma.", gaps: [{ answers: ["ringde"] }] }
+          - { id: duv7, type: gap, topic: preteritum, text: "I fredags ___ (ringa) Fleur sin mamma.", gaps: [{ answers: ["ringde"], feedback: [{ match: "ringer", tip: "*I fredags* (afgelopen vrijdag) is voorbij: gebruik de verleden tijd (preteritum)." }, { match: "ringt", tip: "*I fredags* is een afgesloten moment in het verleden: dan gebruik je preteritum (*ringde*), geen perfekt (*har ringt*)." }] }], explain: "Het signaal is *i fredags* (afgelopen vrijdag): dat is voorbij, dus preteritum." }
           - { id: 7gcz, type: gap, topic: supinum, text: "Har du ___ (dricka) kaffe idag?", gaps: [{ answers: ["druckit"] }] }
           - { id: zqxk, type: gap, topic: possessiv, text: "Är det här ___ jacka? (jouw)", gaps: [{ answers: ["din"], options: ["din", "ditt", "dina"] }] }
           - { id: kgr3, type: gap, topic: hem-hemma, text: "Efter skolan går Nils direkt ___.", gaps: [{ answers: ["hem"], options: ["hem", "hemma"], shuffle: false }] }
@@ -651,7 +651,7 @@ vocab:
   - { sv: "ett körkort", nl: "een rijbewijs", def: "körkortet", pl: "körkort", ex: "Jag har glömt **körkortet** hemma.", exNl: "Ik heb mijn rijbewijs thuis laten liggen." }
   - { sv: "ett problem", nl: "een probleem", def: "problemet", pl: "problem", ex: "Vi har haft ett **problem** med bilen.", exNl: "We hebben een probleem met de auto gehad." }
   - { sv: "en olycka", nl: "een ongeluk", def: "olyckan", pl: "olyckor", plDef: "olyckorna", ex: "Har du någonsin varit med om en **olycka**?", exNl: "Heb jij ooit een ongeluk meegemaakt?" }
-  - { sv: "en tur", nl: "geluk (toeval)", def: "turen", ex: "Vi har haft **tur** med vädret.", exNl: "We hebben geluk gehad met het weer." }
+  - { sv: "en tur", nl: "mazzel, geluk (toeval)", def: "turen", mass: true, note: "Let op: met lidwoord betekent „en tur” meestal een ritje of tochtje.", ex: "Vi har haft **tur** med vädret.", exNl: "We hebben geluk gehad met het weer." }
   - { sv: "ett vykort", nl: "een ansichtkaart", def: "vykortet", pl: "vykort", ex: "Vi har skickat ett **vykort** till farmor.", exNl: "We hebben oma een ansichtkaart gestuurd." }
   - { sv: "en värld", nl: "een wereld", def: "världen", pl: "världar", ex: "Hon har rest runt hela **världen**.", exNl: "Zij heeft de hele wereld rondgereisd." }
   - { sv: "att resa", nl: "reizen", ex: "Har du **rest** mycket?", exNl: "Heb jij veel gereisd?" }
@@ -663,7 +663,7 @@ vocab:
   - { sv: "att höra", nl: "horen", ex: "Har du **hört** något om Olle?", exNl: "Heb jij iets over Olle gehoord?" }
   - { sv: "att göra", nl: "doen, maken", ex: "Vad har du **gjort** idag?", exNl: "Wat heb jij vandaag gedaan?" }
   - { sv: "att bli", nl: "worden", ex: "Det har **blivit** kallt.", exNl: "Het is koud geworden." }
-  - { sv: "att prova", nl: "proberen", alt: ["att testa"], ex: "Jag har aldrig **{provat|testat}** att åka skidor.", exNl: "Ik heb nog nooit geprobeerd te skiën." }
+  - { sv: "att prova", nl: "proberen", alt: ["att testa"], ex: "Jag har aldrig **{provat|prövat|testat|försökt}** att åka skidor.", exNl: "Ik heb nog nooit geprobeerd te skiën." }
   - { sv: "att uppleva", nl: "beleven, meemaken", ex: "Vi har **upplevt** mycket i Sverige.", exNl: "We hebben veel meegemaakt in Zweden." }
   - { sv: "att lämna", nl: "achterlaten, verlaten, afgeven", ex: "Har du **lämnat** nyckeln hos grannen?", exNl: "Heb je de sleutel bij de buurman achtergelaten?" }
   - { sv: "att drömma", nl: "dromen", ex: "Jag har alltid **drömt** om att se norrsken.", exNl: "Ik heb er altijd van gedroomd het noorderlicht te zien." }

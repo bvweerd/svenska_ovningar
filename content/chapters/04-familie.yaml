@@ -114,7 +114,7 @@ sections:
 
       - id: pret-regelmatig
         title: Verleden tijd – regelmatig
-        instruction: Vul de preteritum in van het werkwoord tussen haakjes.
+        instruction: Vul het preteritum (onvoltooid verleden tijd) in van het werkwoord tussen haakjes.
         topic: preteritum
         items:
           - { id: 95y5, type: gap, text: "Igår ___ (jobba) Fleur hemma.", gaps: [{ answers: ["jobbade"] }] }
@@ -129,7 +129,7 @@ sections:
 
       - id: pret-tabel
         title: Presens en preteritum
-        instruction: Vul de preteritum in.
+        instruction: Vul het preteritum (onvoltooid verleden tijd) in.
         topic: preteritum
         items:
           - id: um4z
@@ -146,7 +146,7 @@ sections:
 
       - id: sterk-tabel
         title: Sterke werkwoorden
-        instruction: Vul de preteritum in. Deze werkwoorden zijn onregelmatig.
+        instruction: Vul het preteritum (onvoltooid verleden tijd) in. Deze werkwoorden zijn onregelmatig.
         topic: starka-verb
         items:
           - id: r65f
@@ -164,7 +164,7 @@ sections:
 
       - id: sterk-in-zin
         title: Sterke werkwoorden in een zin
-        instruction: Vul de preteritum in.
+        instruction: Vul het preteritum (onvoltooid verleden tijd) in.
         topic: starka-verb
         shuffle: true
         items:
@@ -337,7 +337,7 @@ sections:
           - { id: 4vs7, type: gap, text: "Min pappas bror är min ___.", gaps: [{ answers: ["farbror"], feedback: [{ match: "morbror", tip: "Van vaderskant: far-." }] }] }
           - { id: t56g, type: gap, text: "Min mammas syster är min ___.", gaps: [{ answers: ["moster"], feedback: [{ match: "faster", tip: "Van moederskant: moster." }] }] }
           - { id: 6k7t, type: gap, text: "Min pappas pappa är min ___.", gaps: [{ answers: ["farfar"] }] }
-          - { id: 4n7p, type: gap, text: "Min fasters barn är min ___.", gaps: [{ answers: ["kusin"] }] }
+          - { id: 4n7p, type: gap, text: "Min fasters barn är min ___.", gaps: [{ answers: ["kusin"], feedback: [{ match: ["kusiner", "kusinerna"], tip: "Na *min* komt één persoon (enkelvoud): *min kusin*. Zijn het meer kinderen, dan zeg je *mina kusiner*." }] }] }
           - { id: zb9h, type: gap, text: "Min bror och min syster är mina ___.", gaps: [{ answers: ["syskon"] }] }
           - { id: 4fy5, type: gap, text: "Min mammas bror är min ___.", gaps: [{ answers: ["morbror"], feedback: [{ match: "farbror", tip: "Van moederskant: mor-." }] }] }
           - { id: ck65, type: gap, text: "Min pappas mamma är min ___.", gaps: [{ answers: ["farmor"], feedback: [{ match: "mormor", tip: "Van vaderskant: far-." }] }] }
@@ -664,7 +664,7 @@ vocab:
   - { sv: "ett syskon", nl: "een broer of zus", def: "syskonet", pl: "syskon", ex: "Har du några **syskon**?", exNl: "Heb jij broers of zussen?" }
   - { sv: "en farbror", nl: "een oom (broer van je vader; van moederskant: morbror)", def: "farbrodern", pl: "farbröder", alt: ["en morbror"], ex: "Min **{farbror|morbror}** heter Kees.", exNl: "Mijn oom heet Kees." }
   - { sv: "en faster", nl: "een tante (zus van je vader; van moederskant: moster)", def: "fastern", pl: "fastrar", alt: ["en moster"], ex: "Min **{faster|moster}** bor i Malmö.", exNl: "Mijn tante woont in Malmö." }
-  - { sv: "en sambo", nl: "een partner (samenwonend, niet getrouwd)", def: "sambon", pl: "sambor", plDef: "samborna", ex: "Min bror och hans **sambo** har en hund.", exNl: "Mijn broer en zijn partner hebben een hond." }
+  - { sv: "en sambo", nl: "een partner (samenwonend, niet getrouwd)", def: "sambon", pl: "sambor", plDef: "samborna", ex: "Min bror och hans **{sambo|partner}** har en hund.", exNl: "Mijn broer en zijn partner hebben een hond." }
   - { sv: "en pojkvän", nl: "een vriendje (relatie), een vriend", def: "pojkvännen", pl: "pojkvänner", ex: "Wilma har en **pojkvän**.", exNl: "Wilma heeft een vriendje." }
   - { sv: "en flickvän", nl: "een vriendinnetje (relatie), een vriendin", def: "flickvännen", pl: "flickvänner", ex: "Min bror har en ny **flickvän**.", exNl: "Mijn broer heeft een nieuw vriendinnetje." }
   - { sv: "en pojke", nl: "een jongen", def: "pojken", pl: "pojkar", alt: ["en kille"], ex: "Nils är en glad **{pojke|kille}**.", exNl: "Nils is een vrolijke jongen." }
@@ -672,7 +672,7 @@ vocab:
   - { sv: "en bebis", nl: "een baby", def: "bebisen", pl: "bebisar", alt: ["en baby"], ex: "Min syster fick en **{bebis|baby}** i maj.", exNl: "Mijn zus kreeg in mei een baby." }
   - { sv: "en tvilling", nl: "een tweelingbroer, een tweelingzus", def: "tvillingen", pl: "tvillingar", ex: "Anna och Eva är **tvillingar**.", exNl: "Anna en Eva zijn tweelingzussen." }
   - { sv: "en födelsedag", nl: "een verjaardag", def: "födelsedagen", pl: "födelsedagar", ex: "Grattis på **födelsedagen**!", exNl: "Gefeliciteerd met je verjaardag!" }
-  - { sv: "en släkt", nl: "de familie (alle verwanten)", def: "släkten", pl: "släkter", ex: "Hela **släkten** kom till festen.", exNl: "De hele familie kwam naar het feest." }
+  - { sv: "en släkt", nl: "de familie (alle verwanten)", def: "släkten", pl: "släkter", ex: "Hela **{släkten|familjen}** kom till festen.", exNl: "De hele familie kwam naar het feest." }
   - { sv: "ett bröllop", nl: "een bruiloft", def: "bröllopet", pl: "bröllop", plDef: "bröllopen", ex: "**Bröllopet** var i juni.", exNl: "De bruiloft was in juni." }
   - { sv: "att fylla år", nl: "jarig zijn", ex: "Wilma **fyllde år** igår.", exNl: "Wilma was gisteren jarig." }
   - { sv: "att fira", nl: "vieren", ex: "Vi **firade** mammas födelsedag.", exNl: "We vierden mama's verjaardag." }
@@ -682,7 +682,7 @@ vocab:
   - { sv: "att gifta sig", nl: "trouwen", ex: "Ingrid och Olle **gifte sig** 2005.", exNl: "Ingrid en Olle trouwden in 2005." }
   - { sv: "att födas", nl: "geboren worden", ex: "Jag **föddes** i Leiden.", exNl: "Ik ben in Leiden geboren." }
   - { sv: "att växa upp", nl: "opgroeien", ex: "Bram **växte upp** i Groningen.", exNl: "Bram groeide op in Groningen." }
-  - { sv: "att hälsa på", nl: "op bezoek gaan (bij)", ex: "Vi **hälsade på** mormor i helgen.", exNl: "Afgelopen weekend gingen we bij oma op bezoek." }
+  - { sv: "att hälsa på", nl: "op bezoek gaan (bij)", ex: "Vi **{hälsade på|hälsade på hos|besökte|var hos}** mormor i helgen.", exNl: "Afgelopen weekend gingen we bij oma op bezoek." }
   - { sv: "att likna", nl: "lijken op", ex: "Du **liknar** din pappa!", exNl: "Jij lijkt op je vader!" }
   - { sv: "att ta hand om", nl: "zorgen voor", ex: "Morfar **tog hand om** barnen.", exNl: "Opa zorgde voor de kinderen." }
   - { sv: "att ge", nl: "geven", ex: "Vi **gav** henne en bok.", exNl: "We gaven haar een boek." }

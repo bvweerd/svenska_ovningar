@@ -354,10 +354,11 @@ sections:
                 topic: frekvens
                 prompt: "**Körledaren:** Sjunger du ofta? — *Zeg dat je vaak thuis zingt, maar nooit in een koor.*"
                 answers:
-                  - "[Ja, ]jag sjunger ofta hemma[,] men {aldrig i {[en ]|någon }kör|jag sjunger aldrig i {[en ]|någon }kör}."
+                  - "[Ja, ]jag sjunger ofta hemma[,] men {aldrig i {en |någon |}kör|jag sjunger aldrig i {en |någon |}kör}."
                 feedback:
                   - { contains: ["jag ofta sjunger", "jag aldrig sjunger"], tip: "*ofta* en *aldrig* staan ná het werkwoord: *jag sjunger ofta*." }
-                  - { contains: ["inte i en kör", "aldrig i ett kör"], tip: "Nooit = *aldrig*, en *kör* is een en-woord: *aldrig i en kör*." }
+                  - { contains: ["inte i en kör", "inte i någon kör"], tip: "Nooit = *aldrig*: *aldrig i en kör*." }
+                  - { contains: "ett kör", tip: "*kör* is een en-woord: *en kör*." }
                   - { contains: "hem ", tip: "Thuis (waar je bent) = *hemma*. *hem* is naar huis." }
               - type: mc
                 topic: objekt
@@ -495,12 +496,12 @@ sections:
 
       - id: herhaling-uitspraak
         title: Uitspraak herhalen
-        instruction: Uitspraak uit hoofdstuk 0. Bij de luistervraag spreekt de computerstem het woord uit; die klinkt niet altijd helemaal natuurlijk.
+        instruction: Uitspraak uit hoofdstuk 0.
         shuffle: true
         items:
           - { id: ekqe, type: mc, topic: klinkerlengte, prompt: "Is de o in **bok** (boek) lang of kort?", options: ["lang", "kort"], answer: 0, shuffle: false, tip: "Na de o staat maar één medeklinker." }
           - { id: udvk, type: mc, topic: klinkerlengte, prompt: "Is de u in **buss** (bus) lang of kort?", options: ["lang", "kort"], answer: 1, shuffle: false, tip: "Na de u staan twee medeklinkers (ss)." }
-          - { id: u5yf, type: listen, topic: klinkerlengte, say: "tack", prompt: "Welk woord hoor je?", options: ["tak", "tack"], answer: 1, shuffle: false }
+          - { id: a2xk, type: mc, topic: klinkerlengte, prompt: "Is de a in **katt** (kat) lang of kort?", options: ["lang", "kort"], answer: 1, shuffle: false, tip: "Na de a staan twee medeklinkers (tt)." }
           - { id: dvvx, type: mc, topic: klemtoon, prompt: "Waar ligt de klemtoon in **studera** (studeren)?", options: ["STU-de-ra", "stu-DE-ra", "stu-de-RA"], answer: 1, shuffle: false, tip: "Werkwoorden op -era: klemtoon op de e van -era." }
           - { id: gndu, type: mc, topic: klemtoon, prompt: "Waar ligt de klemtoon in **kafé** (café)?", options: ["KA-fé", "ka-FÉ"], answer: 1, shuffle: false, tip: "Een leenwoord: klemtoon achteraan, net als in het Nederlands." }
           - { id: zcvb, type: mc, topic: klemtoon, prompt: "Waar ligt de klemtoon in **lärare** (leraar)?", options: ["LÄ-ra-re", "lä-RA-re", "lä-ra-RE"], answer: 0, shuffle: false, tip: "Een gewoon Zweeds woord: klemtoon vooraan." }
@@ -526,7 +527,7 @@ vocab:
   - { sv: "ett spel", nl: "een spel, een spelletje", def: "spelet", pl: "spel", ex: "Ska vi spela ett **spel**?", exNl: "Zullen we een spelletje doen?" }
   - { sv: "en gitarr", nl: "een gitaar", def: "gitarren", pl: "gitarrer", ex: "Wilma spelar **gitarr**.", exNl: "Wilma speelt gitaar." }
   - { sv: "ett piano", nl: "een piano", def: "pianot", pl: "pianon", ex: "Nils spelar **piano**.", exNl: "Nils speelt piano." }
-  - { sv: "en låt", nl: "een liedje, een nummer", def: "låten", pl: "låtar", ex: "Vilken **låt** sjunger ni?", exNl: "Welk liedje zingen jullie?" }
+  - { sv: "en låt", nl: "een liedje, een nummer", def: "låten", pl: "låtar", ex: "Vilken **{låt|sång}** sjunger ni?", exNl: "Welk liedje zingen jullie?" }
   - { sv: "ett gym", nl: "een sportschool", def: "gymmet", pl: "gym", ex: "Hon tränar på **{gymmet|gym}** tre gånger i veckan.", exNl: "Zij traint drie keer per week in de sportschool." }
   - { sv: "en simhall", nl: "een zwembad (overdekt)", def: "simhallen", pl: "simhallar", ex: "**Simhallen** öppnar klockan sju.", exNl: "Het zwembad gaat om zeven uur open." }
   - { sv: "en teater", nl: "een theater, een schouwburg", def: "teatern", pl: "teatrar", ex: "Ingrid går ofta på **{teater|teatern}**.", exNl: "Ingrid gaat vaak naar het theater." }
@@ -550,7 +551,7 @@ vocab:
   - { sv: "att fotografera", nl: "fotograferen", ex: "Bram **fotograferar** gärna.", exNl: "Bram fotografeert graag." }
   - { sv: "att vinna", nl: "winnen", ex: "Vem **vinner** matchen?", exNl: "Wie wint de wedstrijd?" }
   - { sv: "att förlora", nl: "verliezen (een wedstrijd)", ex: "Ibland **förlorar** vi.", exNl: "Soms verliezen we." }
-  - { sv: "att koppla av", nl: "ontspannen", ex: "Jag **kopplar av** med en bok.", exNl: "Ik ontspan met een boek." }
+  - { sv: "att koppla av", nl: "ontspannen", ex: "Jag **{kopplar av|slappnar av}** med en bok.", exNl: "Ik ontspan met een boek." }
   - { sv: "att öva", nl: "oefenen", ex: "Wilma **övar** på gitarren varje dag.", exNl: "Wilma oefent elke dag op haar gitaar." }
   - { sv: "alltid", nl: "altijd", ex: "Olle dricker **alltid** kaffe på morgonen.", exNl: "Olle drinkt 's ochtends altijd koffie." }
   - { sv: "ofta", nl: "vaak", ex: "Vi äter **ofta** pizza på fredagar.", exNl: "Op vrijdag eten we vaak pizza." }

@@ -765,7 +765,7 @@ vocab:
   - { sv: "en mage", nl: "een buik, een maag", def: "magen", pl: "magar", plDef: "magarna", ex: "Barnet har ont i **magen**.", exNl: "Het kind heeft pijn in zijn buik." }
   - { sv: "en rygg", nl: "een rug", def: "ryggen", pl: "ryggar", plDef: "ryggarna", ex: "Pappa har ont i **ryggen**.", exNl: "Papa heeft pijn in zijn rug." }
   - { sv: "en hals", nl: "een hals, een keel", def: "halsen", pl: "halsar", plDef: "halsarna", ex: "Jag har ont i **halsen**.", exNl: "Ik heb keelpijn." }
-  - { sv: "en läkare", nl: "een arts, een dokter", def: "läkaren", pl: "läkare", plDef: "läkarna", ex: "Min syster är **läkare**.", exNl: "Mijn zus is arts." }
+  - { sv: "en läkare", nl: "een arts, een dokter", def: "läkaren", pl: "läkare", plDef: "läkarna", ex: "Min syster är **{läkare|doktor}**.", exNl: "Mijn zus is arts." }
   - { sv: "en vårdcentral", nl: "een huisartsenpraktijk, een gezondheidscentrum", def: "vårdcentralen", pl: "vårdcentraler", plDef: "vårdcentralerna", ex: "Jag ringer **vårdcentralen** imorgon.", exNl: "Ik bel morgen de huisartsenpraktijk." }
   - { sv: "ett apotek", nl: "een apotheek", def: "apoteket", pl: "apotek", plDef: "apoteken", ex: "Jag köper tabletter på **apoteket**.", exNl: "Ik koop tabletten bij de apotheek." }
   - { sv: "en tablett", nl: "een tablet (medicijn), een pil", def: "tabletten", pl: "tabletter", plDef: "tabletterna", ex: "Ta två **tabletter** på morgonen.", exNl: "Neem 's ochtends twee tabletten." }
@@ -839,7 +839,7 @@ vocab:
   - { sv: "en termometer", nl: "een thermometer", def: "termometern", pl: "termometrar", plDef: "termometrarna", ex: "**Termometern** visar trettionio grader.", exNl: "De thermometer geeft negenendertig graden aan." }
   - { sv: "en patient", nl: "een patiënt", def: "patienten", pl: "patienter", plDef: "patienterna", ex: "Läkaren har många **patienter** idag.", exNl: "De arts heeft vandaag veel patiënten." }
   - { sv: "en influensa", nl: "griep", def: "influensan", mass: true, ex: "Hela familjen har **influensa**.", exNl: "Het hele gezin heeft griep." }
-  - { sv: "en värk", nl: "(aanhoudende) pijn", def: "värken", mass: true, ex: "**Värken** i ryggen går inte över.", exNl: "De pijn in mijn rug gaat niet over." }
+  - { sv: "en värk", nl: "(aanhoudende) pijn", def: "värken", mass: true, ex: "**{Värken|Smärtan}** i ryggen går inte över.", exNl: "De pijn in mijn rug gaat niet over." }
   - { sv: "en motion", nl: "beweging (sport)", def: "motionen", mass: true, ex: "Läkaren säger att jag behöver mer **motion**.", exNl: "De dokter zegt dat ik meer beweging nodig heb." }
   - { sv: "en hälsa", nl: "de gezondheid", def: "hälsan", mass: true, ex: "Motion är bra för **hälsan**.", exNl: "Beweging is goed voor je gezondheid." }
   - { sv: "att sätta", nl: "zetten, doen (op een plek)", ex: "Pappa **sätter** barnet på stolen.", exNl: "Papa zet het kind op de stoel." }
@@ -847,7 +847,7 @@ vocab:
   - { sv: "att lyfta", nl: "tillen, optillen", ex: "Jag kan inte **lyfta** armen, det gör ont.", exNl: "Ik kan mijn arm niet optillen, het doet pijn." }
   - { sv: "att hoppa", nl: "springen (omhoog), huppelen", ex: "Barnen **hoppar** i sängen.", exNl: "De kinderen springen op het bed." }
   - { sv: "att röra", nl: "aanraken; bewegen", ex: "**Rör** inte såret!", exNl: "Raak het wondje niet aan!" }
-  - { sv: "att ramla", nl: "vallen", ex: "Morfar **ramlade** i trappan och bröt armen.", exNl: "Opa viel van de trap en brak zijn arm." }
+  - { sv: "att ramla", nl: "vallen", ex: "Morfar **{ramlade|föll}** i trappan och bröt armen.", exNl: "Opa viel van de trap en brak zijn arm." }
   - { sv: "att halka", nl: "uitglijden", ex: "Jag **halkade** på isen och skadade knät.", exNl: "Ik gleed uit op het ijs en bezeerde mijn knie." }
   - { sv: "att svälja", nl: "slikken", ex: "Det gör ont när jag **sväljer**.", exNl: "Het doet pijn als ik slik." }
   - { sv: "att nysa", nl: "niezen", ex: "Jag **nyser** hela tiden, jag tror att jag är allergisk.", exNl: "Ik nies de hele tijd, ik denk dat ik allergisch ben." }

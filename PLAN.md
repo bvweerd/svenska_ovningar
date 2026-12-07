@@ -150,10 +150,16 @@ Geen grammatica uit een later hoofdstuk (ook getest).
   ≤ 60; oude voortgang omgezet en gespreid (`migrateSrs`); herkennen niet in de herhaling; herhaling per doos geteld
   (`herhaling/…/doos-N/…`). Open: na 1–2 weken tellingen beslissen over eerste wachttijd (10 dagen) en één kaart per
   oefening × onderwerp voor grammatica (kan-doen dan per kaart tellen).
+- **Uitslag** (#39): een vraag met meer vakjes of stappen die deels meteen goed was, staat onder „Bijna goed”
+  met het percentage, niet als fout; een tabel heet in de lijst naar zijn eerste kolom.
 - **Browsers tellen**: één anoniem event per browser (`nieuw/<jjjj-mm>`, `nieuw/al-bezig`), in `npm run stats`.
 - **Techniek**: code in lagen met register van vraagtypen (`ARCHITECTURE.md`), store, rooktest in de browser,
   UI-tests (dekking ±85%), spellingtest (hunspell); voortgang samenvoegen en synchroniseren via de Worker en
   Cloudflare D1 (`worker/README.md` in de B-repo).
+- **Toon antwoord** staat er al na de eerste fout (opnieuw proberen kan ook; telt dan niet als in één keer goed).
+- **Instaptoets**: vragen van overgeslagen oefeningen tellen als gedaan; zelf afmaken vervangt „✓ instap” door je score.
+- **Opdracht boven een vraag** goed leesbaar (telefoon: twee regels, tik voor de rest); grammaticatermen met Nederlandse uitleg; tegels slepen zonder tekstselectie.
+- **Klinkerlengte**: geen luistervragen meer (computerstem maakt lang/kort niet hoorbaar); alleen via de spelling.
 
 Alles met taalreview.
 

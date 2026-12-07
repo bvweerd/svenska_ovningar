@@ -272,18 +272,6 @@ sections:
     title: Luisteren
     intro: Deze oefeningen gebruiken de voorleesfunctie van je browser. Werkt dat niet goed, kijk dan bij „Luisteren instellen”.
     exercises:
-      - id: luisteren-lengte
-        title: "Luisteren: lang of kort?"
-        instruction: Luister en kies het woord dat je hoort.
-        topic: klinkerlengte
-        shuffle: true
-        items:
-          - { id: j4fw, type: listen, say: "tak", options: ["tak", "tack"], answer: 0 }
-          - { id: kezd, type: listen, say: "glass", options: ["glass", "glas"], answer: 0 }
-          - { id: zpf3, type: listen, say: "full", options: ["full", "ful"], answer: 0 }
-          - { id: dhzb, type: listen, say: "vitt", options: ["vitt", "vit"], answer: 0 }
-          - { id: swrs, type: listen, say: "mat", options: ["mat", "matt"], answer: 0 }
-
       - id: luisteren-accent
         title: "Luisteren: accent 1 of accent 2?"
         instruction: Luister naar het woord en kies welk woordaccent je hoort. Let op, het is een computerstem.
