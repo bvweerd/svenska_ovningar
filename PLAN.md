@@ -158,7 +158,7 @@ Geen grammatica uit een later hoofdstuk (ook getest).
   Cloudflare D1 (`worker/README.md` in de B-repo).
 - **Toon antwoord** staat er al na de eerste fout (opnieuw proberen kan ook; telt dan niet als in één keer goed).
 - **Instaptoets**: vragen van overgeslagen oefeningen tellen als gedaan; zelf afmaken vervangt „✓ instap” door je score.
-- **Opdracht boven een vraag** goed leesbaar (telefoon: twee regels, tik voor de rest); grammaticatermen met Nederlandse uitleg; tegels slepen zonder tekstselectie; lang of wiebelend tikken op een tablet blijft een tik.
+- **Opdracht boven een vraag** goed leesbaar (telefoon: twee regels, tik voor de rest); grammaticatermen met Nederlandse uitleg; tegels slepen zonder tekstselectie; lang of wiebelend tikken op een tablet blijft een tik; een tabel met een paar foute vakjes blijft „bijna goed”, ook na Toon antwoord (#58); bij „Kies i en vertaal” is i een tegel (#57).
 - **Klinkerlengte**: geen luistervragen meer (computerstem maakt lang/kort niet hoorbaar); alleen via de spelling.
 
 Alles met taalreview.

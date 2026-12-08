@@ -168,7 +168,7 @@ sections:
             type: steps
             steps:
               - { type: mc, prompt: "We wonen hier al twee jaar. Welke uitdrukking?", options: ["om", "för … sedan", "i", "på"], answer: 2, shuffle: false, tip: "Hoe lang iets al duurt: i." }
-              - { type: translate, prompt: "Vertaal: We wonen hier al twee jaar.", answers: ["Vi har bott här [i ]två år."], feedback: [{ contains: "på två år", tip: "(Al) twee jaar lang: *två år* of *i två år*, niet *på*." }, { contains: "Vi bor här", tip: "Het loopt tot nu door: perfekt, Vi har bott." }] }
+              - { type: translate, prompt: "Vertaal: We wonen hier al twee jaar.", answers: ["Vi har bott här i två år.", "Vi har bott här två år."], feedback: [{ contains: "på två år", tip: "(Al) twee jaar lang: *två år* of *i två år*, niet *på*." }, { contains: "Vi bor här", tip: "Het loopt tot nu door: perfekt, Vi har bott." }] }
           - id: ecmc
             type: steps
             steps:
@@ -193,7 +193,7 @@ sections:
             type: steps
             steps:
               - { type: mc, prompt: "Wilma las een uur lang. Welke uitdrukking?", options: ["om", "för … sedan", "i", "på"], answer: 2, shuffle: false, tip: "Hoe lang iets duurde: i." }
-              - { type: translate, prompt: "Vertaal: Wilma las een uur lang.", answers: ["Wilma läste [i ]en timme."], feedback: [{ contains: "på en timme", tip: "Hoe lang ze las: *en timme* of *i en timme*. *På en timme* = binnen een uur." }] }
+              - { type: translate, prompt: "Vertaal: Wilma las een uur lang.", answers: ["Wilma läste i en timme.", "Wilma läste en timme."], feedback: [{ contains: "på en timme", tip: "Hoe lang ze las: *en timme* of *i en timme*. *På en timme* = binnen een uur." }] }
           - id: yqxk
             type: steps
             steps:
