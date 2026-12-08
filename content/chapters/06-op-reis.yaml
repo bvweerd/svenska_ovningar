@@ -653,7 +653,7 @@ vocab:
   - { sv: "att köra", nl: "(zelf) rijden", ex: "Pappa **kör** bil till Norge.", exNl: "Papa rijdt met de auto naar Noorwegen." }
   - { sv: "att flyga", nl: "vliegen", ex: "Vi **flög** till London förra året.", exNl: "We vlogen vorig jaar naar Londen." }
   - { sv: "att betala", nl: "betalen", ex: "Jag **betalar** med kort.", exNl: "Ik betaal met de kaart." }
-  - { sv: "att kosta", nl: "kosten", ex: "Vad **kostar** biljetten?", exNl: "Wat kost het kaartje?" }
+  - { sv: "att kosta", nl: "kosten (een prijs hebben)", ex: "Vad **kostar** biljetten?", exNl: "Wat kost het kaartje?" }
   - { sv: "att boka", nl: "boeken, reserveren", ex: "Jag har **bokat** ett rum på hotellet.", exNl: "Ik heb een kamer in het hotel geboekt." }
   - { sv: "att byta", nl: "overstappen, ruilen", ex: "Du måste **byta** tåg i Göteborg.", exNl: "Je moet in Göteborg overstappen." }
   - { sv: "att stiga av", nl: "uitstappen", ex: "Jag **{stiger av|går av}** vid nästa hållplats.", exNl: "Ik stap bij de volgende halte uit." }
