@@ -667,7 +667,7 @@ sections:
           - { id: ftuh, type: gap, help: "Bepaald meervoud: meestal **-na** achter het meervoud.", topic: plural, text: "Olle köper tre tidningar. ___ (tidningar, bepaald) ligger på bordet.", gaps: [{ answers: ["Tidningarna"] }] }
           - { id: wb5r, type: clock, topic: klockan, time: "05:45" }
           - { id: hmg2, type: mc, topic: modala, prompt: "Welke zin is goed?", options: ["Idag måste jag jobba.", "Idag jag måste jobba.", "Idag måste jobba jag."], answer: 0, tip: "Werkwoord op plaats 2, dan het onderwerp, de infinitief achteraan." }
-          - { id: m7b3, type: translate, topic: inte, prompt: "Ik spreek niet zo goed Zweeds.", answers: ["Jag {talar|pratar|kan} inte så bra svenska.", "Jag {talar|pratar|kan} inte svenska så bra."] }
+          - { id: m7b3, type: translate, topic: inte, prompt: "Ik spreek niet zo goed Zweeds.", answers: ["Jag {talar|pratar|kan} inte så bra svenska.", "Jag {talar|pratar|kan} inte svenska så bra.", "Jag kan inte {tala|prata} så bra svenska.", "Jag kan inte {tala|prata} svenska så bra."] }
           - { id: zqhy, type: gap, topic: pronomen, text: "Fleur och Bram har ett hus. ___ ligger i Västerås.", gaps: [{ answers: ["Det"], options: ["Det", "Den", "De"] }] }
           - { id: 5q8e, type: gap, topic: imperativ, text: "Nils, ___ (sova) nu!", gaps: [{ answers: ["sov"], feedback: [{ match: ["sova", "sover"], tip: "sova – sover: haal de -a weg." }] }] }
 
