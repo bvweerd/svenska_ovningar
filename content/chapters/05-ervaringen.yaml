@@ -526,9 +526,9 @@ sections:
                 topic: supinum
                 prompt: "**Ingrid:** Har du tappat en nyckel förut? — *Zeg dat je nog nooit een sleutel kwijt bent geweest.*"
                 answers:
-                  - "[Nej, ]jag har aldrig tappat {en|någon} nyckel[ {förut|tidigare}]."
-                  - "Nej, aldrig[ {förut|tidigare}]."
-                  - "Nej, det har jag aldrig gjort[ {förut|tidigare}]."
+                  - "[Nej, ]jag har aldrig tappat {en|någon} nyckel[ {förut|tidigare|förr}]."
+                  - "Nej, aldrig[ {förut|tidigare|förr}]."
+                  - "Nej, det har jag aldrig gjort[ {förut|tidigare|förr}]."
                 feedback:
                   - { contains: ["jag tappade aldrig", "jag tappar aldrig"], tip: "Een ervaring zonder tijdstip (ooit, nooit): perfekt, *jag har aldrig tappat …*" }
                   - { contains: ["har aldrig tappa ", "har aldrig tappade"], tip: "Na *har* komt het supinum: *har tappat*." }

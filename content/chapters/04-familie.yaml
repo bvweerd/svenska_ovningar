@@ -691,7 +691,7 @@ vocab:
   - { sv: "att gråta", nl: "huilen", ex: "Bebisen **grät** hela natten.", exNl: "De baby huilde de hele nacht." }
   - { sv: "igår", nl: "gisteren", alt: ["i går"], ex: "Jag ringde mamma **{igår|i går}**.", exNl: "Ik heb gisteren mama gebeld." }
   - { sv: "förra veckan", nl: "vorige week", ex: "Vi var i Göteborg **förra veckan**.", exNl: "Vorige week waren we in Göteborg." }
-  - { sv: "förut", nl: "vroeger, eerder", alt: ["tidigare"], ex: "**{Förut|Tidigare}** bodde vi i Utrecht.", exNl: "Vroeger woonden we in Utrecht." }
+  - { sv: "förut", nl: "vroeger, eerder", alt: ["tidigare"], ex: "**{Förut|Tidigare|Förr}** bodde vi i Utrecht.", exNl: "Vroeger woonden we in Utrecht." }
   - { sv: "förra året", nl: "vorig jaar", alt: ["i fjol"], ex: "Vi firade jul hos farmor **{förra året|i fjol}**.", exNl: "Vorig jaar vierden we kerst bij oma." }
   - { sv: "då", nl: "toen, dan", ex: "**Då** bodde vi i Delft.", exNl: "Toen woonden we in Delft." }
   - { sv: "länge", nl: "lang (tijd)", ex: "Vi pratade **länge** i telefon.", exNl: "We hebben lang gebeld." }
