@@ -430,11 +430,11 @@ sections:
         instruction: Geef een ontkennend antwoord op de vraag. Begin met *Nej*.
         topic: inte
         items:
-          - { id: yq59, type: translate, prompt: "Kommer Bram från Belgien?", answers: ["[Nej, ]{han|Bram} kommer inte från Belgien.", "[Nej, ]det gör {han|Bram} inte."] }
-          - { id: edxw, type: translate, prompt: "Bor Ingrid i Stockholm?", answers: ["[Nej, ]{hon|Ingrid} bor inte i Stockholm.", "[Nej, ]det gör {hon|Ingrid} inte."] }
-          - { id: f8rz, type: translate, prompt: "Talar ni finska?", answers: ["[Nej, ]vi {talar|pratar} inte finska.", "[Nej, ]det gör vi inte."], feedback: [{ contains: "ni talar inte", tip: "De vraag is aan jullie gesteld (ni). In het antwoord spreek je over jezelf: vi." }] }
-          - { id: 839u, type: translate, prompt: "Är Nils trött?", answers: ["[Nej, ]{han|Nils} är inte trött.", "[Nej, ]det är {han|Nils} inte."] }
-          - { id: s6jq, type: translate, prompt: "Jobbar du i en butik?", answers: ["[Nej, ]jag {jobbar|arbetar} inte i en butik.", "[Nej, ]det gör jag inte."], feedback: [{ contains: "du jobbar inte", tip: "Je antwoordt over jezelf: du wordt jag." }] }
+          - { id: yq59, type: translate, tileStart: "Nej,", prompt: "Kommer Bram från Belgien?", answers: ["[Nej, ]{han|Bram} kommer inte från Belgien.", "[Nej, ]det gör {han|Bram} inte."] }
+          - { id: edxw, type: translate, tileStart: "Nej,", prompt: "Bor Ingrid i Stockholm?", answers: ["[Nej, ]{hon|Ingrid} bor inte i Stockholm.", "[Nej, ]det gör {hon|Ingrid} inte."] }
+          - { id: f8rz, type: translate, tileStart: "Nej,", prompt: "Talar ni finska?", answers: ["[Nej, ]vi {talar|pratar} inte finska.", "[Nej, ]det gör vi inte."], feedback: [{ contains: "ni talar inte", tip: "De vraag is aan jullie gesteld (ni). In het antwoord spreek je over jezelf: vi." }] }
+          - { id: 839u, type: translate, tileStart: "Nej,", prompt: "Är Nils trött?", answers: ["[Nej, ]{han|Nils} är inte trött.", "[Nej, ]det är {han|Nils} inte."] }
+          - { id: s6jq, type: translate, tileStart: "Nej,", prompt: "Jobbar du i en butik?", answers: ["[Nej, ]jag {jobbar|arbetar} inte i en butik.", "[Nej, ]det gör jag inte."], feedback: [{ contains: "du jobbar inte", tip: "Je antwoordt over jezelf: du wordt jag." }] }
           - id: pv56
             type: steps
             steps:
@@ -445,8 +445,8 @@ sections:
                 shuffle: false
                 tip: "Bij inversie staat het onderwerp na het werkwoord; inte komt ná het onderwerp."
               - { type: translate, prompt: "Vertaal: Nu woont hij niet in Nederland.", answers: ["Nu bor han inte i {Nederländerna|Holland}."] }
-          - { id: xarn, type: translate, prompt: "Heter hon Wilma?", answers: ["[Nej, ]hon heter inte Wilma.", "[Nej, ]det gör hon inte."] }
-          - { id: crfg, type: translate, prompt: "Har du en katt?", answers: ["[Nej, ]jag har {ingen katt|inte någon katt}.", "[Nej, ]det har jag inte."], feedback: [{ contains: "du har", tip: "Je antwoordt over jezelf: du wordt jag." }, { contains: "inte en katt", retry: true, tip: "Dat kan als tegenstelling (*inte en katt, utan två*), maar gewoon „geen kat” is in het Zweeds *ingen katt* (of *inte någon katt*). Probeer het nog eens." }] }
+          - { id: xarn, type: translate, tileStart: "Nej,", prompt: "Heter hon Wilma?", answers: ["[Nej, ]hon heter inte Wilma.", "[Nej, ]det gör hon inte."] }
+          - { id: crfg, type: translate, tileStart: "Nej,", prompt: "Har du en katt?", answers: ["[Nej, ]jag har {ingen katt|inte någon katt}.", "[Nej, ]det har jag inte."], feedback: [{ contains: "du har", tip: "Je antwoordt over jezelf: du wordt jag." }, { contains: "inte en katt", retry: true, tip: "Dat kan als tegenstelling (*inte en katt, utan två*), maar gewoon „geen kat” is in het Zweeds *ingen katt* (of *inte någon katt*). Probeer het nog eens." }] }
 
       - id: en-ett-bepaald
         title: En of ett? En de bepaalde vorm
