@@ -660,7 +660,7 @@ vocab:
   - { sv: "försenad", nl: "vertraagd", ex: "Bussen är tio minuter **försenad**.", exNl: "De bus heeft tien minuten vertraging." }
   - { sv: "tur och retur", nl: "retour", ex: "En biljett **tur och retur**, tack.", exNl: "Een retourkaartje, graag." }
   - { sv: "en flygplats", nl: "een vliegveld, een luchthaven", def: "flygplatsen", pl: "flygplatser", ex: "Hur kommer jag till **flygplatsen**?", exNl: "Hoe kom ik bij het vliegveld?" }
-  - { sv: "ett pass", nl: "een paspoort", def: "passet", pl: "pass", ex: "Glöm inte **passet**!", exNl: "Vergeet je paspoort niet!" }
+  - { sv: "ett pass", nl: "een paspoort", def: "passet", pl: "pass", ex: "Glöm inte **{passet|ditt pass}**!", exNl: "Vergeet je paspoort niet!" }
   - { sv: "ett bagage", nl: "bagage", def: "bagaget", ex: "Var kan jag hämta mitt **bagage**?", exNl: "Waar kan ik mijn bagage ophalen?" }
   - { sv: "en perrong", nl: "een perron", def: "perrongen", pl: "perronger", ex: "Vi väntar på **perrongen**.", exNl: "We wachten op het perron." }
   - { sv: "en avgång", nl: "een vertrek (van trein, bus, vlucht)", def: "avgången", pl: "avgångar", plDef: "avgångarna", ex: "Nästa **avgång** är klockan tio.", exNl: "Het volgende vertrek is om tien uur." }
