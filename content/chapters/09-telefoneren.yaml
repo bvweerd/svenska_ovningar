@@ -652,7 +652,7 @@ vocab:
   - { sv: "en länk", nl: "een link", def: "länken", pl: "länkar", plDef: "länkarna", ex: "Jag skickar **länken** till dig på sms.", exNl: "Ik stuur je de link per sms." }
   - { sv: "en bild", nl: "een afbeelding, een foto", alt: ["ett foto"], def: "bilden", pl: "bilder", plDef: "bilderna", ex: "Wilma skickade en **bild** från stranden.", exNl: "Wilma stuurde een foto van het strand." }
   - { sv: "ett program", nl: "een programma", def: "programmet", pl: "program", plDef: "programmen", ex: "Vilket **program** använder du för mejl?", exNl: "Welk programma gebruik je voor e-mail?" }
-  - { sv: "ett nät", nl: "een net (nätet = het internet)", def: "nätet", pl: "nät", plDef: "näten", ex: "Jag läste om det på **{nätet|internet}**.", exNl: "Ik heb erover gelezen op internet." }
+  - { sv: "ett nät", nl: "een net", note: "Nätet is ook: het internet.", def: "nätet", pl: "nät", plDef: "näten", ex: "Jag läste om det på **{nätet|internet}**.", exNl: "Ik heb erover gelezen op internet." }
   - { sv: "en sida", nl: "een pagina; een kant", def: "sidan", pl: "sidor", plDef: "sidorna", ex: "Boken har trehundra **sidor**.", exNl: "Het boek heeft driehonderd bladzijden." }
   - { sv: "en fil", nl: "een bestand (op de computer)", def: "filen", pl: "filer", plDef: "filerna", ex: "Kan du skicka **filen** igen? Jag kan inte öppna den.", exNl: "Kun je het bestand nog eens sturen? Ik kan het niet openen." }
   - { sv: "en kod", nl: "een code", def: "koden", pl: "koder", plDef: "koderna", ex: "Du får en **kod** i ett sms.", exNl: "Je krijgt een code in een sms." }
@@ -665,7 +665,7 @@ vocab:
   - { sv: "en surfplatta", nl: "een tablet", def: "surfplattan", pl: "surfplattor", plDef: "surfplattorna", ex: "Barnen tittar på film på **surfplattan**.", exNl: "De kinderen kijken een film op de tablet." }
   - { sv: "en video", nl: "een video, een filmpje", def: "videon", pl: "videor", plDef: "videorna", ex: "Bram skickade en rolig **video** till mig.", exNl: "Bram stuurde me een grappige video." }
   - { sv: "en information", nl: "informatie", def: "informationen", mass: true, ex: "Du hittar mer **information** på hemsidan.", exNl: "Je vindt meer informatie op de website." }
-  - { sv: "en nyhet", nl: "een nieuwtje; nyheter = het nieuws", def: "nyheten", pl: "nyheter", plDef: "nyheterna", ex: "Jag har en stor **nyhet**: vi ska gifta oss!", exNl: "Ik heb groot nieuws: we gaan trouwen!" }
+  - { sv: "en nyhet", nl: "een nieuwtje", note: "Nyheter (meervoud) is ook: het nieuws.", def: "nyheten", pl: "nyheter", plDef: "nyheterna", ex: "Jag har en stor **nyhet**: vi ska gifta oss!", exNl: "Ik heb groot nieuws: we gaan trouwen!" }
   - { sv: "en uppgift", nl: "een opdracht, een taak", def: "uppgiften", pl: "uppgifter", plDef: "uppgifterna", ex: "Läraren gav oss en svår **uppgift**.", exNl: "De leraar gaf ons een moeilijke opdracht." }
   - { sv: "en post", nl: "de post", def: "posten", mass: true, ex: "Kom det någon **post** idag?", exNl: "Is er vandaag post gekomen?" }
   - { sv: "viktig", nl: "belangrijk", ex: "Lösenordet är **viktigt**, glöm det inte!", exNl: "Het wachtwoord is belangrijk, vergeet het niet!" }

@@ -834,7 +834,7 @@ vocab:
   - { sv: "att slå in", nl: "inpakken (een cadeau)", ex: "Vi **slår in** julklapparna ikväll.", exNl: "Vanavond pakken we de kerstcadeaus in." }
   - { sv: "att klä granen", nl: "de kerstboom optuigen", alt: ["att klä julgranen"], ex: "Barnen hjälper till att **{klä granen|klä julgranen}**.", exNl: "De kinderen helpen de kerstboom op te tuigen." }
   - { sv: "att gratulera", nl: "feliciteren", ex: "Vi **gratulerar** dig på födelsedagen!", exNl: "We feliciteren je met je verjaardag!" }
-  - { sv: "att längta", nl: "verlangen (längta efter = verlangen naar)", ex: "Barnen **längtar** efter julen.", exNl: "De kinderen verlangen naar kerst." }
+  - { sv: "att längta", nl: "verlangen", note: "Verlangen naar: längta efter.", ex: "Barnen **längtar** efter julen.", exNl: "De kinderen verlangen naar kerst." }
   - { sv: "att tacka", nl: "bedanken", ex: "Vi **tackar** för maten.", exNl: "We bedanken voor het eten." }
   - { sv: "God jul!", nl: "Vrolijk kerstfeest!", ex: "**God jul** och gott nytt år!", exNl: "Vrolijk kerstfeest en een gelukkig nieuwjaar!" }
   - { sv: "Gott nytt år!", nl: "Gelukkig nieuwjaar!", ex: "**Gott nytt år**, allihop!", exNl: "Gelukkig nieuwjaar, allemaal!" }
@@ -873,7 +873,7 @@ vocab:
   - { sv: "grå", nl: "grijs", ex: "Himlen är **grå** idag.", exNl: "De lucht is grijs vandaag." }
   - { sv: "rosa", nl: "roze", ex: "Wilma vill ha en **rosa** cykel.", exNl: "Wilma wil een roze fiets." }
   - { sv: "arg", nl: "boos", ex: "Mamma blev **arg** när vi kom hem sent.", exNl: "Mama werd boos toen we laat thuiskwamen." }
-  - { sv: "rädd", nl: "bang (rädd för = bang voor)", ex: "Jag är **rädd** för ormar.", exNl: "Ik ben bang voor slangen." }
+  - { sv: "rädd", nl: "bang", note: "Bang voor: rädd för.", ex: "Jag är **rädd** för ormar.", exNl: "Ik ben bang voor slangen." }
   - { sv: "stolt", nl: "trots", ex: "Hon är **stolt** över sitt nya jobb.", exNl: "Ze is trots op haar nieuwe baan." }
   - { sv: "nöjd", nl: "tevreden", ex: "Är du **nöjd** med din nya cykel?", exNl: "Ben je tevreden met je nieuwe fiets?" }
   - { sv: "elak", nl: "gemeen", ex: "Var inte **{elak|dum}** mot din lillebror!", exNl: "Doe niet gemeen tegen je broertje!" }

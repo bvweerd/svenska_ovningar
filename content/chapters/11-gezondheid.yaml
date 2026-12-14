@@ -802,9 +802,9 @@ vocab:
   - { sv: "en hosta", nl: "hoest", def: "hostan", ex: "Jag har haft **hosta** i en vecka.", exNl: "Ik heb al een week hoest." }
   - { sv: "en huvudvärk", nl: "hoofdpijn", def: "huvudvärken", ex: "Jag har **huvudvärk** idag.", exNl: "Ik heb vandaag hoofdpijn." }
   - { sv: "en sjukdom", nl: "een ziekte", def: "sjukdomen", pl: "sjukdomar", ex: "Influensa är en vanlig **sjukdom**.", exNl: "Griep is een veelvoorkomende ziekte." }
-  - { sv: "att ha ont", nl: "pijn hebben (ha ont i = pijn hebben in)", ex: "Jag **har ont** i fötterna.", exNl: "Ik heb pijn aan mijn voeten." }
+  - { sv: "att ha ont", nl: "pijn hebben", note: "Pijn hebben aan of in: ha ont i.", ex: "Jag **har ont** i fötterna.", exNl: "Ik heb pijn aan mijn voeten." }
   - { sv: "att göra ont", nl: "pijn doen", ex: "Det **gör ont** i ryggen.", exNl: "Mijn rug doet pijn." }
-  - { sv: "att må", nl: "het (goed of slecht) gaan met iemand (hur mår du? = hoe gaat het met je?)", ex: "Hur **mår** du idag?", exNl: "Hoe gaat het vandaag met je?" }
+  - { sv: "att må", nl: "het (goed of slecht) gaan met iemand", note: "Hur mår du? = Hoe gaat het met je?", ex: "Hur **mår** du idag?", exNl: "Hoe gaat het vandaag met je?" }
   - { sv: "att må illa", nl: "misselijk zijn", ex: "Jag **mår illa** efter båtresan.", exNl: "Ik ben misselijk na de boottocht." }
   - { sv: "att bryta", nl: "breken", ex: "Han **bröt** armen förra veckan.", exNl: "Hij brak vorige week zijn arm." }
   - { sv: "att skada sig", nl: "zich bezeren", ex: "Hon **{skadade sig|har skadat sig}** i foten.", exNl: "Zij heeft haar voet bezeerd." }

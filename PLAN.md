@@ -94,7 +94,7 @@ Elke nieuwe oefening, oefenvorm of functie past in deze lijn. Wat meetbaar is, c
    - *vloeiendheid*: de vloeiendheidsronde (snelle ronde met alleen al gekende stof) en de snelle rondes.
 2. **Ophalen, spreiden en afwisselen**: elke nagekeken vraag of elk woord komt in de dagelijkse herhaling
    (de vragen over één woord delen één kaart); nieuwe oefenvormen gebruiken de Leitner-dozen, niet hun eigen
-   geheugen. De herhaling moet bij te houden zijn: ruime wachttijden, een fout kost twee dozen, vroeg
+   geheugen. De herhaling moet bij te houden zijn: ruime wachttijden, een fout kost twee dozen (bij een lange taak met één stap fout: zelfde doos), vroeg
    ophalen telt niet, en het dagdoel is wat klaarstaat (hooguit 60), zonder achterstand te tonen.
 3. **Feedback in lagen**: tip (foutregel of diagnose) → regel met link naar de uitleg → antwoord. Bij een
    nieuwe vraag horen foutregels voor de te verwachten fouten.
@@ -160,6 +160,7 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 - **Instaptoets**: vragen van overgeslagen oefeningen tellen als gedaan; zelf afmaken vervangt „✓ instap” door je score.
 - **Opdracht boven een vraag** goed leesbaar (telefoon: twee regels, tik voor de rest); grammaticatermen met Nederlandse uitleg; tegels slepen zonder tekstselectie; lang of wiebelend tikken op een tablet blijft een tik; een tabel met een paar foute vakjes blijft „bijna goed”, ook na Toon antwoord, en het eindscherm noemt alleen de foute vakjes (#58); bij „Kies i en vertaal” is i een tegel (#57); „kosten (een prijs hebben)” in de woordenlijst (#59).
 - **Klinkerlengte**: geen luistervragen meer (computerstem maakt lang/kort niet hoorbaar); alleen via de spelling.
+- **Meldingen #73–#76**: geen Zweeds meer in de vertaling van de woordenlijst (in `note`; `npm test` bewaakt het); een lange taak met één stap fout blijft in zijn doos; stopwoordjes en krachttermen herkennen in H28 (`register`).
 
 Alles met taalreview.
 

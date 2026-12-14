@@ -630,7 +630,7 @@ vocab:
   - { sv: "en efterrätt", nl: "een toetje, een dessert", def: "efterrätten", pl: "efterrätter", plDef: "efterrätterna", alt: ["en dessert"], ex: "Vad vill du ha till **{efterrätt|dessert}**?", exNl: "Wat wil je als toetje?" }
   - { sv: "att tycka", nl: "vinden (mening)", ex: "Vad **tycker** du om maten?", exNl: "Wat vind je van het eten?" }
   - { sv: "att tro", nl: "denken, geloven (vermoeden)", ex: "Jag **tror** att restaurangen är stängd idag.", exNl: "Ik denk dat het restaurant vandaag dicht is." }
-  - { sv: "att tänka", nl: "nadenken, van plan zijn (tänka på = denken aan)", ex: "Jag **tänker** baka en tårta.", exNl: "Ik ben van plan een taart te bakken." }
+  - { sv: "att tänka", nl: "nadenken, van plan zijn", note: "Denken aan: tänka på.", ex: "Jag **tänker** baka en tårta.", exNl: "Ik ben van plan een taart te bakken." }
   - { sv: "att smaka", nl: "proeven, smaken", ex: "**Smaka** på soppan!", exNl: "Proef de soep eens!" }
   - { sv: "att baka", nl: "bakken", ex: "Vi **bakade** kanelbullar igår.", exNl: "We bakten gisteren kaneelbroodjes." }
   - { sv: "att beställa", nl: "bestellen", ex: "Jag skulle vilja **beställa** en pizza.", exNl: "Ik zou graag een pizza willen bestellen." }
@@ -665,7 +665,7 @@ vocab:
   - { sv: "att steka", nl: "braden, bakken (in de pan)", ex: "Pappa **steker** fisk i pannan.", exNl: "Papa bakt vis in de pan." }
   - { sv: "att skära", nl: "snijden", ex: "Kan du **skära** brödet?", exNl: "Kun je het brood snijden?" }
   - { sv: "att duka", nl: "de tafel dekken", ex: "Vi **dukar** fint för gästerna.", exNl: "We dekken de tafel mooi voor de gasten." }
-  - { sv: "att bjuda", nl: "trakteren (bjuda på), uitnodigen", ex: "Jag **bjuder** på kaffe!", exNl: "Ik trakteer op koffie!" }
+  - { sv: "att bjuda", nl: "trakteren, uitnodigen", note: "Trakteren op: bjuda på.", ex: "Jag **bjuder** på kaffe!", exNl: "Ik trakteer op koffie!" }
   - { sv: "att dela", nl: "delen", ex: "Ska vi **dela** på notan?", exNl: "Zullen we de rekening delen?" }
   - { sv: "att skåla", nl: "proosten", ex: "Vi **skålar** för Anna!", exNl: "We proosten op Anna!" }
   - { sv: "att servera", nl: "serveren", ex: "Restaurangen **serverar** lunch mellan elva och två.", exNl: "Het restaurant serveert lunch tussen elf en twee." }
@@ -692,7 +692,7 @@ vocab:
   - { sv: "en lök", nl: "een ui", def: "löken", pl: "lökar", plDef: "lökarna", ex: "Först steker jag **löken** i smör.", exNl: "Eerst bak ik de ui in boter." }
   - { sv: "en korv", nl: "een worst", def: "korven", pl: "korvar", plDef: "korvarna", ex: "Vi åt **korv** med bröd på fotbollsmatchen.", exNl: "We aten een broodje worst bij de voetbalwedstrijd." }
   - { sv: "en sill", nl: "een haring", def: "sillen", pl: "sillar", plDef: "sillarna", ex: "Vi köpte **sill** i affären.", exNl: "We kochten haring in de winkel." }
-  - { sv: "ett knäckebröd", nl: "knäckebröd (knapperig roggebrood)", def: "knäckebrödet", mass: true, ex: "Till frukost äter jag **knäckebröd** med ost.", exNl: "Als ontbijt eet ik knäckebröd met kaas." }
+  - { sv: "ett knäckebröd", nl: "knapperig roggebrood", def: "knäckebrödet", mass: true, ex: "Till frukost äter jag **knäckebröd** med ost.", exNl: "Als ontbijt eet ik knäckebröd met kaas." }
   - { sv: "en kaka", nl: "een koekje, een cake", def: "kakan", pl: "kakor", plDef: "kakorna", ex: "Vi bakade **kakor** till fikat.", exNl: "We bakten koekjes voor bij de koffie." }
   - { sv: "en glass", nl: "een ijsje, ijs (om te eten)", def: "glassen", pl: "glassar", plDef: "glassarna", ex: "Barnen fick **glass** till efterrätt.", exNl: "De kinderen kregen ijs als toetje." }
   - { sv: "en choklad", nl: "chocolade", def: "chokladen", mass: true, ex: "Vill du ha en bit **choklad**?", exNl: "Wil je een stukje chocolade?" }

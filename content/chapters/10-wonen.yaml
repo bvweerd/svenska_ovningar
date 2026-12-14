@@ -729,7 +729,7 @@ vocab:
   - { sv: "en dammsugare", nl: "een stofzuiger", def: "dammsugaren", pl: "dammsugare", plDef: "dammsugarna", ex: "**Dammsugaren** finns i källaren.", exNl: "De stofzuiger staat in de kelder." }
   - { sv: "en strömbrytare", nl: "een lichtknopje, een schakelaar", def: "strömbrytaren", pl: "strömbrytare", plDef: "strömbrytarna", ex: "Var är **strömbrytaren**? Det är så mörkt här.", exNl: "Waar is het lichtknopje? Het is zo donker hier." }
   - { sv: "ett lås", nl: "een slot", def: "låset", pl: "lås", plDef: "låsen", ex: "Vi har två **lås** på dörren.", exNl: "We hebben twee sloten op de deur." }
-  - { sv: "sopor", nl: "vuilnis, huisvuil (meervoud; soporna = het vuilnis)", ex: "Vi slänger **soporna** varje dag.", exNl: "We gooien elke dag het vuilnis weg." }
+  - { sv: "sopor", nl: "vuilnis, huisvuil", note: "Sopor is een meervoud: soporna = het vuilnis.", ex: "Vi slänger **soporna** varje dag.", exNl: "We gooien elke dag het vuilnis weg." }
   - { sv: "en tvätt", nl: "de was", def: "tvätten", mass: true, ex: "Jag hänger **tvätten** på balkongen.", exNl: "Ik hang de was op het balkon." }
   - { sv: "en disk", nl: "de afwas", def: "disken", mass: true, ex: "Vem tar **disken** ikväll?", exNl: "Wie doet vanavond de afwas?" }
   - { sv: "en kran", nl: "een kraan", def: "kranen", pl: "kranar", plDef: "kranarna", ex: "Jag tar vatten från **kranen**.", exNl: "Ik neem water uit de kraan." }
