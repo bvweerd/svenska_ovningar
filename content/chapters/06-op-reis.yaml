@@ -670,7 +670,7 @@ vocab:
   - { sv: "en väg", nl: "een weg", def: "vägen", pl: "vägar", ex: "Kan du visa mig **vägen**?", exNl: "Kun je me de weg wijzen?" }
   - { sv: "en gata", nl: "een straat", def: "gatan", pl: "gator", ex: "Hotellet ligger på den här **gatan**.", exNl: "Het hotel ligt in deze straat." }
   - { sv: "en turist", nl: "een toerist", def: "turisten", pl: "turister", ex: "På sommaren kommer många **turister** till Visby.", exNl: "In de zomer komen er veel toeristen naar Visby." }
-  - { sv: "en kö", nl: "een rij (wachtrij)", def: "kön", pl: "köer", ex: "Vi stod i **kö** i en halvtimme.", exNl: "We stonden een halfuur in de rij." }
+  - { sv: "en kö", nl: "een rij (wachtrij)", note: "In de rij staan is stå i kö, zonder lidwoord (anders dan in het Nederlands). Stå i kön zeg je als je een bepaalde rij bedoelt.", def: "kön", pl: "köer", ex: "Vi stod i **{kö|kön}** i en halvtimme.", exNl: "We stonden een halfuur in de rij." }
   - { sv: "en plånbok", nl: "een portemonnee", def: "plånboken", pl: "plånböcker", ex: "Jag har tappat min **plånbok**.", exNl: "Ik ben mijn portemonnee kwijt." }
   - { sv: "ett mynt", nl: "een munt (geldstuk)", def: "myntet", pl: "mynt", ex: "En tia är ett **mynt**.", exNl: "Een tia is een munt." }
   - { sv: "en sedel", nl: "een bankbiljet", def: "sedeln", pl: "sedlar", ex: "Jag har bara **sedlar**, inga mynt.", exNl: "Ik heb alleen bankbiljetten, geen munten." }
