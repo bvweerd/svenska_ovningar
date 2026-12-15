@@ -182,7 +182,7 @@ sections:
         instruction: Reageer in het Zweeds.
         topic: ocksa-heller
         items:
-          - { id: h5t5, type: translate, prompt: "– Jag bor i Västerås. – Ik ook.", answers: ["Det gör jag också."], feedback: [{ match: ["Jag också", "Jag bor också i Västerås"], tip: "Dat kan in spreektaal, maar oefen hier de korte vorm: Det gör jag också." }, { match: "Det bor jag också", tip: "Bij een gewoon werkwoord (bor) gebruik je gör." }] }
+          - { id: h5t5, type: translate, prompt: "– Jag bor i Västerås. – Ik ook.", answers: ["Det gör jag {också|med}."], feedback: [{ match: ["Jag också", "Jag bor också i Västerås"], tip: "Dat kan in spreektaal, maar oefen hier de korte vorm: Det gör jag också." }, { match: "Det bor jag också", tip: "Bij een gewoon werkwoord (bor) gebruik je gör." }] }
           - { id: ex9t, type: translate, prompt: "– Jag har två barn. – Ik ook.", answers: ["Det har jag också."], feedback: [{ match: "Det gör jag också", tip: "Bij har herhaal je har." }] }
           - { id: 4w37, type: translate, prompt: "– Jag ska åka till Gotland. – Ik ook.", answers: ["Det ska jag också."], feedback: [{ match: "Det gör jag också.", tip: "Bij ska herhaal je ska: Det ska jag också." }] }
           - { id: yapn, type: translate, prompt: "– Jag förstår inte. – Ik ook niet.", answers: ["Inte jag heller.", "Det gör inte jag heller."], feedback: [{ contains: "också", tip: "Bij een ontkenning: heller in plaats van också." }] }
@@ -318,8 +318,8 @@ sections:
         items:
           - { id: fq6x, type: findError, topic: konjunktioner, sentence: "Det regnar. Därför jag stannar hemma.", wrong: [3, 4], answers: ["Det regnar. Därför stannar jag hemma."], tip: "Därför is een bijwoord: wat komt er dan op plaats 2?" }
           - { id: mx2c, type: findError, topic: konjunktioner, sentence: "Vi åker inte till Spanien men till Grekland.", wrong: [5], answers: ["Vi åker inte till Spanien utan till Grekland."], tip: "Niet A maar B …" }
-          - { id: tccr, type: findError, topic: ocksa-heller, sentence: "– Jag gillar glass. – Det är jag också.", wrong: [6], answers: ["– Jag gillar glass. – Det gör jag också."], tip: "Welk werkwoord gebruik je in het korte antwoord?" }
-          - { id: gmdp, type: findError, topic: ocksa-heller, sentence: "– Jag dricker inte kaffe. – Inte jag också.", wrong: [8], answers: ["– Jag dricker inte kaffe. – Inte jag heller."], tip: "Ook niet …" }
+          - { id: tccr, type: findError, topic: ocksa-heller, prompt: "Bram zegt: *Jag gillar glass.* Fleur antwoordt. Klik op het woord dat niet klopt.", sentence: "Det är jag också.", wrong: [1], answers: ["Det gör jag {också|med}."], tip: "Welk werkwoord gebruik je in het korte antwoord?" }
+          - { id: gmdp, type: findError, topic: ocksa-heller, prompt: "Bram zegt: *Jag dricker inte kaffe.* Fleur antwoordt. Klik op het woord dat niet klopt.", sentence: "Inte jag också.", wrong: [2], answers: ["{Inte jag heller|Det gör inte jag heller|Det gör jag inte heller}."], tip: "Ook niet …" }
           - { id: bv46, type: findError, topic: konjunktioner, sentence: "Nils är sjuk, för han stannar hemma.", wrong: [3], answers: ["Nils är sjuk, så han stannar hemma."], tip: "Is het een reden of een gevolg?" }
 
       - id: lezen-stuga
