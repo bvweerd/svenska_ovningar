@@ -139,7 +139,7 @@ sections:
         topic: tidsprep
         items:
           - { id: 4nhm, type: translate, prompt: "Over een uur vertrekt de trein.", answers: ["Om en timme {går|avgår} tåget.", "Tåget {går|avgår} om en timme."], feedback: [{ contains: "i en timme", tip: "Over een tijd (toekomst) = om." }] }
-          - { id: gce5, type: translate, prompt: "Drie dagen geleden kwam ze thuis.", answers: ["För tre dagar {sedan|sen} kom hon hem.", "Hon kom hem för tre dagar {sedan|sen}."], feedback: [{ contains: "hemma", tip: "Thuiskomen is een richting: hem." }] }
+          - { id: gce5, type: translate, prompt: "Drie dagen geleden kwam ze thuis.", explain: "Thuiskomen is een beweging: *hem*, ook al zegt het Nederlands *thuis*.", answers: ["För tre dagar {sedan|sen} kom hon hem.", "Hon kom hem för tre dagar {sedan|sen}."], feedback: [{ contains: "hemma", tip: "Thuiskomen is een richting: hem." }] }
           - { id: gmmc, type: translate, prompt: "Ik heb hem lang niet gezien.", answers: ["Jag har inte {sett|träffat} honom på länge."], feedback: [{ contains: "i länge", tip: "Na een ontkenning: inte … på länge." }] }
           - { id: eexr, type: translate, prompt: "Tijdens de vakantie zwommen we elke dag.", answers: ["Under semestern {badade|simmade} vi varje dag.", "Vi {badade|simmade} varje dag under semestern."] }
           - { id: m5u7, type: translate, prompt: "Deze zomer gaan we naar Gotland.", answers: ["I sommar ska vi [åka ]till Gotland.", "I sommar åker vi till Gotland.", "Vi {ska åka|ska|åker} till Gotland i sommar."], feedback: [{ contains: "i somras", tip: "i somras is afgelopen zomer. Voor deze (komende) zomer: i sommar." }] }
