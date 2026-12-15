@@ -280,17 +280,19 @@ sections:
 
       - id: verbind-omvormen
         title: Maak er één zin van
-        instruction: Maak één zin van de twee zinnen, met het woord tussen haakjes. Na *och, men, eller, för, så* en *utan* blijft de gewone volgorde.
+        instruction: Verbind de twee zinnen met het Zweedse woord voor het woord tussen haakjes. Let op de woordvolgorde.
         topic: konjunktioner
         items:
-          - { id: uv2g, type: transform, prompt: "Det regnar. Vi stannar inne. (så)", answers: ["Det regnar[,] så vi stannar inne.", "Det regnar[,] så stannar vi inne."] }
-          - { id: ku2w, type: transform, prompt: "Jag vill bada. Vattnet är för kallt. (men)", answers: ["Jag vill bada[,] men vattnet är för kallt."], feedback: [{ contains: "men är vattnet", tip: "Na *men* blijft de gewone volgorde: men vattnet är." }] }
-          - { id: tqe8, type: transform, prompt: "Vi går hem. Det blir mörkt. (för)", answers: ["Vi går hem[,] för det blir mörkt."], feedback: [{ contains: "för blir det", tip: "Na *för* (want) blijft de gewone volgorde: för det blir." }] }
-          - { id: bvxc, type: transform, prompt: "Olle fiskar. Wilma läser en bok. (och)", answers: ["Olle fiskar[,] och Wilma läser en bok."] }
-          - { id: vekm, type: transform, prompt: "Ska vi grilla? Ska vi äta inne? (eller)", answers: ["Ska vi grilla[,] eller ska vi äta inne?", "Ska vi grilla eller äta inne?"] }
-          - { id: 5q5a, type: transform, prompt: "Vi åker inte buss. Vi cyklar. (utan)", answers: ["Vi åker inte buss[,] utan vi cyklar.", "Vi åker inte buss[,] utan cyklar."], feedback: [{ contains: "men vi cyklar", tip: "Na een ontkenning (*inte*) gebruik je *utan* (maar wel)." }] }
-          - { id: vfc9, type: transform, prompt: "Det är varmt. Vi äter ute. (så)", answers: ["Det är varmt[,] så vi äter ute.", "Det är varmt[,] så äter vi ute."] }
-          - { id: 8n7b, type: transform, prompt: "Fleur är trött. Hon har vandrat hela dagen. (för)", answers: ["Fleur är trött[,] för hon har vandrat hela dagen."], feedback: [{ contains: "för har hon", tip: "Na *för* (want) blijft de gewone volgorde: för hon har." }] }
+          - { id: uv2g, type: transform, prompt: "Det regnar. Vi stannar inne. (dus)", answers: ["Det regnar[,] så vi stannar inne.", "Det regnar[,] så stannar vi inne."], feedback: [{ contains: "därför", tip: "*därför* is *daarom*. *Dus* is *så*." }] }
+          - { id: ku2w, type: transform, prompt: "Jag vill bada. Vattnet är för kallt. (maar)", answers: ["Jag vill bada[,] men vattnet är för kallt."], feedback: [{ contains: "men är vattnet", tip: "Na *men* blijft de gewone volgorde: men vattnet är." }] }
+          - { id: tqe8, type: transform, prompt: "Vi går hem. Det blir mörkt. (want)", answers: ["Vi går hem[,] för det blir mörkt."], feedback: [{ contains: "så det blir", tip: "*så* is *dus*. *Want* is *för*." }, { contains: "för blir det", tip: "Na *för* (want) blijft de gewone volgorde: för det blir." }] }
+          - { id: bvxc, type: transform, prompt: "Olle fiskar. Wilma läser en bok. (en)", answers: ["Olle fiskar[,] och Wilma läser en bok."] }
+          - { id: vekm, type: transform, prompt: "Ska vi grilla? Ska vi äta inne? (of)", answers: ["Ska vi grilla[,] eller ska vi äta inne?", "Ska vi grilla eller äta inne?"] }
+          - { id: 5q5a, type: transform, prompt: "Vi åker inte buss. Vi cyklar. (maar)", answers: ["Vi åker inte buss[,] utan vi cyklar.", "Vi åker inte buss[,] utan cyklar."], feedback: [{ contains: "men vi cyklar", tip: "Na een ontkenning (*inte*) gebruik je *utan* (maar wel)." }] }
+          - { id: vfc9, type: transform, prompt: "Det är varmt. Vi äter ute. (dus)", answers: ["Det är varmt[,] så vi äter ute.", "Det är varmt[,] så äter vi ute."], feedback: [{ contains: "därför", tip: "*därför* is *daarom*. *Dus* is *så*." }] }
+          - { id: 8n7b, type: transform, prompt: "Fleur är trött. Hon har vandrat hela dagen. (want)", answers: ["Fleur är trött[,] för hon har vandrat hela dagen."], feedback: [{ contains: "så hon har", tip: "*så* is *dus*. *Want* is *för*." }, { contains: "för har hon", tip: "Na *för* (want) blijft de gewone volgorde: för hon har." }] }
+          - { id: u32z, type: transform, prompt: "Nils är sjuk. Han stannar hemma. (daarom)", answers: ["Nils är sjuk[ och] därför stannar han hemma."], feedback: [{ contains: "därför han", tip: "Na *därför* (daarom) komt eerst het werkwoord: därför **stannar han**." }, { match: "Nils är sjuk[,] så {han stannar|stannar han} hemma", retry: true, tip: "Goed Zweeds, maar de opdracht vraagt het woord voor *daarom*: *därför* (let op de woordvolgorde)." }] }
+          - { id: 5rp2, type: transform, prompt: "Vattnet är kallt. Vi badar inte. (daarom)", answers: ["Vattnet är kallt[ och] därför badar vi inte."], feedback: [{ contains: "därför vi", tip: "Na *därför* (daarom) komt eerst het werkwoord: därför **badar vi**." }, { match: "Vattnet är kallt[,] så {vi badar|badar vi} inte", retry: true, tip: "Goed Zweeds, maar de opdracht vraagt het woord voor *daarom*: *därför* (let op de woordvolgorde)." }] }
 
       - id: wat-zeg-je
         title: Wat zeg je?
