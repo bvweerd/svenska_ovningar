@@ -179,3 +179,5 @@ Alles met taalreview.
 5. **Hints B** (H13–H30): de gedeelde code geeft geen beginletters meer bij invullen en zinsbouw met vast begin;
    daar staan nu geen hints. Schrijf `hint:` op de B-kaarten en `help` waar de kaart niet past, zoals op de A-site.
 6. **Spreken** blijft buiten de site; de handleiding kan een docent of taalpartner aanraden.
+7. **Verhalen B** (H13–H30): per hoofdstuk een vervolgverhaal (`kind: verhaal`, B1 300–600, B2 400–800 woorden,
+   ≥95% bekend), met langere zinnen (B1 ±12–16, B2 ±15–20 woorden). Ook de B1-leesteksten mogen iets langer (nu 11,8).
