@@ -397,6 +397,36 @@ sections:
           - { id: ag7f, type: truefalse, statement: "Ingrid vill bada.", answer: false }
           - { id: hbwe, type: truefalse, statement: "Wilma vill bada på måndag.", answer: true }
 
+
+
+
+
+
+      - id: verhaal
+        title: "Verhaal: Vilse i skogen"
+        instruction: Een langer verhaal over Fleur en Bram, met woorden die je al kent. Lees het rustig door en beantwoord de vragen.
+        topic: woordenschat
+        kind: verhaal
+        textTitle: "Vilse i skogen"
+        text: |
+          Det är juli, och Fleur och Bram har semester hos familjen Ek i deras stuga vid en sjö. Varje morgon badar Nils och Wilma i sjön, men Bram badar inte, för han säger att vattnet är för kallt. Fleur badar inte heller.
+
+          En dag vill Fleur och Bram gå till ett berg mitt i skogen. – Ta med en karta och lite vatten, säger Olle, och glöm inte paraplyet, för det kan regna i eftermiddag!
+
+          De går hemifrån klockan tio, men kartan och paraplyet har de glömt på bordet i stugan. Solen skiner, och det är varmt i skogen. De plockar blåbär vid vägen och äter dem med en gång. Plötsligt ser de en älg, men den springer snabbt in i skogen igen. Efter tre timmar är de uppe på berget, och utsikten över sjöarna är fantastisk. De sitter länge på en stor sten och äter smörgåsar.
+
+          Men sedan kommer molnen, och det börjar regna. Fleur och Bram går ner igen, men de hittar inte vägen tillbaka till stugan. De har ingen karta. Bram vet inte vägen, och Fleur vet den inte heller. Bram vill ringa till Olle, men mobilen fungerar inte i skogen.
+
+          De går och går i regnet, och till slut hör de Olle och Nils. – Fleur! Bram! ropar Nils. – Där är ni! säger Olle. Kom, nu går vi hem och dricker varmt kaffe.
+
+          Hemma tar Fleur och Bram en varm dusch, och Ingrid lagar fisk till middag. – Jag har fångat den själv i sjön, säger Nils.
+
+          På kvällen sitter alla ute vid sjön, för det regnar inte längre, utan solen skiner igen. – Nästa gång tar jag kartan, säger Bram. – Och jag tar paraplyet, säger Fleur och skrattar.
+        items:
+          - { id: f2sz, type: truefalse, statement: "Bram badar varje morgon i sjön.", answer: false }
+          - { id: n4nb, type: mc, prompt: "Vad glömde Fleur och Bram?", options: ["Kartan.", "Smörgåsarna.", "Mobilen."], answer: 0 }
+          - { id: rmh8, type: truefalse, statement: "Olle och Nils hittar Fleur och Bram.", answer: true }
+
       - id: dialoog-zomerdag
         title: Wat gaan we doen?
         instruction: Zet het gesprek tussen Wilma en Nils in de goede volgorde.

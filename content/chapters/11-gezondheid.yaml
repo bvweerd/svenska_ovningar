@@ -549,6 +549,37 @@ sections:
           - { id: d5ne, type: truefalse, statement: "Hon lägger sig på en matta.", answer: true }
           - { id: qsqy, type: mc, prompt: "Vad gör Fleur efter träningen?", options: ["Hon duschar.", "Hon springer.", "Hon äter."], answer: 0 }
 
+
+
+
+
+
+      - id: verhaal
+        title: "Verhaal: Foten"
+        instruction: Een langer verhaal over Fleur en Bram, met woorden die je al kent. Lees het rustig door en beantwoord de vragen.
+        topic: woordenschat
+        kind: verhaal
+        textTitle: "Foten"
+        text: |
+          En lördag i november målade Bram väggarna i hallen. Han stod på en stol och sjöng, men plötsligt föll han ner på golvet och fick ont i foten.
+
+          – Aj! ropade han. Fleur sprang ut i hallen och frågade hur han mådde. – Foten gör ont, svarade Bram, och han kunde inte stå på den.
+
+          Eftersom vårdcentralen var stängd på lördagar, ringde Fleur 1177. En sjuksköterska sa att de måste åka till akuten, så Ingrid körde dem dit i sin bil.
+
+          På akuten satt många människor och väntade. Ett barn hade ont i magen, och en gammal man hade ont i ryggen. Bram och Fleur satt där i tre timmar innan Bram till slut fick träffa en läkare. Hon tittade länge på foten och frågade hur det hade hänt.
+
+          – Foten är inte bruten, sa läkaren, men du måste vila. Lägg dig i soffan och ha foten högt i en vecka, och ta en tablett om det gör ont.
+
+          Hemma låg Bram i soffan med foten på en kudde, och Fleur ställde en kopp te på bordet bredvid honom. – Gör det fortfarande ont? frågade hon. – Lite, sa Bram, men vem ska måla klart väggarna nu? – Inte du i alla fall, sa Fleur och skrattade.
+
+          Nästa dag kom Nils och Wilma på besök med blommor och choklad. De satte sig på golvet bredvid soffan och spelade kort med Bram hela eftermiddagen. – Krya på dig! sa Wilma när de gick hem.
+        items:
+          - { id: n85t, type: truefalse, statement: "Bram stod på en stol när han föll.", answer: true }
+          - { id: ab7f, type: mc, prompt: "Varför ringde Fleur 1177?", options: ["Vårdcentralen var stängd.", "Ingrid var sjuk.", "Bram ville träffa en sjuksköterska."], answer: 0 }
+          - { id: dvvh, type: truefalse, statement: "Brams fot är bruten.", answer: false }
+          - { id: akhb, type: mc, prompt: "Vad ska Bram göra i en vecka?", options: ["Måla väggarna.", "Ligga i soffan och vila.", "Gå till jobbet."], answer: 1 }
+
       - id: dialoog-dokter
         title: Bij de dokter
         instruction: Zet het gesprek in de goede volgorde.

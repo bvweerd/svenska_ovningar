@@ -471,6 +471,37 @@ sections:
           - { id: f6mt, type: truefalse, statement: "Barnen springer på golvet.", answer: true }
           - { id: 8xm3, type: truefalse, statement: "Sara sover sämre nu.", answer: false }
 
+
+
+
+
+
+      - id: verhaal
+        title: "Verhaal: Ett nytt hem"
+        instruction: Een langer verhaal over Fleur en Bram, met woorden die je al kent. Lees het rustig door en beantwoord de vragen.
+        topic: woordenschat
+        kind: verhaal
+        textTitle: "Ett nytt hem"
+        text: |
+          Fleur och Bram bodde i en liten lägenhet, och eftersom de ville ha ett rum till, letade de länge efter en ny. I oktober hittade de till slut en lägenhet nära centrum. Den har ett stort kök, två sovrum och en balkong.
+
+          När flyttdagen kom, hjälpte hela familjen Ek till. Olle körde alla kartongerna i sin bil, och Nils och Wilma bar upp böcker till lägenheten. Ingrid packade upp i köket, så att Fleur och Bram kunde laga mat på kvällen. Eftersom lägenheten ligger på tredje våningen och det inte finns någon hiss, var alla trötta redan efter två timmar.
+
+          Bram ville ha soffan framför fönstret, men Fleur ville ha den vid väggen. – Om soffan står vid väggen, kan vi se på tv från den, sa hon. – Okej, sa Bram, du har rätt.
+
+          Lampan hängde de över bordet i köket, och mattan lade de under soffan i vardagsrummet. Wilma hade gjort en teckning till dem, och hon satte upp den på kylskåpet.
+
+          Efter en stund kom en granne upp med en kaka. Hon sa att hon hette Karin och att hon hade bott i huset i fyrtio år. – Välkomna! sa hon, och Fleur bjöd henne på kaffe.
+
+          På kvällen åt alla pizza på golvet i vardagsrummet, eftersom bordet fortfarande var fullt av kartonger. Olle frågade om de var nöjda med lägenheten. – Ja, mycket, sa Fleur. – Här ska vi bo länge.
+
+          Innan Bram gick och lade sig, letade han efter sin tandborste. Den låg i en av kartongerna, men i vilken? De hade trettio kartonger kvar.
+        items:
+          - { id: cdj7, type: truefalse, statement: "Fleur och Bram har en balkong nu.", answer: true }
+          - { id: x4wm, type: mc, prompt: "Varför var alla trötta?", options: ["De hade jobbat hela veckan.", "Det fanns ingen hiss.", "De hade cyklat till lägenheten."], answer: 1 }
+          - { id: p5gx, type: truefalse, statement: "Soffan står framför fönstret.", answer: false }
+          - { id: 4nsp, type: mc, prompt: "Var åt de pizza?", options: ["Vid bordet i köket.", "På balkongen.", "På golvet i vardagsrummet."], answer: 2 }
+
       - id: dialoog-bezichtiging
         title: Een appartement bekijken
         instruction: Zet het gesprek in de goede volgorde.

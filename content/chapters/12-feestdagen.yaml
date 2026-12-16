@@ -571,6 +571,39 @@ sections:
           - { id: vm4e, type: mc, prompt: "Vad gör Wilma hellre?", options: ["Hon åker skidor.", "Hon åker skridskor.", "Hon dricker te."], answer: 1 }
           - { id: rhwh, type: truefalse, statement: "Olle är tröttast av alla.", answer: false }
 
+
+
+
+
+
+      - id: verhaal
+        title: "Verhaal: Jul hos familjen Ek"
+        instruction: Een langer verhaal over Fleur en Bram, met woorden die je al kent. Lees het rustig door en beantwoord de vragen.
+        topic: woordenschat
+        kind: verhaal
+        textTitle: "Jul hos familjen Ek"
+        text: |
+          Det är december, och det är kallt och mörkt i Sverige. Fleur och Bram har bott här i ett halvt år nu, och de har lärt sig mycket om svenska traditioner.
+
+          Den trettonde december går de till kyrkan för att se luciatåget. Wilma är Lucia i år, och hon har en lång vit klänning och en krona med ljus på huvudet. Fleur tycker att det är jättevackert.
+
+          På julafton är de hos familjen Ek. Huset är fullt av ljus, och i vardagsrummet står en stor julgran med röda och gula kulor. På det stora bordet i köket finns skinka, köttbullar, sill och potatis. Bram tycker att köttbullarna är godast, men Fleur gillar sillen bäst.
+
+          Klockan tre tittar alla på Kalle Anka på tv, för det gör många svenskar på julafton. Sedan knackar det på dörren, och där står tomten med en stor säck! Han är lite tjockare än förra året, och han har Olles skor på fötterna.
+
+          – Var är pappa? frågar Nils. – Han är ute och köper en tidning, säger Ingrid, och Wilma skrattar.
+
+          Tomten ger Nils ett nytt spel och Wilma en bok om hästar, och Fleur och Bram får ett litet paket. I paketet finns en röd dalahäst och ett kort: ”Till våra nya svenska vänner.”
+
+          Efter en stund kommer Olle hem med en tidning under armen. – Har jag missat tomten? frågar han. Alla skrattar, och Nils säger att tomten hade likadana skor som pappa.
+
+          Sedan spelar de Nils nya spel och dricker kaffe. – Det här är vår bästa jul, säger Bram, och Fleur håller med. Ute snöar det, och inne är det varmt och ljust.
+        items:
+          - { id: 7skr, type: truefalse, statement: "Wilma är Lucia i år.", answer: true }
+          - { id: kt8p, type: mc, prompt: "Vad tycker Fleur är godast?", options: ["Köttbullarna.", "Sillen.", "Skinkan."], answer: 1 }
+          - { id: mxxt, type: truefalse, statement: "Olle ser tomten på julafton.", answer: false, tip: "Waar is Olle volgens Ingrid, en wiens schoenen heeft de kerstman aan?" }
+          - { id: xp6g, type: mc, prompt: "Vad finns i paketet?", options: ["En tidning och ett kort.", "En dalahäst och ett kort.", "Ett par skor."], answer: 1 }
+
       - id: dialoog-cadeau
         title: Een kerstcadeau
         instruction: Zet het gesprek tussen Ingrid en Fleur in de goede volgorde.

@@ -424,6 +424,37 @@ sections:
           - { id: g3wb, type: mc, prompt: "Hur mycket kostade maten?", options: ["400 kronor.", "600 kronor.", "800 kronor."], answer: 1 }
           - { id: drgr, type: truefalse, statement: "De delade på en glass.", answer: true }
 
+
+
+
+
+
+      - id: verhaal
+        title: "Verhaal: Kräftskivan"
+        instruction: Een langer verhaal over Fleur en Bram, met woorden die je al kent. Lees het rustig door en beantwoord de vragen.
+        topic: woordenschat
+        kind: verhaal
+        textTitle: "Kräftskivan"
+        text: |
+          I augusti hade Ingrid och Olle kräftskiva, och Fleur och Bram fick en inbjudan. – Vad är en kräftskiva? frågade Bram. – Det är en fest med kräftor, svarade Ingrid. Man äter, dricker och sjunger hela kvällen, och jag tror att du gillar det!
+
+          Fleur tänkte köpa en present till Ingrid och Olle, men Ingrid sa: – Ta med en efterrätt i stället! Därför bakade Fleur en stor tårta med jordgubbar och grädde.
+
+          På lördagen var det många gäster i trädgården. Det fanns lyktor i träden, och alla gäster hade roliga hattar på huvudet. På bordet fanns kräftor, ost, knäckebröd och sallad.
+
+          Bram tittade länge på kräftorna. – Hur äter man dem? frågade han. Nils visade honom, men det var svårt, och hela Brams skjorta blev smutsig. Alla skrattade, och Bram skrattade också.
+
+          Sedan började de sjunga. Olle sjöng först, och sedan sjöng alla gästerna med. Fleur och Bram kunde inte texten, men de försökte ändå. – Jag tror att jag måste öva lite till nästa år, sa Bram.
+
+          Efter sångerna dansade Nils och Wilma på gräset, och Olle tog många foton av gästerna. Till slut åt alla Fleurs tårta. – Den är jättegod! sa Wilma. – Vad tycker du, pappa? – Jättegod, svarade Olle. – Kan jag få en bit till?
+
+          Klockan tolv cyklade Fleur och Bram hem genom staden. Det var en varm och mörk natt, och himlen var full av stjärnor. – Vad tyckte du om festen? frågade Fleur. – Jag tycker att svenskar är väldigt roliga, svarade Bram, men nästa gång tar jag på mig en gammal skjorta.
+        items:
+          - { id: v8t7, type: mc, prompt: "Vad tog Fleur med till festen?", options: ["En present.", "En tårta.", "Kräftor."], answer: 1 }
+          - { id: m44s, type: truefalse, statement: "Bram tyckte att det var svårt att äta kräftorna.", answer: true }
+          - { id: 3jm2, type: truefalse, statement: "Fleur och Bram kunde texten till sångerna.", answer: false, tip: "Lees wat ze deden toen iedereen ging zingen." }
+          - { id: ec23, type: truefalse, statement: "Olle tyckte om tårtan.", answer: true }
+
       - id: dialoog-fika
         title: Fika
         instruction: Zet het gesprek in het café in de goede volgorde.

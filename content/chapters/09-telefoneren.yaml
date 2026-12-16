@@ -378,6 +378,37 @@ sections:
           - { id: z22e, type: mc, prompt: "När får Fleur en tid?", options: ["På tisdag.", "På torsdag.", "På fredag."], answer: 1 }
           - { id: 8nvx, type: truefalse, statement: "Mannen är tandläkare.", answer: false }
 
+
+
+
+
+
+      - id: verhaal
+        title: "Verhaal: Mobilen"
+        instruction: Een langer verhaal over Fleur en Bram, met woorden die je al kent. Lees het rustig door en beantwoord de vragen.
+        topic: woordenschat
+        kind: verhaal
+        textTitle: "Mobilen"
+        text: |
+          En måndag i september tog Bram bussen hem från jobbet. Han var trött efter en lång dag och lyssnade på musik på mobilen hela vägen. Hemma letade han efter mobilen i jackan och i väskan, men den var borta!
+
+          – Jag har tappat min mobil! sa han till Fleur. – Var hade du den senast? frågade hon. – På bussen, tror jag.
+
+          Fleur ringde Brams nummer. Det ringde länge, och ingen svarade, men Fleur ringde igen och igen. Till slut svarade en kvinna. – Hallå, det är Maria. Jag hittade en mobil på bussen och tog den med mig.
+
+          Fleur berättade att det var hennes mans mobil. Hon frågade om Maria kunde vänta någonstans. Maria svarade att hon var vid stationen och att hon kunde vänta där i tjugo minuter.
+
+          Bram cyklade snabbt till stationen, och där väntade en ung kvinna med hans mobil i handen. – Tack så mycket! sa Bram. Han ville ge henne hundra kronor, men hon sa nej. – Det är okej, sa hon. Jag har också tappat min mobil en gång, och då fick jag tillbaka den.
+
+          Hemma såg Bram att han hade tolv missade samtal och fem sms från Fleur. – Förlåt, sa Fleur, jag var lite orolig. Bram skrattade och laddade mobilen, för batteriet var nästan slut. Nästa dag köpte han ett rött skal till mobilen, så nu hittar han den alltid.
+
+          På kvällen ringde Brams mamma från Nederländerna. Hon frågade hur han mådde och vad han hade gjort under dagen. Bram sa att han mådde bra, men att han hade haft en lång dag. Sedan berättade han hela historien om Maria och mobilen.
+        items:
+          - { id: xjr5, type: truefalse, statement: "Bram tappade mobilen på jobbet.", answer: false }
+          - { id: 5xj8, type: mc, prompt: "Vem hittade mobilen?", options: ["Fleur.", "Maria.", "Brams mamma."], answer: 1 }
+          - { id: 3t8q, type: truefalse, statement: "Maria ville ha hundra kronor.", answer: false }
+          - { id: 4yw8, type: mc, prompt: "Varför laddade Bram mobilen?", options: ["Batteriet var nästan slut.", "Han ville ringa Maria.", "Fleur ville låna den."], answer: 0 }
+
       - id: dialoog-afspraak
         title: Een afspraak maken
         instruction: Fleur belt de tandarts. Zet het gesprek in de goede volgorde.
