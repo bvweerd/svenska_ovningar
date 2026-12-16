@@ -631,7 +631,7 @@ vocab:
   - { sv: "att ro", nl: "roeien", ex: "Vi **rodde** ut på sjön.", exNl: "We roeiden het meer op." }
   - { sv: "att paddla", nl: "kanoën, peddelen", ex: "Vi **paddlar** kanot på sjön.", exNl: "We kanoën op het meer." }
   - { sv: "att sola", nl: "zonnen, in de zon liggen", alt: ["att sola sig"], ex: "Hon **{solar|solar sig}** på stranden.", exNl: "Zij ligt in de zon op het strand." }
-  - { sv: "att frysa", nl: "het koud hebben", ex: "Jag **fryser**! Kan vi gå hem?", exNl: "Ik heb het koud! Kunnen we naar huis gaan?" }
+  - { sv: "att frysa", nl: "het koud hebben", note: "Ik heb het koud: jag fryser. Det är kallt betekent: het is koud (buiten, in een ruimte); jag är kallt bestaat niet. Jag är kall zeg je als je lichaam koud aanvoelt: jag är kall om händerna (ik heb koude handen).", ex: "Jag **fryser**! Kan vi gå hem?", exNl: "Ik heb het koud! Kunnen we naar huis gaan?" }
   - { sv: "att svettas", nl: "zweten", ex: "Det är så varmt att jag **svettas**.", exNl: "Het is zo warm dat ik zweet." }
   - { sv: "att växa", nl: "groeien", ex: "Blåbären **växer** i skogen.", exNl: "De bosbessen groeien in het bos." }
   - { sv: "att klättra", nl: "klimmen", ex: "Barnen **klättrar** i träden.", exNl: "De kinderen klimmen in de bomen." }

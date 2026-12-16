@@ -115,7 +115,7 @@ grammar:
   - id: substantiv
     title: En of ett – en de bepaalde vorm
     summary: "Er zijn **en-woorden** en **ett-woorden**. Het bepaalde lidwoord komt **achter** het woord: *en bil → bilen*, *ett hus → huset*."
-    hint: "Het bepaalde lidwoord komt **achter** het woord: en-woord **-en**, ett-woord **-et**. Eindigt het woord op een klinker, dan alleen **-n** of **-t**."
+    hint: "Het bepaalde lidwoord komt **achter** het woord: en-woord **-en**, ett-woord **-et**. Eindigt het woord op een klinker, dan alleen **-n** of **-t**. Maar valt bij een ett-woord de klemtoon op die laatste klinker, dan **-et** (*kaféet*)."
     body: |
       Elk zelfstandig naamwoord is een **en-woord** of een **ett-woord**. Ongeveer drie op de vier woorden zijn en-woorden. Leer het lidwoord altijd mee.
 
@@ -126,7 +126,8 @@ grammar:
       | en bil | bil**en** | en-woord + **-en** |
       | en lampa | lampa**n** | eindigt op klinker: alleen **-n** |
       | ett hus | hus**et** | ett-woord + **-et** |
-      | ett äpple | äpple**t** | eindigt op klinker: alleen **-t** |
+      | ett äpple | äpple**t** | eindigt op onbeklemtoonde klinker: alleen **-t** |
+      | ett kafé | kafé**et** | klemtoon op de laatste klinker: **-et** |
 
   - id: klockan
     title: Hoe laat is het?
