@@ -594,7 +594,7 @@ vocab:
   - { sv: "ett blåbär", nl: "een bosbes", def: "blåbäret", pl: "blåbär", plDef: "blåbären", ex: "Vi plockar **blåbär** i skogen.", exNl: "We plukken bosbessen in het bos." }
   - { sv: "en svamp", nl: "een paddenstoel", def: "svampen", pl: "svampar", plDef: "svamparna", ex: "I september plockar vi **{svamp|svampar}**.", exNl: "In september plukken we paddenstoelen." }
   - { sv: "ett tält", nl: "een tent", def: "tältet", pl: "tält", plDef: "tälten", ex: "Vi sov i ett **tält** vid sjön.", exNl: "We sliepen in een tent bij het meer." }
-  - { sv: "ett paraply", nl: "een paraplu", def: "paraplyet", pl: "paraplyer", ex: "Ta med ett **paraply**, det regnar!", exNl: "Neem een paraplu mee, het regent!" }
+  - { sv: "ett paraply", nl: "een paraplu", def: "paraplyet", pl: "paraplyer", plDef: "paraplyerna", ex: "Ta med ett **paraply**, det regnar!", exNl: "Neem een paraplu mee, het regent!" }
   - { sv: "att regna", nl: "regenen", ex: "Det **regnade** hela dagen igår.", exNl: "Het regende gisteren de hele dag." }
   - { sv: "att snöa", nl: "sneeuwen", ex: "Titta, det **snöar** ute!", exNl: "Kijk, het sneeuwt buiten!" }
   - { sv: "att blåsa", nl: "waaien", ex: "Det **blåser** mycket vid havet.", exNl: "Het waait hard aan zee." }

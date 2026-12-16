@@ -57,7 +57,7 @@ grammar:
   - id: plural
     title: Meervoud
     summary: "Het meervoud heeft vijf vormen: **-or, -ar, -er, -n** of **geen uitgang**. Bepaald meervoud: meestal **-na** erachter (*bilar → bilarna*)."
-    hint: "Vuistregels: en-woord op -a → **-or** (*flicka → flickor*); veel en-woorden, vooral op -ing, -e of een medeklinker → **-ar** (*pojke → pojkar*); klemtoon achteraan, leenwoorden en een aantal korte woorden → **-er** (*film → filmer*); ett-woord op een klinker → **-n** (*äpple → äpplen*); ett-woord op een medeklinker en en-woord op -are → **geen uitgang** (*hus → hus*). Sommige woorden veranderen van klinker."
+    hint: "Vuistregels: en-woord op -a → **-or** (*flicka → flickor*); veel en-woorden, vooral op -ing, -e of een medeklinker → **-ar** (*pojke → pojkar*); klemtoon op de laatste lettergreep (ook ett-woorden), leenwoorden en een aantal korte woorden → **-er** (*film → filmer, paraply → paraplyer*); ett-woord op een onbeklemtoonde klinker → **-n** (*äpple → äpplen*); ett-woord op een medeklinker en en-woord op -are → **geen uitgang** (*hus → hus*). Sommige woorden veranderen van klinker."
     body: |
       Het meervoud is in het Zweeds minder voorspelbaar dan in het Nederlands. Deze vuistregels helpen:
 
@@ -65,12 +65,14 @@ grammar:
       |---|---|---|
       | en-woord op **-a** | **-or** (a valt weg) | en flicka → flickor |
       | veel en-woorden, ook op **-e** en **-ing** | **-ar** | en bil → bilar, en pojke → pojkar, en tidning → tidningar |
-      | en-woorden met klemtoon achteraan, leenwoorden | **-er** | en film → filmer, en student → studenter |
-      | ett-woord op een **klinker** | **-n** | ett äpple → äpplen |
+      | woorden (en én ett) met **klemtoon op de laatste lettergreep**, vaak leenwoorden | **-er** | en film → filmer, en student → studenter, ett paraply → paraplyer, ett kafé → kaféer |
+      | ett-woord op een **onbeklemtoonde klinker** (meestal -e, -a of -o) | **-n** | ett äpple → äpplen, ett hjärta → hjärtan |
       | ett-woord op een **medeklinker** | geen uitgang | ett hus → hus, ett barn → barn |
       | en-woord op **-are** | geen uitgang | en lärare → lärare |
 
-      Sommige woorden veranderen van klinker: *en bok → böcker*, *en stad → städer*, *en man → män*. Die leer je uit je hoofd.
+      Let op klemtoon: eindigt een ett-woord op een toonloze klinker, dan krijgt het **-n** (*äpple → äpplen*). Valt de klemtoon op de laatste klinker, dan krijgt het **-er** (*paraply → paraplyer*). Korte ett-woorden van één lettergreep krijgen wel **-n**: *ett knä → knän*.
+
+      Sommige woorden veranderen van klinker: *en bok → böcker*, *en stad → städer*, *en man → män*. Ook onregelmatig: *ett öga → ögon*, *ett öra → öron*, *ett museum → museer*. Die leer je uit je hoofd.
 
       In leerboeken en grammatica's heten deze vormen vaak **groep 1 tot en met 5**: 1 = **-or**, 2 = **-ar**, 3 = **-er**, 4 = **-n**, 5 = **geen uitgang**. Leer bij een nieuw woord het meervoud meteen mee: *en bil – bilar*.
 
@@ -273,7 +275,7 @@ sections:
           - id: mm67
             type: steps
             steps:
-              - { type: mc, prompt: "ett äpple → twee …", options: ["äpplen", "äpplar", "äpple"], answer: 0, tip: "Een ett-woord op een klinker: -n." }
+              - { type: mc, prompt: "ett äpple → twee …", options: ["äpplen", "äpplar", "äpple"], answer: 0, tip: "Een ett-woord op een onbeklemtoonde klinker: -n." }
               - { type: gap, text: "Var ligger ___? (de appels)", gaps: [{ answers: ["äpplena"] }] }
           - id: 5ukf
             type: steps
