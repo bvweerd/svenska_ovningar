@@ -134,7 +134,7 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 ## Gedaan (november 2026)
 
 - **Dozen over tijd** (december 2026): statistieken tonen per dag, week en maand hoe de dozen groeien
-  (onzeker, één keer goed, beheerst); de app bewaart per dag de stand (`boxDays`), vanaf 17 december 2026.
+  (onzeker, één keer goed, beheerst, of een lijn per doos); de app bewaart per dag de stand (`boxDays`), vanaf 17 december 2026.
 - **Verhalen** (december 2026): vanaf H7 een langer vervolgverhaal per hoofdstuk (`kind: verhaal`, Fleur, Bram en
   familie Ek; A2 200–400 woorden, ≥95% bekende woorden, ±10 woorden per zin), lengte per niveau in `LINE.story`.
 - **Opbouw**: A-site H0–H12 en B-site H13–H30 (Vite, vanilla JS, YAML, PWA, GitHub Pages); nakijker met
