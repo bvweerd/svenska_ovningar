@@ -171,10 +171,13 @@ Alles met taalreview.
 ## Open / volgende stappen
 
 1. **Meten na publicatie** met `npm run stats -- --min 5` (README, „Statistieken”); er is geen testgroep.
-   Kijk naar fout/bekeken per oefening (vooral keuzevragen en de nieuwe lange zinnen), doos 4+, behaalde
-   kan-doen-doelen, afgemaakte schrijfstappen, leesteksten en doeltaken.
-2. **Antwoordzinnen A2** (`difficulty-report`): H7–H12 nu 7,4 · 7,5 · 7,7 · 7,5 · 7,2 · 7,3. H11 en H12 blijven
-   lager door de korte vormoefeningen; naar ±8 vraagt nog ±30 lange vragen per hoofdstuk. Eerst meten.
+   Stand 17 december 2026 (A: 56 browsers, 10 608 antwoorden; B: 8 antwoorden): moeilijk zijn vooral woorden in een
+   zin (37–48%: onregelmatige vormen als *gjort, grät, föddes, fotona*), meervoud (45–48%), tijdsvoorzetsels H6 (46%),
+   de tabellen en doeltaken (50–75%, nog weinig pogingen). Herhaling: overig doos 1–4 64 · 77 · 89 · 95% goed
+   (wachttijden passen); woorden doos 1–3 71 · 68 · 79% (woorden blijven minder goed hangen). Chrome zonder Zweedse
+   stem: 57 van de 215 metingen.
+2. **Antwoordzinnen A2**: niet verlengen. De metingen laten zien dat het misgaat bij woordvormen, niet bij de
+   lengte van de zinnen.
 3. **Uitbreiden waar het vaak misgaat** of veel gebruikt wordt, met taalreview, op de lijn en in de vaste volgorde.
 4. **Computerstem (B-site)**: Chrome meldt vaak geen Zweedse stem; de oordelen op „Luisteren instellen”
    (`/b/luisteren/oordeel/…`, `/b/luisteren/status/…`) laten zien of de browserstemmen goed genoeg zijn.
