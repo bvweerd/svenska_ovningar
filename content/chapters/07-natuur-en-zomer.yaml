@@ -645,7 +645,7 @@ vocab:
   - { sv: "en vår", nl: "een lente, een voorjaar", def: "våren", pl: "vårar", ex: "På **våren** kommer fåglarna tillbaka.", exNl: "In de lente komen de vogels terug." }
   - { sv: "en höst", nl: "een herfst", def: "hösten", pl: "höstar", ex: "På **hösten** plockar vi svamp.", exNl: "In de herfst plukken we paddenstoelen." }
   - { sv: "en himmel", nl: "een hemel, de lucht", def: "himlen", pl: "himlar", ex: "**Himlen** är alldeles blå idag.", exNl: "De lucht is vandaag helemaal blauw." }
-  - { sv: "en åska", nl: "onweer", def: "åskan", ex: "Jag är rädd för **åskan**.", exNl: "Ik ben bang voor het onweer." }
+  - { sv: "en åska", nl: "het onweer", def: "åskan", mass: true, ex: "Jag är rädd för **åskan**.", exNl: "Ik ben bang voor het onweer." }
   - { sv: "en temperatur", nl: "een temperatuur", def: "temperaturen", pl: "temperaturer", ex: "**Temperaturen** i vattnet är arton grader.", exNl: "De temperatuur van het water is achttien graden." }
   - { sv: "en fågel", nl: "een vogel", def: "fågeln", pl: "fåglar", ex: "**Fåglarna** sjunger på morgonen.", exNl: "De vogels zingen 's ochtends." }
   - { sv: "en mygga", nl: "een mug", def: "myggan", pl: "myggor", ex: "**Myggorna** bet mig hela natten.", exNl: "De muggen staken me de hele nacht." }
