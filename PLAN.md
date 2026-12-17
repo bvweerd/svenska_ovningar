@@ -133,6 +133,10 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 
 ## Gedaan (november 2026)
 
+- **Na de meting** (december 2026): uitleg met alle vormen na „woorden in een zin” (werkwoorden uit `verbs.yaml`,
+  zelfstandige naamwoorden) en na meervoud (welke groep), tips bij een regelmatig gemaakte vorm van een onregelmatig
+  werkwoord; hints op alle B-kaarten; een vervolgverhaal over Daan in H13–H30. Antwoordzinnen A2 niet verlengd: het
+  misgaat bij vormen, niet bij lengte. `npm run stats` haalt nu per dag op (de lijst met paden werd te lang).
 - **Dozen over tijd** (december 2026): statistieken tonen per dag, week en maand hoe de dozen groeien
   (onzeker, één keer goed, beheerst, of een lijn per doos); de app bewaart per dag de stand (`boxDays`), vanaf 17 december 2026.
 - **Verhalen** (december 2026): vanaf H7 een langer vervolgverhaal per hoofdstuk (`kind: verhaal`, Fleur, Bram en
@@ -170,19 +174,12 @@ Alles met taalreview.
 
 ## Open / volgende stappen
 
-1. **Meten na publicatie** met `npm run stats -- --min 5` (README, „Statistieken”); er is geen testgroep.
-   Stand 17 december 2026 (A: 56 browsers, 10 608 antwoorden; B: 8 antwoorden): moeilijk zijn vooral woorden in een
-   zin (37–48%: onregelmatige vormen als *gjort, grät, föddes, fotona*), meervoud (45–48%), tijdsvoorzetsels H6 (46%),
-   de tabellen en doeltaken (50–75%, nog weinig pogingen). Herhaling: overig doos 1–4 64 · 77 · 89 · 95% goed
-   (wachttijden passen); woorden doos 1–3 71 · 68 · 79% (woorden blijven minder goed hangen). Chrome zonder Zweedse
-   stem: 57 van de 215 metingen.
-2. **Antwoordzinnen A2**: niet verlengen. De metingen laten zien dat het misgaat bij woordvormen, niet bij de
-   lengte van de zinnen.
-3. **Uitbreiden waar het vaak misgaat** of veel gebruikt wordt, met taalreview, op de lijn en in de vaste volgorde.
-4. **Computerstem (B-site)**: Chrome meldt vaak geen Zweedse stem; de oordelen op „Luisteren instellen”
-   (`/b/luisteren/oordeel/…`, `/b/luisteren/status/…`) laten zien of de browserstemmen goed genoeg zijn.
-5. **Hints B** (H13–H30): de gedeelde code geeft geen beginletters meer bij invullen en zinsbouw met vast begin;
-   daar staan nu geen hints. Schrijf `hint:` op de B-kaarten en `help` waar de kaart niet past, zoals op de A-site.
-6. **Spreken** blijft buiten de site; de handleiding kan een docent of taalpartner aanraden.
-7. **Verhalen B** (H13–H30): per hoofdstuk een vervolgverhaal (`kind: verhaal`, B1 300–600, B2 400–800 woorden,
-   ≥95% bekend), met langere zinnen (B1 ±12–16, B2 ±15–20 woorden). Ook de B1-leesteksten mogen iets langer (nu 11,8).
+1. **Meten** met `npm run stats -- --min 5` (README, „Statistieken”); er is geen testgroep. Stand 17 december 2026
+   (A: 56 browsers, 10 608 antwoorden; B: 8): moeilijk zijn woorden in een zin (37–48%: onregelmatige vormen),
+   meervoud (45–48%), tijdsvoorzetsels H6 (46%), tabellen en doeltaken (50–75%, weinig pogingen). Herhaling: overig
+   doos 1–4 64 · 77 · 89 · 95% goed (wachttijden passen); woorden doos 1–3 71 · 68 · 79%. Volgende meting: helpen
+   de vormuitleg en de tips (zie Gedaan) bij woorden in een zin en meervoud?
+2. **Computerstem**: in 57 van de 215 metingen geen Zweedse stem in Chrome; pas 5 oordelen over stemmen (Microsoft
+   Sofie en Bengt goed, Alva matig). Verder meten voordat er iets verandert.
+3. **B1-leesteksten** mogen iets langere zinnen krijgen (nu gemiddeld 11,8 woorden, B1 ±12–16).
+4. **Spreken** blijft buiten de site; de handleiding kan een docent of taalpartner aanraden.
