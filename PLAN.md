@@ -135,7 +135,8 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 
 - **Na de meting** (december 2026): uitleg met alle vormen na „woorden in een zin” (werkwoorden uit `verbs.yaml`,
   zelfstandige naamwoorden) en na meervoud (welke groep), tips bij een regelmatig gemaakte vorm van een onregelmatig
-  werkwoord; hints op alle B-kaarten; een vervolgverhaal over Daan in H13–H30. Antwoordzinnen A2 niet verlengd: het
+  werkwoord; hints op alle B-kaarten; een vervolgverhaal over Daan in H13–H30; B1-leesteksten H13–H20 met iets langere zinnen
+  (nu 13–18 woorden per zin). Antwoordzinnen A2 niet verlengd: het
   misgaat bij vormen, niet bij lengte. `npm run stats` haalt nu per dag op (de lijst met paden werd te lang).
 - **Dozen over tijd** (december 2026): statistieken tonen per dag, week en maand hoe de dozen groeien
   (onzeker, één keer goed, beheerst, of een lijn per doos); de app bewaart per dag de stand (`boxDays`), vanaf 17 december 2026.
@@ -181,5 +182,4 @@ Alles met taalreview.
    de vormuitleg en de tips (zie Gedaan) bij woorden in een zin en meervoud?
 2. **Computerstem**: in 57 van de 215 metingen geen Zweedse stem in Chrome; pas 5 oordelen over stemmen (Microsoft
    Sofie en Bengt goed, Alva matig). Verder meten voordat er iets verandert.
-3. **B1-leesteksten** mogen iets langere zinnen krijgen (nu gemiddeld 11,8 woorden, B1 ±12–16).
-4. **Spreken** blijft buiten de site; de handleiding kan een docent of taalpartner aanraden.
+3. **Spreken** blijft buiten de site; de handleiding kan een docent of taalpartner aanraden.
