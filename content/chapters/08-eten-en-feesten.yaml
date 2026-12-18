@@ -496,7 +496,7 @@ sections:
                   - "*kyckling* is kip, en dat is vlees."
               - type: translate
                 topic: tycka-tro-tanka
-                prompt: "**Servitören:** Ja, vi har en soppa med grönsaker. — *Zeg dat je denkt dat je de soep neemt.*"
+                prompt: "**Servitören:** Ja, vi har en soppa med grönsaker. — *Zeg dat je denkt (vermoedt) dat je de soep neemt.*"
                 answers:
                   - "{Jag tror [att ]jag tar soppan|Då tar jag soppan|Jag tar soppan}[, tack]."
                 feedback:
