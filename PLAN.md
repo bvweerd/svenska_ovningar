@@ -186,3 +186,9 @@ Alles met taalreview.
 2. **Computerstem**: in 57 van de 215 metingen geen Zweedse stem in Chrome; pas 5 oordelen over stemmen (Microsoft
    Sofie en Bengt goed, Alva matig). Verder meten voordat er iets verandert.
 3. **Spreken** blijft buiten de site; de handleiding kan een docent of taalpartner aanraden.
+4. **Synchroniseren: grens van 1 MB per site** (`SYNC_LIMIT` in de Worker). De voortgang groeit met het aantal
+   gemaakte vragen (±150 bytes per vraag: `srs` 48%, `items` 43%), niet met de tijd. Alles af is ±0,8–0,9 MB op A
+   (5 959 vragen) en ±1,0–1,1 MB op B (7 603): daarboven weigert de Worker. De grootste rij is nu 469 kB (december 2026).
+   Voorstel: gzip in D1 (±6× kleiner) en de grens op de uitgepakte grootte (±5 MB); de app verstuurt gezipt
+   (`CompressionStream`; ook voor het versturen bij weggaan, `keepalive` mag 64 kB). De Worker blijft gewone JSON
+   aannemen (oude app in de cache). Het formaat (`progress:v2`) verandert niet.
