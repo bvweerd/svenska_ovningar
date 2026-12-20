@@ -563,7 +563,7 @@ vocab:
   - { sv: "rolig", nl: "grappig, leuk", ex: "Filmen är väldigt **rolig**.", exNl: "De film is heel grappig." }
   - { sv: "tråkig", nl: "saai", ex: "Matchen är **tråkig**.", exNl: "De wedstrijd is saai." }
   - { sv: "intresserad", nl: "geïnteresseerd", ex: "Bram är **intresserad** av konst.", exNl: "Bram is geïnteresseerd in kunst." }
-  - { sv: "duktig", nl: "knap, goed (in iets)", ex: "Wilma är **{duktig|bra}** på att sjunga.", exNl: "Wilma kan goed zingen." }
+  - { sv: "duktig", nl: "knap, goed (in iets)", ex: "Wilma är **{duktig|bra}** på att sjunga.", exNl: "Wilma kan goed zingen.", tips: [{ match: "god", tip: "*god* gebruik je voor eten (lekker) of in de zin van goed/goedhartig (*en god människa*), niet voor ergens goed in zijn. Goed in iets = *duktig på* of *bra på*." }] }
   - { sv: "hellre", nl: "liever", ex: "Jag vill **hellre** gå på bio.", exNl: "Ik wil liever naar de bioscoop." }
   - { sv: "helst", nl: "het liefst", ex: "Vad gör du **helst** på helgen?", exNl: "Wat doe jij in het weekend het liefst?" }
   - { sv: "tillsammans", nl: "samen", ex: "Vi spelar fotboll **tillsammans**.", exNl: "We voetballen samen." }

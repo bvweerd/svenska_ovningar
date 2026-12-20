@@ -146,7 +146,7 @@ sections:
           - { id: 6ehb, type: order, start: "Jag tar inte bussen, utan", tokens: ["jag", "cyklar"], answers: ["Jag tar inte bussen, utan jag cyklar."], feedback: [{ match: "Jag tar inte bussen, utan cyklar jag.", tip: "utan is een voegwoord: daarna blijft de gewone volgorde, utan jag cyklar." }] }
           - { id: bcv4, type: order, start: "Jag är hungrig, så", tokens: ["äter", "jag", "en smörgås"], answers: ["Jag är hungrig, så jag äter en smörgås.", "Jag är hungrig, så äter jag en smörgås."] }
           - { id: qfwk, type: order, start: "Jag är hungrig. Därför", tokens: ["jag", "äter", "en smörgås"], answers: ["Jag är hungrig. Därför äter jag en smörgås."], feedback: [{ match: "Jag är hungrig. Därför jag äter en smörgås.", tip: "Därför is een bijwoord op plaats 1: het werkwoord komt er direct achter." }] }
-          - { id: zfzr, type: order, start: "Det är kallt, men", tokens: ["badar", "vi", "ändå"], answers: ["Det är kallt, men vi badar ändå."], feedback: [{ match: "Det är kallt, men badar vi ändå.", tip: "men is een voegwoord: daarna blijft de gewone volgorde, men vi badar …" }] }
+          - { id: zfzr, type: order, start: "Det är kallt, men", tokens: ["badar", "vi", "ändå"], answers: ["Det är kallt, men vi badar ändå.", "Det är kallt, men ändå badar vi."], feedback: [{ match: "Det är kallt, men badar vi ändå.", tip: "men is een voegwoord: daarna blijft de gewone volgorde, men vi badar …" }, { match: "Det är kallt, men ändå vi badar.", tip: "Begin je na men met ändå, dan komt het werkwoord direct daarna: men ändå badar vi." }] }
 
       - id: zinnen-verbinden
         title: Verbind de zinnen

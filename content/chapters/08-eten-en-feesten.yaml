@@ -733,7 +733,7 @@ vocab:
   - { sv: "en dryck", nl: "een drank, een drankje", def: "drycken", pl: "drycker", plDef: "dryckerna", ex: "Vad vill du ha för **dryck** till maten?", exNl: "Welk drankje wil je bij het eten?" }
   - { sv: "en smak", nl: "een smaak", def: "smaken", pl: "smaker", plDef: "smakerna", ex: "Vilken **smak** vill du ha på glassen? – Choklad!", exNl: "Welke smaak wil je voor je ijsje? – Chocolade!" }
   - { sv: "en bit", nl: "een stuk", def: "biten", pl: "bitar", plDef: "bitarna", ex: "Kan jag få en **bit** tårta till?", exNl: "Mag ik nog een stuk taart?" }
-  - { sv: "en sked", nl: "een lepel", def: "skeden", pl: "skedar", plDef: "skedarna", ex: "Man äter soppa med **sked**.", exNl: "Je eet soep met een lepel." }
+  - { sv: "en sked", nl: "een lepel", def: "skeden", pl: "skedar", plDef: "skedarna", ex: "Man äter soppa med en **sked**.", exNl: "Je eet soep met een lepel." }
   - { sv: "en ugn", nl: "een oven", def: "ugnen", pl: "ugnar", plDef: "ugnarna", ex: "Kakorna ska vara i **ugnen** i tio minuter.", exNl: "De koekjes moeten tien minuten in de oven." }
   - { sv: "en hatt", nl: "een hoed", def: "hatten", pl: "hattar", plDef: "hattarna", ex: "På kräftskivan har alla gäster en rolig **hatt**.", exNl: "Op het kreeftenfeest hebben alle gasten een grappige hoed op." }
   - { sv: "en lykta", nl: "een lantaarn", def: "lyktan", pl: "lyktor", plDef: "lyktorna", ex: "Det fanns **lyktor** i trädgården.", exNl: "Er waren lantaarns in de tuin." }
