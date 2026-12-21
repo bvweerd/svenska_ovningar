@@ -136,6 +136,9 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 - **Voortgang na wissen** (december 2026): de synccode als wachtwoord bewaren (Chrome/Edge via de API, andere
   browsers via een formulier) en met één knop terughalen; „Al eerder geoefend?” in „Zo werkt het”; GoatCounter
   krijgt bij een koppellink alleen `/koppel`, nooit de code.
+- **Synchroniseren gezipt** (december 2026): de Worker bewaart de voortgang gezipt in D1 (±5× kleiner; alles af
+  ±180–240 kB) met een grens van 5 MB uitgepakt (was 1 MB); de app verstuurt gezipt zodra de Worker `gzip: true`
+  meldt. Oude rijen en oude apps blijven werken. De Worker moet nog met `npx wrangler deploy` (in `worker/`).
 - **Meldingen #88–#97** (december 2026): slepen op Android, „Ook goed: …” na een goede vertaling, eigen
   foutregels bij woorden (`tips`); lange taken in herhaling, fouten en mix: 3 willekeurige stappen (`reviewVersion`).
 - **Na de meting** (december 2026): uitleg met alle vormen na „woorden in een zin” (werkwoorden uit `verbs.yaml`,
