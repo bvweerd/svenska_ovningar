@@ -138,7 +138,9 @@ Geen grammatica uit een later hoofdstuk (ook getest).
   krijgt bij een koppellink alleen `/koppel`, nooit de code.
 - **Synchroniseren gezipt** (december 2026): de Worker bewaart de voortgang gezipt in D1 (±5× kleiner; alles af
   ±180–240 kB) met een grens van 5 MB uitgepakt (was 1 MB); de app verstuurt gezipt zodra de Worker `gzip: true`
-  meldt. Oude rijen en oude apps blijven werken. De Worker moet nog met `npx wrangler deploy` (in `worker/`).
+  meldt. Oude rijen en oude apps blijven werken. Worker staat live.
+- **Alle uitleg afdrukken** (december 2026): `#/grammatica/print` zet alle uitlegkaarten achter elkaar, elk op
+  een eigen A4, met vooraf een inhoudsvel; link bovenaan de grammatica-index.
 - **Meldingen #88–#97** (december 2026): slepen op Android, „Ook goed: …” na een goede vertaling, eigen
   foutregels bij woorden (`tips`); lange taken in herhaling, fouten en mix: 3 willekeurige stappen (`reviewVersion`).
 - **Na de meting** (december 2026): uitleg met alle vormen na „woorden in een zin” (werkwoorden uit `verbs.yaml`,
