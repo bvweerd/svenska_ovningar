@@ -136,6 +136,8 @@ Geen grammatica uit een later hoofdstuk (ook getest).
 - **Voortgang na wissen** (december 2026): de synccode als wachtwoord bewaren (Chrome/Edge via de API, andere
   browsers via een formulier) en met één knop terughalen; „Al eerder geoefend?” in „Zo werkt het”; GoatCounter
   krijgt bij een koppellink alleen `/koppel`, nooit de code.
+- **Meldingen #88–#97** (december 2026): slepen op Android, „Ook goed: …” na een goede vertaling, eigen
+  foutregels bij woorden (`tips`); lange taken in herhaling, fouten en mix: 3 willekeurige stappen (`reviewVersion`).
 - **Na de meting** (december 2026): uitleg met alle vormen na „woorden in een zin” (werkwoorden uit `verbs.yaml`,
   zelfstandige naamwoorden) en na meervoud (welke groep), tips bij een regelmatig gemaakte vorm van een onregelmatig
   werkwoord; hints op alle B-kaarten; een vervolgverhaal over Daan in H13–H30; B1-leesteksten H13–H20 met iets langere zinnen
