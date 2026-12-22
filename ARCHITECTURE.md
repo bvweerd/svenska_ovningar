@@ -1,214 +1,111 @@
-# Architectuur
+# Architecture
 
-Doelarchitectuur voor de gedeelde code van beide sites (`svenska_ovningar` en `svenska_ovningar_b`).
-Dit bestand staat alleen hier, net als `PLAN.md`. Elke stap is los te publiceren: zelfde gedrag, id's en
-opslag; `npm test`, `npm run build` en `npm run check-sync` groen in beide repo's.
+Shared code of both sites. A static PWA: vanilla JS + Vite, YAML content, offline, no server of our own except the
+Worker. No framework and no TypeScript build step: the helper `h()` is enough for these pages. The stored format
+(`progress:v2`), ids and URLs (`#/k/13/o/…`) do not change.
 
-## Uitgangspunten
+## Layers
 
-- **Blijft zo**: statische PWA, vanilla JS + Vite, YAML-inhoud, offline, geen framework, geen eigen
-  server behalve de Worker. Voortgangsformaat (`progress:v2`), id's en URL's (`#/k/13/o/…`) veranderen
-  niet; elke stap is voor de leerling onzichtbaar.
-- **Probleem dat we oplossen**: de app groeit in vraagtypen, oefenvormen (herhaling, toets, spel,
-  flitskaarten, dictee, sync) en inhoud. Nu kost elke uitbreiding wijzigingen op veel plekken tegelijk.
-- **Geen framework, geen TypeScript-bouwstap.** De DOM-helper `h()` is genoeg voor deze schermen;
-  een framework voegt bundelgrootte, een bouwstap en afhankelijkheden toe zonder het echte probleem
-  (verspreide kennis per vraagtype, globale toestand) op te lossen. Types via JSDoc + `// @ts-check`.
+Imports only go **down**: `main.js` → `ui/` → `app/` → `platform/` → `core/`; `config.js` may be read everywhere.
 
-## Stand (november 2026)
+| Layer | What | Rule |
+|---|---|---|
+| `main.js` | connects store, services and router | nothing else |
+| `ui/` | router, pages (`views/`), `components/`, a renderer per question type (`items/`) | |
+| `app/` | state of the running app: the store and its actions | |
+| `platform/` | storage, sync, speech, PWA, GoatCounter | does not know the progress: `main.js` passes in what a service needs |
+| `core/` | content, checking, question types, progress rules, badges | pure: no `window`, `document`, `localStorage` or `fetch`; runs in Node (scripts, tests) |
 
-Gebouwd: lagen met bewakingstest, register van vraagtypen, routetabel met één bestand per pagina, opslag alleen
-in `platform/storage.js`, pure voortgangsregels met een store (`subscribe`), rooktest `npm run smoke`.
-Bundel ±1,1 MB JS (±330 kB gzip). Nog open, alleen als het nodig is: inhoud bij het bouwen en per hoofdstuk
-laden (zie „Inhoud”).
+`tests/architecture.test.js` also checks: no cycles, `localStorage` only in `platform/storage.js`, no file over 400
+lines (except `styles.css`).
 
-## Lagen
+## State
 
-Afhankelijkheden lopen alleen **naar beneden**. Een test bewaakt dit (zie „Bewaking”).
+- Functions in `core/progress/` take the state and return a new one; time (`now`) and chance (`rand`) are arguments.
+- `app/store.js` holds the state, saves it and reports changes: `subscribe((state, { reason, prev }) => …)` with reason
+  `local`, `sync`, `import`, `reset` or `badge`. Pages use the functions in `app/progress.js`.
+- Preferences in the progress synchronise; theme, opt-out and sync code are per device.
 
-```
- main.js            compositie: maakt store, diensten en router, verder niets
-   │
- ui/                DOM: router, views, componenten, renderers per vraagtype
-   │
- app/               toestand van de draaiende app: store (+ subscribe), acties
-   │
- platform/          bijwerkingen: opslag, netwerk (sync, melden), spraak, PWA, GoatCounter
-   │
- core/              puur: geen window/document/localStorage/fetch; draait in Node
- config.js          per site (enige verschil in src/)
-```
+## Pages
 
-### `core/` — puur, in Node te draaien
+`ui/routes.js` is the table of routes. A view is `({ params, query, signal }) → element | null` (null = not found).
+`signal` aborts when the learner leaves the page: use it for listeners and timers. `refresh: true` redraws the page when
+progress arrives from outside; only for pages without input. A message that must survive that is a toast.
 
-Gebruikt door de browser, `scripts/`, de tests en (voor `merge`) eventueel de Worker.
+## Question types
 
-```
-core/
-  content/   build.js, validate.js, known-words.js
-  check/     normalize, grade, diagnose, adverbial, clock   (nakijken)
-  items/     register van vraagtypen: index.js + choice.js, text.js, other.js (per familie)
-  progress/  schema.js (vorm, sleutels, antwoordhash, v1 → v2, plek → id), srs.js, record.js
-             (antwoorden, rondes, hoofdstukvoortgang), cando.js, extras.js (toets, spel, prefs,
-             flitskaarten, dictee), merge.js
-  hash.js, verbs.js
-```
+Each type has two halves with the same name: the definition in `core/items/` (`validate`, `answerPart`, `spoken`,
+`selfChecking`, `produce` …) and the renderer in `ui/items/` (`{ el, check, reveal, lock }`). A new type needs only
+these two; `tests/items.test.js` demands both. Checking itself is in `core/check/grade.js`.
 
-Regel: een functie in `core/progress/` krijgt de toestand mee en geeft een nieuwe terug
-(`recordItem(state, ref, status, now) → state`). Tijd (`now`) en toeval (`rand`) worden meegegeven,
-zodat tests deterministisch zijn.
+## Daily review (`core/progress/srs.js`)
 
-### `platform/` — de buitenwereld
+- Leitner boxes 1–7 wait 1, 4, 10, 25, 60, 150 and 365 days (`INTERVALS`). Correct at once the first time: box 3.
+- Wrong or viewed: two boxes back (`LAPSE`). A long task (`SLIP_STEPS` steps or more) with one wrong step keeps its box.
+- Correct before it was due: no change. Remembered much longer than the interval: moves on at once.
+- The daily goal is what is due, at most 60 (`DAILY_GOAL`), mixed over topics, lowest box first.
+- All questions about one word share one card (`srsKey`: `<chapter>/woord/<word>`); the form that was not practised for
+  longest comes up. Recognition only ("Wat betekent het?") comes only if there is nothing else.
+- Old progress is converted and a backlog spread over the coming days (`migrateSrs`, `SPREAD`).
+- Placement test: 15 questions; correct ones go to box 4, and exercises whose topics were all correct are marked.
 
-```
-platform/
-  storage.js    kv-opslag (enige plek met localStorage), JSON-helpers
-  sync.js       Worker-synchronisatie; krijgt de voortgang mee via bindProgress(snapshot, merge)
-  analytics.js  GoatCounter
-  speech.js     browserstem; krijgt de voorkeuren mee via usePrefs(get, set)
-  pwa.js        service worker, installeren; meldt een nieuwe versie via initPwa({ onUpdate })
-```
+## Badges (`core/rewards/badges.js`)
 
-Een dienst kent de voortgang niet: `main.js` geeft mee wat hij nodig heeft. `config.js` mag elke laag
-lezen. „Fout gezien?” is vooral een formulier en staat daarom in `ui/components/report.js`.
+Badges depend only on what the app checks, never on self-assessment; mastery counts for more than quantity. A badge that
+was earned stays, and badge ids never change. Flashcards do not count, nor do exercises that the placement test skipped.
+A level that a site cannot reach is not shown. Badges earned with old progress are added silently.
 
-### `app/` — één store
+## Print
 
-```js
-const store = createStore({ storage, key: `${STORAGE_PREFIX}:progress:v2`, oldKey: '…:v1' });
-store.get();                                   // toestand in het geheugen; opnieuw lezen na het storage-event van een ander tabblad
-store.update((s) => recordItem(s, 13, ex, idx, 'good'));   // pure functie uit core/progress
-store.subscribe((s, { reason, prev }) => …);   // reason: 'local' | 'sync' | 'import' | 'reset'
-```
+`#/k/<chapter>/g/<card>/print`, `#/k/<chapter>/print` and `#/grammatica/print` put each grammar card on one A4; long
+explanations get a smaller letter until they fit (`ui/views/print.js`).
 
-- `app/progress.js` is de laag die pagina's gebruiken (`recordItem(ch, ex, idx, status)`,
-  `getPref`, `canDoStatus`, …): elke functie roept de pure functie aan op `store.get()`, of laat de
-  store veranderen. De API is dezelfde als vóór de overgang.
-- `app/course-progress.js`: wat af is en waar je verder gaat (`exerciseDone`, `onwardFrom`, `claimCanDo`).
-- Wie wil reageren op een verandering (de router na een sync, straks badges) gebruikt `subscribe`.
-- Voorkeuren in de voortgang blijven daar (ze synchroniseren mee); thema, opt-out en synccode staan
-  per apparaat in `platform/storage.js`.
+## App and offline
 
-### `ui/` — schermen
+`scripts/pwa.mjs` makes the manifest and `sw.js`, which caches all files. After a new build the learner gets "Er is een
+nieuwe versie" with a button. Both sites share a domain: every cache and storage key starts with `STORAGE_PREFIX`. On
+iPhone and iPad the app has its own storage, separate from Safari. The build target is that of Vite 6 (Chrome 87,
+Safari 14), so that older phones keep working.
 
-```
-ui/
-  dom.js, md.js, shared.js (crumbs, progressBar, exerciseRunner …), menu.js, nav.js, onboarding.js
-  router.js, routes.js
-  components/      chapter, charbar, theme, speak, pwa, report, support
-  items/           renderers per familie (choice, text, listen, clock, order, tap) + index.js
-                   (register), item-card.js, fields.js, tiles.js
-  views/           home, chapter, exercise, review, grammar, about, sync, listen,
-                   practice/{common,hub,daily,verbs,flashcards,test,games}
-```
+All content is loaded at the start (about 1.1 MB of JS, 330 kB gzipped). Loading per chapter is only worth it above
+about 2 MB, or when starting becomes noticeably slow on an average phone.
 
-**Routetabel** in plaats van de if-keten:
+## Export, import and synchronisation
 
-```js
-export const routes = [
-  { path: '/',                 view: home,     refresh: true },
-  { path: '/k/:ch',            view: chapter,  refresh: true },
-  { path: '/k/:ch/o/:ex',      view: exercise },
-  { path: '/oefenen/spel/:id', view: game },
-  …
-];
+Importing and synchronising **merge** (`core/progress/merge.js`): per question the last attempt with its box, per
+exercise, test and game the newest round with the best score, practice days of both; preferences of the device stay.
+
+Synchronising (`platform/sync.js`) is opt-in and hidden without `SYNC_URL`. A code of 16 characters links devices, also
+through `#/koppel/<code>`; it is stored under a key that both sites share, while the progress stays separate per site.
+The site syncs on opening, on leaving (if something changed), when back online, and on returning at most every 10
+minutes. A 409 from the Worker means: merge and try again. The learner can keep the code as a password (name "Svenska
+övningar"), so that it survives erasing the site data: `PasswordCredential` in Chrome and Edge, and a form with a real
+password field for other password managers. GoatCounter only ever sees `/koppel`, never the code.
+
+Repository variables for the Pages build: `REPORT_URL`, `TURNSTILE_SITEKEY`, `SYNC_URL`.
+
+## Statistics (GoatCounter)
+
+Anonymous, without cookies or personal data; learners can switch it off under Instellingen. The code is in
+`src/config.js` (empty = measure nothing). The B site puts `/b` in front of every path.
+
+| Path | Meaning |
+|---|---|
+| `/k/1/o/presens-invullen` … | page view |
+| `vraag/<chapter>/<exercise>/<question id>/goed\|fout\|bekeken` | right at once, right after mistakes, or answer viewed |
+| `herhaling/woord\|overig/doos-<n>/goed\|fout\|bekeken/<chapter>/<exercise>/<question id>` | daily review, with the box before the answer |
+| `herhaling/klaar-bij-openen/0\|1-20\|21-60\|61-120\|meer-dan-120` | once a day per browser: how much was due |
+| `oefening/<chapter>/<exercise>/klaar/<score>` | exercise finished, score in groups |
+| `werkwoord/<tense>/<verb>/goed\|fout\|bekeken` | verb trainer |
+| `toets/<chapter>/klaar/<score>`, `spel/<name>/klaar` | tests and quick rounds |
+| `kandoen/<chapter>/<number>/behaald` | can-do goal ticked for the first time |
+| `nieuw/<yyyy-mm>`, `nieuw/al-bezig` | once per browser: new, or already in use when this count began |
+| `luisteren/status/…`, `luisteren/oordeel/…`, `luisteren/dictee/…` | does reading aloud work, judgement of the voice, dictation finished |
+
+GoatCounter counts a path once per visit. `npm run stats` puts right, wrong and viewed side by side per question:
+
+```bash
+GOATCOUNTER_TOKEN=… npm run stats -- --min 5 --top 30   # token with read rights: GoatCounter → Settings → API
 ```
 
-**Viewcontract**: `view({ params, query, signal }) → element | { el, title } | null` (null = niet gevonden).
-- `signal` is een `AbortSignal` dat de router afbreekt bij weggaan: `addEventListener(…, { signal })`
-  en `signal.addEventListener('abort', …)` voor timers (zo doen de flitskaarten en snelle rondes het).
-- `refresh: true`: de router tekent de pagina opnieuw als de store meldt dat er voortgang van buiten
-  binnenkwam (`sync`, `import`, `reset`). Alleen voor pagina's zonder invoer.
-- De router zet `wide`, menu, `trackPage`, scroll en focus: één plek.
-- Hoe een ronde begint (alles, een ronde uit een woordenlijst, alleen nieuwe vragen) beslist
-  `prepareRun` in `core/progress/record.js`; deelpunten komen uit het nakijken (`share`).
-- Pagina's halen de inhoud (`app/content.js`) en de voortgang (`app/progress.js`) zelf op. Dat mag
-  volgens de laagregel (ui staat boven app). Een volledig meegegeven `ctx` (om pagina's met nep-voortgang
-  te testen) is bewust niet gebouwd: de pure regels zijn los getest en `npm run smoke` opent elke pagina.
-  Is het later nodig, dan kan de router een `ctx` meegeven zonder dat routes veranderen.
-
-## Vraagtypen als register
-
-Het belangrijkste uitbreidingspunt. Elk type heeft twee helften met dezelfde naam:
-
-```js
-// core/items/text.js — puur
-export const translate = {
-  type: 'translate',
-  name: 'vertalen',                  // naam in het hoofdstukoverzicht
-  validate(item, err) { … },         // controle van de inhoud (npm test)
-  answerPart(item) { … },            // wat bepaalt wat goed is (antwoordhash); standaard [type, answers]
-  spoken(item) { … },                // de goede zin om voor te lezen
-  selfChecking: (item) => false,     // kijkt zichzelf na zodra je kiest?
-  produce: true,                     // telt als „zelf maken” (difficulty-report)
-  answerSentence: true,              // eerste goede antwoord telt als antwoordzin
-};
-
-// ui/items/text.js — DOM
-export function translate(item, ctx) { … return { el, check, reveal, lock }; }
-```
-
-- `core/items/index.js` (`ITEM_TYPES`, `answerPart`, `spokenText`, `selfChecking`, `isGradable`,
-  `typeName` …) en `ui/items/index.js` (`RENDERERS`) zijn de twee registers. `tests/items.test.js`
-  eist dat ze dezelfde types hebben.
-- Nakijken zelf staat in `core/check/grade.js`; de renderer roept het aan.
-- `steps` is een samengesteld type dat het register zelf gebruikt voor zijn stappen.
-- Een nieuw vraagtype: een definitie in `core/items/`, een renderer in `ui/items/`, meer niet.
-
-## Voorbeeld: badges (toetssteen voor nieuwe functies)
-
-Een beloningsstructuur past zonder nieuwe mechanismen; de kan-doen-vinkjes (`canDoStatus`/`newCanDo`)
-werken al zo.
-
-- `core/rewards/badges.js`: badges als lijst van gegevens, `{ id, title, text, rule(state, course) →
-  { earned, progress } }`. Puur, dus te testen met een gemaakte toestand. De id is vast, net als
-  vraag-id's.
-- De toestand krijgt `badges: { "<id>": tijdstip }`. Een behaalde badge blijft staan, ook als de inhoud
-  later verandert. `core/progress/merge.js` neemt de vereniging, met het vroegste tijdstip; sync en
-  import werken daarna vanzelf.
-- Een luisteraar op de store (`subscribe`) vergelijkt `newBadges(voor, na)`; nieuwe badges worden
-  opgeslagen, gemeld aan analytics (`badge/<id>`) en getoond.
-- `ui/components/toast.js` toont de melding; `ui/views/badges.js` is één regel in de routetabel
-  (bijv. `/prestaties`), en het menu bouwt de link uit dezelfde tabel.
-- Spelregels: een badge hangt alleen aan wat de app zelf nakijkt (doos, kan-doen, afgeronde oefening,
-  toetsscore), nooit aan zelfbeoordeling. Didactisch voorkeur voor beheersing boven hoeveelheid; welke
-  badges er komen, beslist de eigenaar.
-
-## Inhoud
-
-- **Nu**: YAML → JSON via de Vite-plugin, `buildCourse` en (in tests) `validateChapter` op runtime.
-- **Doel**: de Vite-plugin draait `buildChapter` + `validateChapter` al tijdens `npm run build`
-  (bouwen faalt bij ongeldige inhoud) en levert:
-  - `course-index`: per hoofdstuk titel, thema, niveau, kan-doen, oefening-id's, aantallen en de
-    antwoordhashes die home, menu en voortgang nodig hebben (klein, altijd geladen);
-  - per hoofdstuk een eigen chunk, geladen met `import()` als je het opent.
-- Wat alle stof nodig heeft (dagelijkse herhaling, snelle rondes, dictee) laadt de hoofdstukken waarin
-  vragen klaarstaan; de router toont zolang „Laden…”. De service worker precachet alle chunks, dus
-  offline blijft alles werken.
-- Doe deze stap pas als het nodig is: als de bundel boven ±2 MB komt of het opstarten op een middelmatige
-  telefoon merkbaar traag wordt. Tot dan is één bundel eenvoudiger.
-
-## Twee repo's
-
-Gedeelde code wordt nu gekopieerd en met `npm run check-sync` vergeleken. Dat blijft, met twee
-aanvullingen:
-- de laagregels en het register maken `src/config.js` en `content/` het enige verschil per site;
-- de workflow `Tests` haalt de zusterrepo op (zelfde branch, anders `main`) en draait `check-sync`.
-
-Eén repo (monorepo met `sites/a`, `sites/b` en gedeelde `src/`) maakt kopiëren overbodig, maar verandert
-publicatie en URL's. **Beslissing van de eigenaar**; niet nodig voor de rest van dit ontwerp.
-
-## Bewaking
-
-`tests/architecture.test.js` (gedeeld) leest de imports van `src/` en controleert:
-- alleen imports naar dezelfde of een lagere laag (`core` < `platform` < `app` < `ui` < `main.js`);
-  `config.js` mag overal;
-- geen cycli;
-- in `core/` geen `window`, `document`, `localStorage`, `navigator` of `fetch`;
-- `localStorage` alleen in `platform/storage.js`;
-- geen bestand in `src/` boven 400 regels (behalve `styles.css`).
-
-`tests/items.test.js` eist dat elk vraagtype in beide registers staat. Uitzonderingen zijn er niet
-meer: elke regel van de architectuurtest moet leeg blijven. `npm run smoke` (ook in de workflow) opent
-elke pagina in een browser. Types met `// @ts-check` + JSDoc zijn nog niet ingevoerd (eventueel later,
-met `tsc --noEmit`, zonder bouwstap).
+Behind a proxy Node also needs `NODE_USE_ENV_PROXY=1`.
