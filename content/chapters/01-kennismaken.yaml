@@ -1,15 +1,15 @@
 chapter: 1
-# Kan-doen-uitspraken: de app vinkt ze zelf af als de vragen over deze onderwerpen
-# grotendeels in doos 3 of hoger staan (src/progress.js, canDoStatus).
+# Can-do goals: the app ticks them itself when most questions on these topics are in box 3 or higher
+# (src/core/progress/cando.js, canDoStatus).
 canDo:
   - { text: "Ik kan mezelf en anderen voorstellen in korte zinnen in de tegenwoordige tijd (jag heter, hon bor, vi talar …)", topics: [presens, pronomen] }
   - { text: "Ik kan eenvoudige vragen stellen en een zin ontkennen", topics: [vragen, v2, inte] }
   - { text: "Ik weet of een woord en of ett is en kan de bepaalde vorm maken", topics: [substantiv] }
   - { text: "Ik kan getallen gebruiken en zeggen hoe laat het is", topics: [raknord, klockan] }
 
-# Personages in dit hoofdstuk (zelf bedacht):
-#   Fleur (31) en Bram (34), een Nederlands stel dat net in Västerås woont.
-#   De buren: Ingrid en Olle Ek, met hun kinderen Wilma (15) en Nils (10).
+# Characters in this chapter (our own):
+#   Fleur (31) and Bram (34), a Dutch couple who just moved to Västerås.
+#   The neighbours: Ingrid and Olle Ek, with their children Wilma (15) and Nils (10).
 
 grammar:
   - id: presens
