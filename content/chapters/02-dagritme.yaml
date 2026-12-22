@@ -1,13 +1,13 @@
 chapter: 2
-# Kan-doen-uitspraken: de app vinkt ze zelf af als de vragen over deze onderwerpen
-# grotendeels in doos 3 of hoger staan (src/progress.js, canDoStatus).
+# Can-do goals: the app ticks them itself when most questions on these topics are in box 3 or higher
+# (src/core/progress/cando.js, canDoStatus).
 canDo:
   - { text: "Ik kan vertellen hoe mijn dag en week eruitzien, met de tijd vooraan in de zin", topics: [tidsuttryck, dagar] }
   - { text: "Ik kan het meervoud van zelfstandige naamwoorden maken", topics: [plural] }
   - { text: "Ik kan iemand iets vragen of opdragen, en zeggen wat ik wil, kan of moet", topics: [imperativ, modala] }
 
-# Personages: Fleur en Bram (Nederlands stel in Västerås), buren Ingrid en Olle Ek
-# met hun kinderen Wilma (15) en Nils (10).
+# Characters: Fleur and Bram (Dutch couple in Västerås), neighbours Ingrid and Olle Ek
+# with their children Wilma (15) and Nils (10).
 
 grammar:
   - id: tidsuttryck

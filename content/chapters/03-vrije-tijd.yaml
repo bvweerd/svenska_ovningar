@@ -1,6 +1,6 @@
 chapter: 3
-# Kan-doen-uitspraken: de app vinkt ze zelf af als de vragen over deze onderwerpen
-# grotendeels in doos 3 of hoger staan (src/progress.js, canDoStatus).
+# Can-do goals: the app ticks them itself when most questions on these topics are in box 3 or higher
+# (src/core/progress/cando.js, canDoStatus).
 canDo:
   - { text: "Ik kan zeggen hoe vaak ik iets doe (alltid, ofta, ibland, aldrig) en waar dat woord in de zin staat", topics: [frekvens] }
   - { text: "Ik kan zeggen wat ik leuk vind en wat niet", topics: [tycka-om] }

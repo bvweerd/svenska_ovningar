@@ -1,6 +1,6 @@
-# Overzicht van alle hoofdstukken (0–12). Een hoofdstuk is beschikbaar zodra er een
-# bestand content/chapters/NN-*.yaml met hetzelfde hoofdstuknummer bestaat.
-# "theme" is de ondertitel: de hoofdonderwerpen van het hoofdstuk.
+# All chapters (0–12). A chapter is available as soon as there is a file
+# content/chapters/NN-*.yaml with the same chapter number.
+# "theme" is the subtitle: the main topics of the chapter.
 chapters:
   - { chapter: 0, theme: "Uitspraak · klanken, klinkerlengte, klemtoon, spreektaal" }
   - { chapter: 1, theme: "Kennismaken · presens, woordvolgorde, vragen, en/ett, klokkijken" }

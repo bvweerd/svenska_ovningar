@@ -1,6 +1,6 @@
 chapter: 0
-# Kan-doen-uitspraken: de app vinkt ze zelf af als de vragen over deze onderwerpen
-# grotendeels in doos 3 of hoger staan (src/progress.js, canDoStatus).
+# Can-do goals: the app ticks them itself when most questions on these topics are in box 3 or higher
+# (src/core/progress/cando.js, canDoStatus).
 canDo:
   - { text: "Ik hoor het verschil tussen de sje- en de tje-klank, en weet wanneer k, g en sk zacht klinken", topics: [sje-tje, hard-zacht] }
   - { text: "Ik herken of een klinker lang of kort is, waar de klemtoon ligt en welk woordaccent een woord heeft", topics: [klinkerlengte, klemtoon, ordaccent] }
