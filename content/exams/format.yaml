@@ -22,14 +22,6 @@ official:
       - { label: "Luisteren", url: "https://ykitesti.solki.jyu.fi/sv/node/47" }
       - { label: "Schrijven", url: "https://ykitesti.solki.jyu.fi/sv/node/42" }
       - { label: "Spreken", url: "https://ykitesti.solki.jyu.fi/sv/node/43" }
-  - id: swedex-a2b1
-    name: Swedex A2B1
-    level: A2 en B1
-    text: "Algemeen examen lezen, luisteren, schrijven en spreken. Het lastigste deel van dit examen hoort bij B1, de stof van de vervolgsite."
-    note: "Swedex stopt: na 31 december 2026 kun je dit examen niet meer doen, en een opvolger is nog niet bekend. Het proefexamen is wel goed om mee te oefenen."
-    links:
-      - { label: "Officieel proefexamen van Swedex", url: "https://www.folkuniversitetet.se/in-english/swedex-swedish-examinations/mock-exams/" }
-      - { label: "Bericht dat Swedex stopt", url: "https://www.folkuniversitetet.se/in-english/swedex-swedish-examinations/important-information/" }
   - id: sfi
     name: "Nationella prov, sfi kurs B, C och D"
     level: beginners en verder
@@ -86,7 +78,7 @@ levels:
       - "Kloppen „en” en „ett”, en de meervouden (två bröder)?"
   - id: a2
     name: A2
-    intro: "Eigen opzet, met soorten vragen die ook in Swedex A2B1 voorkomen. Voor wie de hoofdstukken tot en met 12 heeft gedaan."
+    intro: "Eigen opzet, met soorten vragen uit Swedex A2B1, een examen dat eind 2026 is gestopt. Voor wie de hoofdstukken tot en met 12 heeft gedaan."
     judged: "Bij veel taalexamens moet je elk onderdeel apart halen. Kijk dus naar elk onderdeel."
     parts:
       - id: lasa
