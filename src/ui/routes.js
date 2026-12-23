@@ -20,6 +20,7 @@ import { viewVerbTrainer } from './views/practice/verbs.js';
 import { viewFlashcards } from './views/practice/flashcards.js';
 import { viewTest } from './views/practice/test.js';
 import { viewPlacement } from './views/practice/placement.js';
+import { viewLevelTest } from './views/practice/level-test.js';
 import { viewGames, viewGame, GAMES } from './views/practice/games.js';
 
 /** Route within a chapter: only if the chapter exists and is open. */
@@ -42,6 +43,7 @@ export const routes = [
   { path: '/herhalen', view: () => viewWeakAll() },
   { path: '/prestaties', view: () => viewBadges(), refresh: true },
   { path: '/statistieken', view: () => viewStats(), refresh: true },
+  { path: '/niveautoets', view: ({ signal }) => viewLevelTest({ signal }) },
   { path: '/oefenen', view: () => viewPracticeHub(), refresh: true },
   { path: '/oefenen/herhaling', view: ({ query }) => viewDaily({ query }) },
   { path: '/oefenen/werkwoorden', view: () => viewVerbTrainer() },
