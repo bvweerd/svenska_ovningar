@@ -11,6 +11,8 @@
 //   goalDays: ['YYYY-MM-DD', …]                       (days on which the daily review goal was reached)
 //   boxDays: { 'YYYY-MM-DD': [box 1, …, box 7] }     (state of the boxes per day, see history.js)
 //   tests, games: { id: { best, last, at, perTopic? } }
+//   exams: { "<exam>/<part>": { score, total, best, wrong, at, … } or, for writing, { words, at, … } }
+//                                                     (mock exam, see saveExam in extras.js)
 //   levelTest: { run?, last? }                       (level test over all chapters, see level-test.js)
 //          run:  { startedAt, at, answers: [{ k: item key, ok }], now: item key, seen: [item key] }
 //          last: { startedAt, at, chapters: { "<number>": { s, good, total } }, start, seen }
@@ -36,7 +38,7 @@ import { answerPart, isGradable } from '../items/index.js';
 
 export const VERSION = 2;
 
-export const empty = () => ({ v: VERSION, items: {}, ex: {}, last: null, srs: {}, days: [], goalDays: [], boxDays: {}, tests: {}, games: {}, levelTest: {}, prefs: {}, cards: {}, dictee: {}, t: {}, badges: {} });
+export const empty = () => ({ v: VERSION, items: {}, ex: {}, last: null, srs: {}, days: [], goalDays: [], boxDays: {}, tests: {}, games: {}, exams: {}, levelTest: {}, prefs: {}, cards: {}, dictee: {}, t: {}, badges: {} });
 
 /** Fills in missing parts (older or partial progress). */
 export const normalize = (s) => ({ ...empty(), ...s });
@@ -138,7 +140,7 @@ export function parseProgress(input) {
   const optional = (x) => x === undefined || x === null || isObj(x);
   if (!isObj(data) || data.v !== VERSION || !isObj(data.items) || !isObj(data.ex)
     || !optional(data.srs) || !optional(data.tests) || !optional(data.games) || !optional(data.prefs)
-    || !optional(data.cards) || !optional(data.dictee) || !optional(data.t) || !optional(data.badges) || !optional(data.boxDays)
+    || !optional(data.cards) || !optional(data.dictee) || !optional(data.t) || !optional(data.badges) || !optional(data.boxDays) || !optional(data.exams)
     || (data.days !== undefined && !Array.isArray(data.days))
     || (data.goalDays !== undefined && !Array.isArray(data.goalDays))) {
     throw new Error('Dit is geen geldig voortgangsbestand.');

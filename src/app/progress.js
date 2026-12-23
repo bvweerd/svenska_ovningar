@@ -16,6 +16,7 @@ import * as placement from '../core/progress/placement.js';
 import * as level from '../core/progress/level-test.js';
 import { course, openChapters, practiceEntries } from './content.js';
 import { clearTexts } from './texts.js';
+import { clearRuns } from './exam-runs.js';
 
 export const KEY = `${STORAGE_PREFIX}:progress:v2`;
 export const progressStore = createStore({ storage, key: KEY, oldKey: `${STORAGE_PREFIX}:progress:v1` });
@@ -94,6 +95,8 @@ export function saveGame(id, score) {
   return out.record;
 }
 export const getGame = (id) => extras.getGame(load(), id);
+export const saveExam = (key, result) => void update((s) => extras.saveExam(s, key, result));
+export const getExam = (key) => extras.getExam(load(), key);
 export const getPref = (key, fallback) => extras.getPref(load(), key, fallback);
 export const setPref = (key, value) => void update((s) => extras.setPref(s, key, value));
 export const setLast = (href, title) => void update((s) => extras.setLast(s, href, title));
@@ -137,6 +140,7 @@ export function levelQuestion() {
 export function resetProgress() {
   progressStore.set({ ...schema.empty(), ids: true }, 'reset');
   clearTexts();
+  clearRuns();
 }
 
 /** Convert old progress (by position) to item ids, once. → number converted, or null. */
