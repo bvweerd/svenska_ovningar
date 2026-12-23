@@ -26,6 +26,9 @@ lines (except `styles.css`).
   `local`, `sync`, `import`, `reset` or `badge`. Pages use the functions in `app/progress.js`.
 - Preferences in the progress synchronise; theme, opt-out and sync code are per device.
 
+The learner's own texts (free writing) are not progress: `app/texts.js` keeps them on the device (`texts:v1`), outside
+export and synchronisation. "Voortgang wissen" clears them too.
+
 ## Pages
 
 `ui/routes.js` is the table of routes. A view is `({ params, query, signal }) → element | null` (null = not found).
