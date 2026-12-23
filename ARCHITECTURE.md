@@ -50,7 +50,30 @@ these two; `tests/items.test.js` demands both. Checking itself is in `core/check
 - All questions about one word share one card (`srsKey`: `<chapter>/woord/<word>`); the form that was not practised for
   longest comes up. Recognition only ("Wat betekent het?") comes only if there is nothing else.
 - Old progress is converted and a backlog spread over the coming days (`migrateSrs`, `SPREAD`).
-- Placement test: 15 questions; correct ones go to box 4, and exercises whose topics were all correct are marked.
+- Placement test per chapter: 15 questions; correct ones go to box 4, and exercises whose topics were all correct are
+  marked.
+
+## Level test (`core/progress/level-test.js`)
+
+`#/niveautoets` asks questions from all chapters, in order, and says where to start. The verdict per chapter depends
+only on the answers:
+
+- At most three questions: one to choose, then to write. Two right: strong. One of each: a third decides, two of three
+  is shaky. Otherwise: not yet. "Weet ik niet" counts as not right.
+- **Skipping ahead**: after 3 strong chapters in a row, one right written answer is enough for the next one.
+- **Stopping early**: after 2 chapters in a row that are "not yet". The rest was not asked and counts as not known.
+- **Where to start**: the border with the most strong chapters before it and the most "not yet" ones after it (shaky
+  counts for neither; at a tie the earliest). So one slip does not send you back; weak chapters before the border are
+  listed to repeat. Border after the last chapter: the other site.
+- **Questions**: single, short, about a topic with a card in that chapter; no generated vocabulary, listening, long
+  tasks, word order with given words, "Wat zeg je?" (too many right answers for one attempt) or steps towards a text.
+  Per chapter different topics where possible. The last 120 questions of earlier tests come up only when nothing else
+  is left.
+- A sentence starts as a text field, also on a phone: tiles would give the words away. Who chose tiles keeps them.
+- **State**: `levelTest: { run, last }` in the progress, so it is exported and synchronised; every answer is saved at
+  once. Nothing else changes: no items, boxes, exercises, practice days or badges. Marking a chapter as known needs more
+  questions and is the learner's choice: the placement test of that chapter, linked from the result.
+- No CEFR level: the A1/A2 border is an assumption (`PLAN.md`), and three questions per chapter are too few for one.
 
 ## Badges (`core/rewards/badges.js`)
 
@@ -100,6 +123,7 @@ Anonymous, without cookies or personal data; learners can switch it off under In
 | `herhaling/klaar-bij-openen/0\|1-20\|21-60\|61-120\|meer-dan-120` | once a day per browser: how much was due |
 | `oefening/<chapter>/<exercise>/klaar/<score>` | exercise finished, score in groups |
 | `werkwoord/<tense>/<verb>/goed\|fout\|bekeken` | verb trainer |
+| `niveautoets/klaar/<chapter>\|alles` | level test finished, with the chapter to start with |
 | `toets/<chapter>/klaar/<score>`, `spel/<name>/klaar` | tests and quick rounds |
 | `kandoen/<chapter>/<number>/behaald` | can-do goal ticked for the first time |
 | `nieuw/<yyyy-mm>`, `nieuw/al-bezig` | once per browser: new, or already in use when this count began |
