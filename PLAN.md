@@ -42,7 +42,8 @@ grammar and themes and the kinds of exercises. Chapters are numbered 0–30, not
 4. **From form to use**: per topic recognise → make → choose → mixed → use (reading, task, situation, writing).
    Translating is one of the forms, not the main one; from A2 part of it becomes situations and Swedish → Swedish.
 5. **Can-do goals promise what the app measures**: word them as what the questions test.
-6. **Start at your level**: the placement test per chapter puts what you know higher in the review.
+6. **Start at your level**: the level test over all chapters says where to begin (an indication, it changes no
+   progress); the placement test per chapter puts what you know higher in the review.
 7. **Pronunciation**: hearing the difference between sj/tj and word accent 1/2 comes in chapter 0 and returns in the
    review. No listening questions on vowel length: the computer voice does not make it audible; only through spelling.
 8. **Vocabulary**: by theme and frequent; on B1–B2 aimed at the most used words.
