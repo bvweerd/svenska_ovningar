@@ -1,0 +1,129 @@
+# What the mock exams of this site share: the official exams to refer to, and per level the parts with their time and
+# tips for rereading your own text. Sources, dates and deviations: docs/mock-exam.md in svenska_ovningar_b.
+
+# Where the app points to this page: the last chapter of each level.
+notice:
+  chapters: [6, 12]
+  exercises: []
+
+elsewhere: { text: "Proefexamens op B1- en B2-niveau staan op", label: "de vervolgsite", url: "https://bvweerd.github.io/svenska_ovningar_b/#/oefenen/proefexamen" }
+
+# Every link was opened on this date. Only pages of the publisher itself.
+checked: "2026-12-23"
+official:
+  - id: yki
+    name: YKI svenska, grundnivå
+    level: A1 en A2
+    text: "Het Finse staatsexamen Zweeds, basisniveau: lezen, luisteren, schrijven en spreken. Van de officiële voorbeeldexamens die we vonden, past dit het best bij deze site."
+    note: "Het is Zweeds uit Finland, dus de uitspraak en een paar woorden zijn anders. In januari 2027 komen er nieuwe digitale oefentoetsen."
+    links:
+      - { label: "Oefentoets, alle onderdelen", url: "https://ykitesti.solki.jyu.fi/sv/node/8" }
+      - { label: "Lezen", url: "https://ykitesti.solki.jyu.fi/sv/node/39" }
+      - { label: "Luisteren", url: "https://ykitesti.solki.jyu.fi/sv/node/47" }
+      - { label: "Schrijven", url: "https://ykitesti.solki.jyu.fi/sv/node/42" }
+      - { label: "Spreken", url: "https://ykitesti.solki.jyu.fi/sv/node/43" }
+  - id: swedex-a2b1
+    name: Swedex A2B1
+    level: A2 en B1
+    text: "Algemeen examen lezen, luisteren, schrijven en spreken. Het lastigste deel van dit examen hoort bij B1, de stof van de vervolgsite."
+    note: "Swedex stopt: na 31 december 2026 kun je dit examen niet meer doen, en een opvolger is nog niet bekend. Het proefexamen is wel goed om mee te oefenen."
+    links:
+      - { label: "Officieel proefexamen van Swedex", url: "https://www.folkuniversitetet.se/in-english/swedex-swedish-examinations/mock-exams/" }
+      - { label: "Bericht dat Swedex stopt", url: "https://www.folkuniversitetet.se/in-english/swedex-swedish-examinations/important-information/" }
+  - id: sfi
+    name: "Nationella prov, sfi kurs B, C och D"
+    level: beginners en verder
+    text: "Voorbeeldopgaven bij de landelijke toetsen van sfi, het Zweeds voor volwassen immigranten in Zweden."
+    note: "Losse opgaven, geen hele toetsen. De sfi-cursussen zijn niet officieel aan een ERK-niveau gekoppeld. Voor kurs A bestaat geen toets."
+    links:
+      - { label: "Voorbeeldopgaven (onder „Gamla prov för komvux i sfi”)", url: "https://www.skolverket.se/prov-och-bedomning/nationella-prov/bestall-nationella-prov/gamla-nationella-prov" }
+
+# One entry per level, the lowest first; an exam names its level. skill: read | listen | language | write.
+# points: checked against the questions. words: the length asked for. compare: shown beside the score, only as a guide.
+# tips: what to look for when rereading your own text; the app gives no score and asks for none (docs/mock-exam.md).
+levels:
+  - id: a1
+    name: A1
+    intro: "Eigen opzet, want een apart officieel A1-examen Zweeds hebben we niet gevonden. Voor wie de hoofdstukken tot en met 6 heeft gedaan."
+    judged: "Bij veel taalexamens moet je elk onderdeel apart halen. Kijk dus naar elk onderdeel."
+    parts:
+      - id: lasa
+        skill: read
+        title: Läsa
+        nl: lezen
+        minutes: 25
+        points: 20
+        compare: &a1 "Onze richtlijn: vanaf 12 van de 20 punten kun je verder met hoofdstuk 7 en later. Heb je er minder, herhaal dan eerst de hoofdstukken hieronder. Deze grens is een schatting, geen officiële norm."
+        intro: "Drie delen: berichten, bordjes en een tekst. Bij een open vraag schrijf je een kort antwoord; een kleine spelfout telt niet mee."
+      - id: hora
+        skill: listen
+        title: Höra
+        nl: luisteren
+        minutes: 20
+        points: 20
+        compare: *a1
+        intro: "Vier delen. Lees eerst de vragen en start dan zelf het geluid. Doe je het met tijd, dan hoor je alles twee keer en deel 4 drie keer. Is het te snel? Kies dan een lager tempo."
+      - id: skriva
+        skill: write
+        title: Skriva
+        nl: schrijven
+        minutes: 20
+        words: [40, 60]
+        intro: "Eén korte mail van 40 tot 60 woorden, zonder woordenboek. De app geeft geen cijfer. Na het inleveren zie je een voorbeeldtekst en waar je bij het nalezen op kunt letten."
+      - id: sprak
+        skill: language
+        title: Språk
+        nl: grammatica en woorden
+        minutes: 15
+        points: 20
+        extra: true
+        intro: "Extra onderdeel: twintig vragen die laten zien welke uitleg je nog eens moet lezen."
+    tips:
+      - "Staat alles erin wat de opdracht vraagt: wie je bent, je familie, wat je graag doet en een vraag aan Maja?"
+      - "Heeft je mail 40 tot 60 woorden, met een begroeting en een afsluiting?"
+      - "Staat het werkwoord op plaats 2, ook als de zin met een tijd begint (På fritiden läser jag …)?"
+      - "Staat er bij elk werkwoord iemand die het doet: jag, du, vi?"
+      - "Kloppen „en” en „ett”, en de meervouden (två bröder)?"
+  - id: a2
+    name: A2
+    intro: "Eigen opzet, met soorten vragen die ook in Swedex A2B1 voorkomen. Voor wie de hoofdstukken tot en met 12 heeft gedaan."
+    judged: "Bij veel taalexamens moet je elk onderdeel apart halen. Kijk dus naar elk onderdeel."
+    parts:
+      - id: lasa
+        skill: read
+        title: Läsa
+        nl: lezen
+        minutes: 40
+        points: 25
+        compare: &a2 "Onze richtlijn: vanaf 15 van de 25 punten kun je verder met de vervolgsite (B1). Heb je er minder, herhaal dan eerst de hoofdstukken hieronder. Deze grens is een schatting, geen officiële norm."
+        intro: "Vier delen: mails, advertenties, een verhaal en informatie. Bij een open vraag schrijf je een kort antwoord; een kleine spelfout telt niet mee."
+      - id: hora
+        skill: listen
+        title: Höra
+        nl: luisteren
+        minutes: 25
+        points: 25
+        compare: *a2
+        intro: "Vier delen. Lees eerst de vragen en start dan zelf het geluid. Doe je het met tijd, dan hoor je alles twee keer en deel 4 drie keer."
+      - id: skriva
+        skill: write
+        title: Skriva
+        nl: schrijven
+        minutes: 30
+        words: [80, 100]
+        intro: "Eén mail van 80 tot 100 woorden, zonder woordenboek. De app geeft geen cijfer. Na het inleveren zie je een voorbeeldtekst en waar je bij het nalezen op kunt letten."
+      - id: sprak
+        skill: language
+        title: Språk
+        nl: grammatica en woorden
+        minutes: 15
+        points: 20
+        extra: true
+        intro: "Extra onderdeel: twintig vragen die laten zien welke uitleg je nog eens moet lezen."
+    tips:
+      - "Staat alles erin wat de opdracht vraagt: bedanken, het leukste, de reis naar huis en een uitnodiging met een dag?"
+      - "Heeft je mail 80 tot 100 woorden, met een begroeting en een afsluiting?"
+      - "Vertel je over het weekend in de verleden tijd (var, åkte, träffade)?"
+      - "Verbind je zinnen met woorden als för, men, så, eftersom en sedan?"
+      - "Staat het werkwoord op plaats 2 in de hoofdzin, en inte vóór het werkwoord in de bijzin?"
+      - "Kloppen „en” en „ett”, en de uitgang van het bijvoeglijk naamwoord (en trevlig helg, ett trevligt hus)?"

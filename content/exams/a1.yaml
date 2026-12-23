@@ -1,0 +1,287 @@
+# Mock exam A1: chapters 1–6. All texts, people and places are our own and made up. Format: docs/mock-exam.md.
+id: a1
+level: a1
+title: Proefexamen A1
+parts:
+  lasa:
+    - id: l1
+      title: Del 1 · Tre meddelanden
+      instruction: "Lees de berichten. Klopt de zin (rätt) of niet (fel)?"
+      blocks:
+        - title: "Hej från Umeå"
+          chapters: [1, 4]
+          text: |
+            Hej Sofie!
+
+            Nu bor jag i Umeå. Jag har en liten lägenhet nära centrum. Jag läser svenska på förmiddagen, och på kvällen arbetar jag på ett kafé. Min bror Tom bor också i Sverige, men han bor i Lund. Det är långt från Umeå! Vi pratar i telefon varje söndag.
+
+            Kram, Eva
+          items:
+            - { id: l1-1, type: truefalse, statement: "Eva läser svenska på kvällen.", answer: false, explain: "Ze leert Zweeds „på förmiddagen” (’s ochtends). ’s Avonds werkt ze." }
+            - { id: l1-2, type: truefalse, statement: "Eva har ett jobb.", answer: true, explain: "„På kvällen arbetar jag på ett kafé”: ze werkt in een café." }
+            - { id: l1-3, type: truefalse, statement: "Eva och Tom bor i samma stad.", answer: false, explain: "Eva woont in Umeå en Tom in Lund. „Samma stad” = dezelfde stad." }
+        - title: "Lördag"
+          chapters: [2, 3]
+          text: |
+            Hej Ali!
+
+            Vill du spela fotboll på lördag? Vi börjar klockan tio och slutar klockan halv tolv. Efter matchen äter vi lunch hemma hos mig. Du behöver inte ta med något, jag har mat hemma. Men kom inte för sent!
+
+            Hälsningar, Johan
+          items:
+            - { id: l1-4, type: truefalse, statement: "De ska spela fotboll före lunch.", answer: true, explain: "Ze spelen van tien uur tot half twaalf en lunchen daarna („efter matchen”)." }
+            - { id: l1-5, type: truefalse, statement: "Ali måste ta med mat.", answer: false, explain: "„Du behöver inte ta med något”: hij hoeft niets mee te nemen." }
+        - title: "Tack för i går!"
+          chapters: [4, 5]
+          text: |
+            Hej Karin!
+
+            Tack för i går! Maten var jättegod, och din man är så trevlig. Vi tog bussen hem, men den var sen, så vi kom hem först klockan ett. I dag är jag trött! Jag glömde min mobil hos dig. Kan jag hämta den i kväll efter jobbet?
+
+            Hälsningar, Lisa
+          items:
+            - { id: l1-6, type: truefalse, statement: "Lisa var hemma hos Karin i går.", answer: true, explain: "Ze bedankt voor gisteren, voor het eten, en haar telefoon ligt „hos dig” (bij jou)." }
+            - { id: l1-7, type: truefalse, statement: "Lisa åkte bil hem.", answer: false, explain: "„Vi tog bussen hem”: ze gingen met de bus." }
+            - { id: l1-8, type: truefalse, statement: "Lisas mobil är hemma hos Karin.", answer: true, explain: "„Jag glömde min mobil hos dig.” Vanavond wil ze hem ophalen." }
+    - id: l2
+      title: Del 2 · Skyltar och annonser
+      instruction: "Lees de korte teksten en kies het goede antwoord."
+      blocks:
+        - title: "På dörren till affären"
+          chapters: [1, 2]
+          text: |
+            **Öppet**
+
+            Måndag–fredag 9–18
+
+            Lördag 10–15
+
+            Söndag stängt
+          items:
+            - { id: l2-1, type: mc, prompt: "När kan du inte handla här?", options: ["På måndag klockan tio.", "På fredag klockan fem.", "På söndag klockan elva.", "På lördag klockan ett."], answer: 2, explain: "Op zondag is de winkel dicht („stängt”). Vrijdag om vijf uur is hij nog open, tot 18 uur." }
+        - title: "Till salu"
+          chapters: [6]
+          text: |
+            **Cykel till salu!**
+
+            Röd damcykel, tre år gammal. 900 kronor. Ring Maria efter klockan 17.
+          items:
+            - { id: l2-2, type: mc, prompt: "Vad vill Maria?", options: ["Hon vill sälja sin cykel.", "Hon vill köpa en cykel.", "Hon vill låna en cykel.", "Hon vill hitta sin cykel."], answer: 0, explain: "„Till salu” = te koop. Maria verkoopt haar fiets voor 900 kronen." }
+        - title: "På stationen"
+          chapters: [6]
+          text: |
+            **Tåget till Göteborg klockan 14.10 är 25 minuter sent.**
+
+            Tåget går från spår 3.
+          items:
+            - { id: l2-3, type: mc, prompt: "När går tåget?", options: ["Klockan 14.10.", "Klockan 14.25.", "Klockan 14.13.", "Klockan 14.35."], answer: 3, explain: "De trein van 14.10 uur heeft 25 minuten vertraging: 14.35 uur." }
+        - title: "I trapphuset"
+          chapters: [2, 4]
+          text: |
+            **Hej grannar!**
+
+            På lördag fyller jag 30 år, och jag har fest hemma. Vi spelar musik till klockan ett. Kom gärna in och ta en bit tårta!
+
+            Peter, tredje våningen
+          items:
+            - { id: l2-4, type: mc, prompt: "Varför skriver Peter till grannarna?", options: ["Han har flyttat till huset.", "Han ska ha fest på lördag.", "Han tycker inte om musik.", "Han kan inte sova på natten."], answer: 1, explain: "Hij wordt dertig, geeft zaterdag een feest en waarschuwt voor de muziek." }
+        - title: "Språkkafé"
+          chapters: [3]
+          text: |
+            **Prata svenska med oss!**
+
+            Varje onsdag 18–19.30 på biblioteket. Det kostar ingenting, och alla är välkomna. Kaffe finns.
+          items:
+            - { id: l2-5, type: mc, prompt: "Vad kan du göra på biblioteket på onsdagar?", options: ["Låna svenska filmer.", "Köpa billiga böcker.", "Lära dig att laga mat.", "Träffa andra och prata."], answer: 3, explain: "„Prata svenska med oss!”: je praat er samen Zweeds. Het is gratis („kostar ingenting”)." }
+        - title: "På kontoret"
+          chapters: [2, 5]
+          text: |
+            **Hej!**
+
+            Hissen fungerar inte i dag. Ta trappan! I morgon kommer en man och lagar hissen.
+          items:
+            - { id: l2-6, type: mc, prompt: "Vad ska du göra i dag?", options: ["Vänta på hissen.", "Gå i trappan.", "Ringa en man.", "Laga hissen."], answer: 1, explain: "De lift („hissen”) doet het niet: neem de trap („ta trappan”)." }
+    - id: l3
+      title: Del 3 · En text
+      instruction: "Lees de tekst en antwoord kort, met 1 tot 4 woorden."
+      blocks:
+        - title: "Annas dag"
+          chapters: [2, 3, 4]
+          text: |
+            Anna är 34 år och kommer från Polen. Hon har bott i Sverige i två år. Nu bor hon i Örebro med sin man Marek och deras dotter Lena. Lena är sex år.
+
+            Anna är sjuksköterska och arbetar på ett stort sjukhus. Hon går upp klockan halv sex och dricker en kopp te. Hon äter inte frukost hemma, för hon äter på jobbet. Sedan cyklar hon till sjukhuset. Marek går med Lena till skolan klockan åtta.
+
+            På kvällen lagar Marek ofta mat, och Anna läser en bok för Lena. På tisdagar sjunger Anna i en kör. Det tycker hon mycket om, för där har hon många svenska vänner. Förra veckan sjöng de på en skola, och Marek och Lena var där och lyssnade.
+          items:
+            - id: l3-1
+              type: gap
+              text: "Var kommer Anna ifrån? ___"
+              gaps: [{ lenient: true, answers: ["Polen", "[{Hon |Anna }{kommer |är }]{från|ifrån} Polen"] }]
+              explain: "„Anna är 34 år och kommer från Polen.”"
+            - id: l3-2
+              type: gap
+              text: "Hur gammal är Lena? ___"
+              gaps: [{ lenient: true, answers: ["sex år", "[{Hon är |Lena är }]{sex|6}[ år[ gammal]]"] }]
+              explain: "„Lena är sex år.” Anna zelf is 34."
+            - id: l3-3
+              type: gap
+              text: "Vad arbetar Anna som? ___"
+              gaps: [{ lenient: true, answers: ["sjuksköterska", "[{Hon |Anna }{är |arbetar som |jobbar som }]sjuksköterska", "{är|som|arbetar som|jobbar som} sjuksköterska"] }]
+              explain: "„Sjuksköterska” = verpleegkundige."
+            - id: l3-4
+              type: gap
+              text: "Hur dags går Anna upp? ___"
+              gaps: [{ lenient: true, answers: ["klockan halv sex", "[{Hon går upp |Anna går upp }][{klockan |kl |kl. }]{halv sex|halv 6|5.30|05.30|5:30|05:30}[ på morgonen]", "vid halv sex"] }]
+              explain: "„Halv sex” = half zes, 5.30 uur."
+            - id: l3-5
+              type: gap
+              text: "Hur kommer Anna till jobbet? ___"
+              gaps: [{ lenient: true, answers: ["hon cyklar", "[{Hon |Anna }]cyklar[ {dit|till jobbet|till sjukhuset}]", "[{Hon |Anna }åker ]cykel", "[{Hon |Anna }tar ]cykeln", "med {cykel|cykeln}", "på cykel"] }]
+              explain: "„Sedan cyklar hon till sjukhuset”: ze gaat met de fiets."
+            - id: l3-6
+              type: gap
+              text: "Vad gör Anna på tisdagar? ___"
+              gaps: [{ lenient: true, answers: ["sjunger i kör", "[{Hon |Anna }]sjunger[ i {kör|en kör|kören}]", "[{Hon |Anna }]är med i en kör", "[Hon är ]i [en ]kör", "sjunga[ i [en ]kör]"] }]
+              explain: "„På tisdagar sjunger Anna i en kör”: ze zingt in een koor."
+
+  hora:
+    - id: h1
+      title: Del 1 · Korta dialoger
+      instruction: "Je hoort vijf korte gesprekken. Lees eerst de vraag en start dan het geluid."
+      plays: 2
+      blocks:
+        - lines: ["Servitören: Hej! Vad får det vara?", "Kunden: En kopp kaffe, tack.", "Servitören: Vill du ha mjölk i kaffet?", "Kunden: Nej tack. Men jag tar en kanelbulle också."]
+          chapters: [1, 2]
+          items:
+            - { id: h1-1, type: mc, prompt: "Vad köper kunden?", options: ["Kaffe med mjölk.", "Kaffe och en bulle.", "Te och en bulle.", "Bara en kopp kaffe."], answer: 1, explain: "Koffie zonder melk („nej tack”), en ook een „kanelbulle” (kaneelbroodje)." }
+        - lines: ["Mikael: Hej Emma! Ska vi gå på bio i kväll?", "Emma: Åh, jag kan inte. Jag måste arbeta. Kan du i morgon?", "Mikael: Nej, i morgon är det torsdag, och då spelar jag tennis. Men på fredag kan jag.", "Emma: Fredag blir bra!"]
+          chapters: [2, 3]
+          items:
+            - { id: h1-2, type: mc, prompt: "När ska de gå på bio?", options: ["I kväll.", "I morgon.", "På torsdag.", "På fredag."], answer: 3, explain: "Vanavond werkt Emma, en morgen (donderdag) tennist Mikael. Het wordt vrijdag." }
+        - lines: ["Kunden: Ursäkta, vad kostar den blå tröjan?", "Expediten: Den kostar 300 kronor.", "Kunden: Oj, det är dyrt. Och den gröna?", "Expediten: Den gröna kostar 200.", "Kunden: Bra, då tar jag den."]
+          chapters: [6]
+          items:
+            - { id: h1-3, type: mc, prompt: "Vad betalar kunden?", options: ["200 kronor.", "300 kronor.", "500 kronor.", "100 kronor."], answer: 0, explain: "De blauwe trui kost 300 kronen. De klant neemt de groene, voor 200 kronen." }
+        - lines: ["Kvinnan: Ursäkta, var ligger banken?", "Mannen: Gå rakt fram och sedan till vänster. Den ligger bredvid apoteket.", "Kvinnan: Är det långt?", "Mannen: Nej, fem minuter."]
+          chapters: [1, 6]
+          items:
+            - { id: h1-4, type: mc, prompt: "Var ligger banken?", options: ["Bredvid stationen.", "Till höger.", "Bredvid apoteket.", "Långt från centrum."], answer: 2, explain: "Rechtdoor, dan links („till vänster”); de bank ligt naast de apotheek („bredvid apoteket”)." }
+        - lines: ["Sara: Hej Omar! Var har du varit i dag?", "Omar: Jag har varit hemma hela dagen. Min son är sjuk.", "Sara: Oj då! Har han varit hos läkaren?", "Omar: Nej, han är bara lite förkyld. Nu sover han."]
+          chapters: [4, 5]
+          items:
+            - { id: h1-5, type: mc, prompt: "Varför har Omar varit hemma?", options: ["Han är sjuk.", "Hans son är sjuk.", "Han har semester.", "Han har sovit för länge."], answer: 1, explain: "„Min son är sjuk”: Omars zoon is verkouden. Omar zelf is niet ziek." }
+    - id: h2
+      title: Del 2 · Meddelanden
+      instruction: "Je hoort vier berichten. Kies het goede antwoord."
+      plays: 2
+      blocks:
+        - say: "Hej, det är mamma! Jag är i affären nu. Vi har bröd och ost hemma, men vi har ingen mjölk. Vill du ha något mer? Ring mig!"
+          chapters: [4]
+          items:
+            - { id: h2-1, type: mc, prompt: "Vad finns inte hemma?", options: ["Mjölk.", "Bröd.", "Ost.", "Kaffe."], answer: 0, explain: "„Vi har ingen mjölk”: er is geen melk. Brood en kaas zijn er wel." }
+        - say: "Tåget till Malmö går klockan tjugo över nio från spår fem. Tåget stannar i Linköping och i Lund."
+          chapters: [6]
+          items:
+            - { id: h2-2, type: mc, prompt: "Hur dags går tåget?", options: ["8.40.", "9.05.", "9.20.", "9.40."], answer: 2, explain: "„Tjugo över nio” = twintig over negen. Vijf is het nummer van het spoor." }
+        - say: "Hej, du har ringt till tandläkaren. Vi har stängt nu. Vi har öppet måndag till torsdag från klockan åtta till klockan fem. Ring igen då. Tack!"
+          chapters: [2]
+          items:
+            - { id: h2-3, type: mc, prompt: "När har tandläkaren stängt?", options: ["På måndag.", "På tisdag.", "På torsdag.", "På fredag."], answer: 3, explain: "Open van maandag tot en met donderdag, dus op vrijdag dicht." }
+        - say: "Hej Per, det är Åsa. Jag kan tyvärr inte äta lunch med dig i dag. Jag har ett möte på jobbet. Men kan vi ta en fika klockan tre? Hej då!"
+          chapters: [2, 3]
+          items:
+            - { id: h2-4, type: mc, prompt: "Vad vill Åsa göra?", options: ["Äta lunch med Per.", "Ha ett möte med Per.", "Fika med Per.", "Äta middag med Per."], answer: 2, explain: "De lunch gaat niet door omdat ze een vergadering heeft. Ze stelt voor om drie uur te „fika” (koffie met iets lekkers)." }
+    - id: h3
+      title: Del 3 · Ett samtal
+      instruction: "Je hoort een gesprek op een cursus. Antwoord kort, met 1 tot 4 woorden."
+      plays: 2
+      blocks:
+        - title: "På kursen"
+          lines: ["Nils: Hej! Är du ny här? Jag heter Nils.", "Fatima: Hej Nils! Ja, jag är ny. Jag heter Fatima.", "Nils: Varifrån kommer du, Fatima?", "Fatima: Jag kommer från Marocko. Men jag har bott i Sverige i fyra månader.", "Nils: Vad bra svenska du pratar! Vad gör du här i Sverige?", "Fatima: Jag är lärare, men just nu arbetar jag på en restaurang.", "Nils: Jaha! Och vad gör du på fritiden?", "Fatima: Jag tycker mycket om att simma. Jag simmar varje söndag. Och du?", "Nils: Jag spelar gitarr. Har du familj här?", "Fatima: Min syster bor här, men mina föräldrar bor i Marocko."]
+          chapters: [1, 3, 4]
+          items:
+            - { id: h3-1, type: gap, text: "Vilket land kommer Fatima från? ___", gaps: [{ lenient: true, answers: ["Marocko", "[{Hon |Fatima }{kommer |är }]från Marocko"] }], explain: "„Jag kommer från Marocko.”" }
+            - { id: h3-2, type: gap, text: "Hur länge har Fatima bott i Sverige? ___", gaps: [{ lenient: true, answers: ["i fyra månader", "[I ]{fyra|4} månader", "{Hon|Fatima} har bott {här|i Sverige} i {fyra|4} månader"] }], explain: "„I fyra månader” = vier maanden." }
+            - { id: h3-3, type: gap, text: "Var arbetar Fatima nu? ___", gaps: [{ lenient: true, answers: ["på en restaurang", "[en ]restaurang", "[{Hon |Fatima }{arbetar |jobbar }]på [en ]restaurang"] }], explain: "Ze is lerares, maar „just nu” werkt ze in een restaurant." }
+            - { id: h3-4, type: gap, text: "Vad gör Fatima varje söndag? ___", gaps: [{ lenient: true, answers: ["hon simmar", "[{Hon |Fatima }]{simmar|badar}", "[{Hon |Fatima }]går och simmar", "simma", "att simma"] }], explain: "„Jag simmar varje söndag.” Gitaar speelt Nils." }
+            - { id: h3-5, type: gap, text: "Vem i Fatimas familj bor i Sverige? ___", gaps: [{ lenient: true, answers: ["hennes syster", "[{Hennes |Fatimas |En }]syster[ bor {här|i Sverige}]", "systern", "{Hon|Fatima} har en syster {här|i Sverige}"] }], explain: "„Min syster bor här”; haar ouders („föräldrar”) wonen in Marokko." }
+    - id: h4
+      title: Del 4 · Skriv ordet
+      instruction: "Vul in wat je hoort: één woord per gat. Hier moet de spelling kloppen."
+      plays: 3
+      blocks:
+        - title: "Min helg"
+          say: "Hej! Jag ska berätta om min helg. På lördagen åkte jag till min vän Erik i Uppsala. Jag tog tåget, och resan tog en timme. Först åt vi lunch, och sedan gick vi en promenad i en stor park. På kvällen tittade vi på en film. På söndagen var jag hemma igen. Då var jag trött, och jag sov nästan hela dagen."
+          chapters: [4, 6]
+          items:
+            - id: h4-1
+              type: gap
+              text: "Hej! Jag ska berätta om min helg. På ___ åkte jag till min vän Erik i Uppsala. Jag tog tåget, och resan tog en ___. Först åt vi ___, och sedan gick vi en promenad i en stor park. På kvällen ___ vi på en film. På söndagen var jag ___ igen. Då var jag ___, och jag sov nästan hela dagen."
+              gaps:
+                - { answers: ["lördagen"], explain: "„På lördagen” = op die zaterdag. In „lördag” smelten r en d samen tot één klank, maar je schrijft ze allebei." }
+                - { answers: ["timme"], explain: "„En timme” = een uur, met dubbel m." }
+                - { answers: ["lunch"], explain: "„Äta lunch” = lunchen." }
+                - { answers: ["tittade"], explain: "„Titta” → „tittade”: verleden tijd, met dubbel t." }
+                - { answers: ["hemma"], explain: "„Hemma” = thuis (waar ben je?). „Hem” = naar huis (waarheen?)." }
+                - { answers: ["trött"], explain: "„Trött” = moe, met ö en dubbel t." }
+              explain: "Zes woorden uit het verhaal."
+
+  skriva:
+    theme: "Ett mejl till en ny vän"
+    task: |
+      Du har en ny vän i Sverige. Hon heter Maja. Skriv ett mejl till henne.
+
+      Berätta:
+
+      - vem du är och var du bor
+      - om din familj
+      - vad du tycker om att göra.
+
+      Fråga också Maja om något.
+
+      Skriv 40–60 ord. Orden kan hjälpa dig, men du behöver inte använda dem.
+    words: ["jag heter", "jag bor i", "familj", "arbetar", "på fritiden", "tycker om att", "och du?"]
+    chapters: [1, 3, 4]
+    item:
+      id: skriva-a1
+      type: free
+      prompt: "Ett mejl till en ny vän"
+      model: |
+        Hej Maja!
+
+        Jag heter Daan och är 29 år. Jag bor i Utrecht i Nederländerna och arbetar på en skola. Jag har en syster och två bröder. På fritiden tycker jag om att springa och att laga mat. Jag läser svenska varje kväll. Var bor du? Vad gör du på helgerna?
+
+        Hälsningar, Daan
+
+  sprak:
+    - id: s1
+      title: Del 1 · Välj rätt
+      instruction: "Kies het woord dat in de zin past."
+      blocks:
+        - items:
+            - { id: s1-1, type: mc, topic: presens, prompt: "Min syster ___ i Stockholm.", options: ["bo", "bor", "bodd", "bott"], answer: 1, explain: "Tegenwoordige tijd: „bor”. De vorm is bij alle personen gelijk." }
+            - { id: s1-2, type: mc, topic: v2, prompt: "I dag ___ svenska.", options: ["jag läser", "läsa jag", "jag läsa", "läser jag"], answer: 3, explain: "Het werkwoord staat op plaats 2. Na „I dag” komt dus eerst „läser” en dan „jag”." }
+            - { id: s1-3, type: mc, topic: vragen, prompt: "___ kommer du? – Från Nederländerna.", options: ["Varifrån", "Vem", "Vart", "När"], answer: 0, explain: "„Varifrån” = waarvandaan. „Vart” = waarheen." }
+            - { id: s1-4, type: mc, topic: substantiv, prompt: "Vi har ett hus. ___ är gammalt.", options: ["Husen", "En hus", "Huset", "Hus"], answer: 2, explain: "Een ett-woord krijgt -et: „ett hus” → „huset” = het huis." }
+            - { id: s1-5, type: mc, topic: modala, prompt: "Jag kan ___ gitarr.", options: ["spelar", "spela", "att spela", "spelade"], answer: 1, explain: "Na „kan”, „vill”, „ska” en „måste” staat de infinitief zonder „att”." }
+            - { id: s1-6, type: mc, topic: plural, prompt: "Jag har två ___.", options: ["bil", "bilor", "bilen", "bilar"], answer: 3, explain: "„En bil” – „två bilar”: deze groep krijgt -ar." }
+            - { id: s1-7, type: mc, topic: objekt, prompt: "Det är Anna. Känner du ___?", options: ["henne", "hon", "hennes", "honom"], answer: 0, explain: "Lijdend voorwerp: „hon” → „henne” (haar). „Hennes” = haar, bij bezit." }
+            - { id: s1-8, type: mc, topic: possessiv, prompt: "Vi har en dotter. ___ dotter heter Moa.", options: ["Vårt", "Våra", "Vår", "Oss"], answer: 2, explain: "„En dotter” → „vår dotter”. „Vårt” hoort bij een ett-woord, „våra” bij het meervoud." }
+            - { id: s1-9, type: mc, topic: inte, prompt: "Jag ___ kaffe på kvällen.", options: ["dricker inte", "inte dricker", "gör inte dricka", "inte dricka"], answer: 0, explain: "In een gewone zin staat „inte” na het werkwoord. Het Zweeds gebruikt geen hulpwerkwoord zoals het Engelse „do”." }
+            - { id: s1-10, type: mc, topic: hem-hemma, prompt: "Klockan är fem. Nu går jag ___.", options: ["hemma", "till hem", "hem", "i hem"], answer: 2, explain: "Waarheen? „Hem”. Waar? „Hemma”." }
+            - { id: s1-11, type: mc, topic: tidsprep, prompt: "Jag flyttade till Sverige för två år ___.", options: ["förra", "sedan", "innan", "efter"], answer: 1, explain: "„För … sedan” = … geleden." }
+            - { id: s1-12, type: mc, topic: ordningstal, prompt: "I dag är det den ___ maj.", options: ["tre", "treje", "trede", "tredje"], answer: 3, explain: "Een datum krijgt een rangtelwoord: „den tredje” = de derde." }
+    - id: s2
+      title: Del 2 · Skriv rätt ord
+      instruction: "Vul één woord in. Staat er een woord tussen haakjes? Zet dat in de goede vorm."
+      blocks:
+        - items:
+            - { id: s2-1, type: gap, topic: preteritum, text: "I går ___ (arbeta) jag till klockan sex.", gaps: [{ answers: ["arbetade"] }], explain: "„I går” vraagt verleden tijd: „arbeta” → „arbetade”." }
+            - { id: s2-2, type: gap, topic: starka-verb, text: "I lördags ___ (äta) vi fisk.", gaps: [{ answers: ["åt"] }], explain: "„Äta” is een sterk werkwoord: „äter – åt – ätit”." }
+            - { id: s2-3, type: gap, topic: supinum, text: "Har du ___ (köpa) mjölk?", gaps: [{ answers: ["köpt"] }], explain: "Na „har” staat het supinum: „köpa” → „köpt”." }
+            - { id: s2-4, type: gap, topic: imperativ, text: "___ (komma) hit! Maten är klar.", gaps: [{ answers: ["kom"] }], explain: "Gebiedende wijs van „komma”: „Kom!”, met één m." }
+            - { id: s2-5, type: gap, topic: tycka-om, text: "Min son tycker ___ att spela fotboll.", gaps: [{ answers: ["om"] }], explain: "„Tycka om att” + infinitief = graag doen." }
+            - { id: s2-6, type: gap, topic: transport, text: "Vi ___ tåg till Malmö i går. Resan tog fyra timmar.", gaps: [{ answers: ["{åkte|tog}"] }], explain: "„Åka tåg” = met de trein gaan; „i går”, dus „åkte”. „Ta tåg” (tog) kan ook, al zeg je dan meestal „tog tåget”." }
+            - { id: s2-7, type: gap, topic: perfekt-preteritum, text: "Jag har aldrig ___ (vara) i Norge.", gaps: [{ answers: ["varit"] }], explain: "Ervaring zonder tijdstip: „har varit”. Supinum van „vara”: „varit”." }
+            - { id: s2-8, type: gap, topic: tidsuttryck, text: "Jag börjar arbeta klockan åtta ___ morgonen.", gaps: [{ answers: ["{på|om}"] }], explain: "„På morgonen” = ’s ochtends. „Om morgonen” kan ook, maar hoor je minder." }
