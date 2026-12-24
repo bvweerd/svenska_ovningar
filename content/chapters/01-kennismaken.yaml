@@ -91,6 +91,19 @@ grammar:
 
       Op een ja/nee-vraag antwoord je met *ja* of *nej*: *Talar du finska? – Nej, jag talar inte finska.*
 
+      ### Geen: ingen of inte någon
+
+      „Geen” voor een en-woord is meestal **ingen** of **inte någon**, niet *inte en*:
+
+      - Olle köper **ingen** tidning. (Olle koopt geen krant.)
+      - Olle köper **inte någon** tidning. (Olle koopt geen krant.)
+
+      *Inte en* gebruik je normaal alleen bij een tegenstelling: *Olle köper **inte en** tidning, utan en bok.* (Olle koopt geen krant, maar een boek.)
+
+      Bij een taal of een beroep is „geen” gewoon **inte**: *Jag talar **inte** finska.* (Ik spreek geen Fins.) *Hon är **inte** lärare.* (Zij is geen lerares.)
+
+      Bij een ett-woord en in het meervoud verandert *ingen*: dat leer je in hoofdstuk 8.
+
   - id: pronomen
     title: Persoonlijke voornaamwoorden
     summary: "*jag, du, han, hon, den, det, vi, ni, de*. Voor dingen gebruik je **den** (en-woord) of **det** (ett-woord)."
