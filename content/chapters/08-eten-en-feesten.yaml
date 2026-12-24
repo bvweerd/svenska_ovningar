@@ -661,7 +661,7 @@ vocab:
   - { sv: "en efterrätt", nl: "een toetje, een dessert", def: "efterrätten", pl: "efterrätter", plDef: "efterrätterna", alt: ["en dessert"], ex: "Vad vill du ha till **{efterrätt|dessert}**?", exNl: "Wat wil je als toetje?" }
   - { sv: "att tycka", nl: "vinden (mening)", ex: "Vad **tycker** du om maten?", exNl: "Wat vind je van het eten?" }
   - { sv: "att tro", nl: "denken, geloven (vermoeden)", ex: "Jag **tror** att restaurangen är stängd idag.", exNl: "Ik denk dat het restaurant vandaag dicht is." }
-  - { sv: "att tänka", nl: "nadenken, van plan zijn", note: "Denken aan: tänka på.", ex: "Jag **tänker** baka en tårta.", exNl: "Ik ben van plan een taart te bakken." }
+  - { sv: "att tänka", nl: "nadenken, van plan zijn", note: "„Tänka” met een infinitief is van plan zijn: jag tänker baka. Denken aan: tänka på.", ex: "Jag **tänker** baka en tårta.", exNl: "Ik ben van plan een taart te bakken." }
   - { sv: "att smaka", nl: "proeven, smaken", ex: "**Smaka** på soppan!", exNl: "Proef de soep eens!" }
   - { sv: "att baka", nl: "bakken", ex: "Vi **bakade** kanelbullar igår.", exNl: "We bakten gisteren kaneelbroodjes." }
   - { sv: "att beställa", nl: "bestellen", ex: "Jag skulle vilja **beställa** en pizza.", exNl: "Ik zou graag een pizza willen bestellen." }
