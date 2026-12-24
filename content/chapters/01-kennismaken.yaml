@@ -874,7 +874,7 @@ vocab:
   - { sv: "ett yrke", nl: "een beroep", def: "yrket", pl: "yrken", plDef: "yrkena", ex: "Vad har du för **yrke**?", exNl: "Wat is je beroep?" }
   - { sv: "en vän", nl: "een vriend, een vriendin", def: "vännen", pl: "vänner", ex: "Olle är en bra **vän**.", exNl: "Olle is een goede vriend." }
   - { sv: "en kurs", nl: "een cursus", def: "kursen", pl: "kurser", plDef: "kurserna", ex: "Fleur går en **kurs** i svenska.", exNl: "Fleur volgt een cursus Zweeds." }
-  - { sv: "en holländare", nl: "een Nederlander", def: "holländaren", pl: "holländare", alt: ["en nederländare"], ex: "Bram är **{holländare|nederländare}**.", exNl: "Bram is Nederlander." }
+  - { sv: "en holländare", nl: "een Nederlander", def: "holländaren", pl: "holländare", plDef: "holländarna", alt: ["en nederländare"], note: "Ook goed is „en nederländare”. Let op: „Nederländerna” is het land (Nederland), niet de persoon.", ex: "Bram är **{holländare|nederländare}**.", exNl: "Bram is Nederlander.", tips: [{ match: ["Nederländerna", "Holland"], tip: "Dat is het land (Nederland). Hier gaat het om de persoon: een Nederlander." }, { match: ["nederländsk", "holländsk"], retry: true, tip: "Dat is goed Zweeds, maar het betekent „Nederlands” (bijvoeglijk naamwoord). Hier zoeken we het woord voor de persoon: een Nederlander." }] }
   - { sv: "en svensk", nl: "een Zweed", def: "svensken", pl: "svenskar", ex: "Hon pratar som en **svensk**.", exNl: "Zij praat als een Zweed." }
   - { sv: "en kvinna", nl: "een vrouw", def: "kvinnan", pl: "kvinnor", ex: "Vem är **kvinnan** i köket?", exNl: "Wie is de vrouw in de keuken?" }
   - { sv: "ett företag", nl: "een bedrijf", def: "företaget", pl: "företag", plDef: "företagen", ex: "Vad heter **företaget**?", exNl: "Hoe heet het bedrijf?" }
