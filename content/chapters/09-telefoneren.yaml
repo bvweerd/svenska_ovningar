@@ -658,11 +658,11 @@ vocab:
   - { sv: "tyvärr", nl: "helaas", ex: "**Tyvärr** kan jag inte komma.", exNl: "Helaas kan ik niet komen." }
   - { sv: "vi hörs", nl: "we spreken elkaar (nog)", ex: "Tack för samtalet, **vi hörs**!", exNl: "Bedankt voor het gesprek, we spreken elkaar!" }
   - { sv: "hallå", nl: "hallo (aan de telefoon)", ex: "**{Hallå|Hej}**, det är Fleur.", exNl: "Hallo, met Fleur." }
-  - { sv: "tydligt", nl: "duidelijk", ex: "Han pratar alltid väldigt **tydligt**.", exNl: "Hij praat altijd heel duidelijk." }
-  - { sv: "långsamt", nl: "langzaam", ex: "Kan du prata **långsamt**? Jag förstår inte.", exNl: "Kun je langzaam praten? Ik begrijp het niet." }
+  - { sv: "tydligt", nl: "duidelijk", alt: ["tydlig"], note: "Zeg je hoe iemand iets doet, dan is het tydligt: hon pratar tydligt. Bij een en-woord is het tydlig: en tydlig bild, bilden är tydlig.", tips: [{ match: "tydlig", tip: "Het woord zegt hier hoe iets gaat of hoe iemand iets doet. Dan krijgt het een -t." }], ex: "Han pratar alltid väldigt **tydligt**.", exNl: "Hij praat altijd heel duidelijk." }
+  - { sv: "långsamt", nl: "langzaam", alt: ["långsam", "sakta"], note: "Zeg je hoe iemand iets doet, dan is het långsamt: hon pratar långsamt. Bij een en-woord is het långsam: en långsam dator, datorn är långsam.", tips: [{ match: "långsam", tip: "Het woord zegt hier hoe iets gaat of hoe iemand iets doet. Dan krijgt het een -t." }], ex: "Kan du prata **{långsamt|sakta}**? Jag förstår inte.", exNl: "Kun je langzaam praten? Ik begrijp het niet." }
   - { sv: "igen", nl: "opnieuw, weer", ex: "Kan du ringa **igen** imorgon?", exNl: "Kun je morgen opnieuw bellen?" }
   - { sv: "direkt", nl: "meteen, direct", ex: "Jag ringer dig **{direkt|genast}**.", exNl: "Ik bel je meteen." }
-  - { sv: "dåligt", nl: "slecht", ex: "Jag hör dig väldigt **dåligt**.", exNl: "Ik hoor je heel slecht." }
+  - { sv: "dåligt", nl: "slecht", alt: ["dålig"], note: "Zeg je hoe iets gaat, dan is het dåligt: jag hör dåligt. Bij een en-woord is het dålig: en dålig film, filmen är dålig.", tips: [{ match: "dålig", tip: "Het woord zegt hier hoe iets gaat of hoe iemand iets doet. Dan krijgt het een -t." }], ex: "Jag hör dig väldigt **dåligt**.", exNl: "Ik hoor je heel slecht." }
   - { sv: "att använda", nl: "gebruiken", ex: "Jag **använder** datorn varje dag på jobbet.", exNl: "Ik gebruik de computer elke dag op mijn werk." }
   - { sv: "att försöka", nl: "proberen", ex: "Jag **försöker** lära mig svenska.", exNl: "Ik probeer Zweeds te leren." }
   - { sv: "att hända", nl: "gebeuren", ex: "Vad **hände** sedan?", exNl: "Wat gebeurde er toen?" }
