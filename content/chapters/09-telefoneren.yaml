@@ -683,7 +683,7 @@ vocab:
   - { sv: "en länk", nl: "een link", def: "länken", pl: "länkar", plDef: "länkarna", ex: "Jag skickar **länken** till dig på sms.", exNl: "Ik stuur je de link per sms." }
   - { sv: "en bild", nl: "een afbeelding, een foto", alt: ["ett foto"], def: "bilden", pl: "bilder", plDef: "bilderna", ex: "Wilma skickade en **bild** från stranden.", exNl: "Wilma stuurde een foto van het strand." }
   - { sv: "ett program", nl: "een programma", def: "programmet", pl: "program", plDef: "programmen", ex: "Vilket **program** använder du för mejl?", exNl: "Welk programma gebruik je voor e-mail?" }
-  - { sv: "ett nät", nl: "een net", note: "Nätet is ook: het internet.", def: "nätet", pl: "nät", plDef: "näten", ex: "Jag läste om det på **{nätet|internet}**.", exNl: "Ik heb erover gelezen op internet." }
+  - { sv: "ett nät", nl: "een net", note: "Nätet is ook: het internet.", def: "nätet", pl: "nät", plDef: "näten", ex: "Jag läste om det på **{nätet|internet}**.", exNl: "Ik heb erover gelezen op het internet." }
   - { sv: "en sida", nl: "een pagina; een kant", def: "sidan", pl: "sidor", plDef: "sidorna", ex: "Boken har trehundra **sidor**.", exNl: "Het boek heeft driehonderd bladzijden." }
   - { sv: "en fil", nl: "een bestand (op de computer)", def: "filen", pl: "filer", plDef: "filerna", ex: "Kan du skicka **filen** igen? Jag kan inte öppna den.", exNl: "Kun je het bestand nog eens sturen? Ik kan het niet openen." }
   - { sv: "en kod", nl: "een code", def: "koden", pl: "koder", plDef: "koderna", ex: "Du får en **kod** i ett sms.", exNl: "Je krijgt een code in een sms." }
