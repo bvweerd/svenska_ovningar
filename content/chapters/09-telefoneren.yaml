@@ -618,7 +618,7 @@ vocab:
   - { sv: "en tid", nl: "een afspraak (bij dokter e.d.), een tijd", def: "tiden", pl: "tider", plDef: "tiderna", ex: "Jag vill boka en **tid** hos tandläkaren.", exNl: "Ik wil een afspraak maken bij de tandarts." }
   - { sv: "att ringa", nl: "bellen", ex: "Jag **ringde** dig tre gånger igår.", exNl: "Ik belde je gisteren drie keer." }
   - { sv: "att svara", nl: "antwoorden, opnemen", ex: "Varför **svarar** du inte?", exNl: "Waarom neem je niet op?" }
-  - { sv: "att skicka", nl: "sturen", ex: "Kan du **skicka** adressen till mig?", exNl: "Kun je mij het adres sturen?" }
+  - { sv: "att skicka", nl: "sturen (een bericht, een pakje)", ex: "Kan du **skicka** adressen till mig?", exNl: "Kun je mij het adres sturen?" }
   - { sv: "att glömma", nl: "vergeten", ex: "Jag har **glömt** hans nummer.", exNl: "Ik ben zijn nummer vergeten." }
   - { sv: "att undra", nl: "zich afvragen", ex: "Jag **undrar** om du kan komma imorgon.", exNl: "Ik vraag me af of je morgen kunt komen." }
   - { sv: "att fråga", nl: "vragen", ex: "Hon **frågar** när tåget går.", exNl: "Zij vraagt wanneer de trein vertrekt." }

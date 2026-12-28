@@ -666,7 +666,7 @@ vocab:
   - { sv: "en avgång", nl: "een vertrek (van trein, bus, vlucht)", def: "avgången", pl: "avgångar", plDef: "avgångarna", ex: "Nästa **avgång** är klockan tio.", exNl: "Het volgende vertrek is om tien uur." }
   - { sv: "en tidtabell", nl: "een dienstregeling", def: "tidtabellen", pl: "tidtabeller", ex: "Titta i **tidtabellen**!", exNl: "Kijk in de dienstregeling!" }
   - { sv: "en spårvagn", nl: "een tram", def: "spårvagnen", pl: "spårvagnar", ex: "Vi tar **spårvagnen** till centrum.", exNl: "We nemen de tram naar het centrum." }
-  - { sv: "en taxi", nl: "een taxi", def: "taxin", pl: ["taxi", "taxibilar"], ex: "Vi tar en **taxi** till hotellet.", exNl: "We nemen een taxi naar het hotel." }
+  - { sv: "en taxi", nl: "een taxi", def: "taxin", pl: "taxibilar", plDef: "taxibilarna", note: "Het meervoud is taxibilar, van en taxibil.", ex: "Vi tar en **taxi** till hotellet.", exNl: "We nemen een taxi naar het hotel." }
   - { sv: "en väg", nl: "een weg", def: "vägen", pl: "vägar", ex: "Kan du visa mig **vägen**?", exNl: "Kun je me de weg wijzen?" }
   - { sv: "en gata", nl: "een straat", def: "gatan", pl: "gator", ex: "Hotellet ligger på den här **gatan**.", exNl: "Het hotel ligt in deze straat." }
   - { sv: "en turist", nl: "een toerist", def: "turisten", pl: "turister", ex: "På sommaren kommer många **turister** till Visby.", exNl: "In de zomer komen er veel toeristen naar Visby." }
