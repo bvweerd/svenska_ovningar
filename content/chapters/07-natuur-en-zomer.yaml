@@ -270,7 +270,7 @@ sections:
           - { id: 93uj, type: gap, text: "Här får man inte bada. Det är ___.", gaps: [{ answers: ["förbjudet"], options: ["förbjudet", "tillåtet", "torrt", "tyst"], feedback: [{ match: "tillåtet", tip: "Je mag hier níet zwemmen: dan is het verboden (förbjudet), niet toegestaan." }] }] }
           - { id: wmyu, type: gap, text: "– Får man tälta här? – Ja, det är ___ att tälta en natt.", gaps: [{ answers: ["tillåtet"], options: ["tillåtet", "förbjudet", "torrt", "milt"], feedback: [{ match: "förbjudet", tip: "Het antwoord is ja: dan is het toegestaan (tillåtet)." }] }] }
           - { id: w8t6, type: gap, text: "Någon har lämnat ___ på stranden. Vi tar med det hem.", gaps: [{ answers: ["skräp"], options: ["skräp", "regler", "skyltar", "landskap"] }] }
-          - { id: 3yxa, type: gap, text: "Vi får inte tälta på deras ___, för där bor en familj.", gaps: [{ answers: ["tomt"], options: ["tomt", "kust", "äng", "skugga"] }] }
+          - { id: 3yxa, type: gap, text: "Det bor en familj i huset, så vi får inte tälta på deras ___.", gaps: [{ answers: ["tomt"], options: ["tomt", "kust", "gren", "skugga"] }] }
           - { id: h64e, type: gap, text: "Spela inte musik så högt, du ___ grannarna!", gaps: [{ answers: ["stör"], options: ["stör", "skadar", "respekterar", "njuter"] }] }
           - { id: hjyc, type: gap, text: "Kör inte bil i skogen, du kan ___ marken.", gaps: [{ answers: ["skada"], options: ["skada", "störa", "respektera", "tälta"] }] }
           - { id: j7fj, type: gap, text: "Djuren bor i skogen, så vi måste ___ dem.", gaps: [{ answers: ["respektera"], options: ["respektera", "skada", "störa", "plocka"] }] }
