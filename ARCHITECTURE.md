@@ -48,7 +48,9 @@ these two; `tests/items.test.js` demands both. Checking itself is in `core/check
 - Correct before it was due: no change. Remembered much longer than the interval: moves on at once.
 - The daily goal is what is due, at most 60 (`DAILY_GOAL`), mixed over topics, lowest box first.
 - All questions about one word share one card (`srsKey`: `<chapter>/woord/<word>`); the form that was not practised for
-  longest comes up. Recognition only ("Wat betekent het?") comes only if there is nothing else.
+  longest comes up. Recognition only ("Wat betekent het?") comes only if there is nothing else. The same holds from
+  chapter 7 (`DEF_RULE_FROM`) for the definite form of words that follow the rule (`lastResort`); exceptions
+  (*nyckeln*, *fönstret*, *rummet*) do come back.
 - Old progress is converted and a backlog spread over the coming days (`migrateSrs`, `SPREAD`).
 - Placement test per chapter: 15 questions; correct ones go to box 4, and exercises whose topics were all correct are
   marked.
