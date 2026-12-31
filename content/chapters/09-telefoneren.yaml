@@ -487,7 +487,7 @@ sections:
                 answers:
                   - "[Nej, ]{Olle|han} {sa|berättade} att hon inte var {där|här|inne|på kontoret|på jobbet}."
                 feedback:
-                  - { contains: ["att hon var inte", "att hon är inte"], tip: "In een bijzin (na *att*) staat *inte* vóór het werkwoord: *att hon inte var där*." }
+                  - { contains: ["att hon var inte", "att hon är inte"], tip: "Als losse zin is het *hon var inte där*. Maar na *att* begint een bijzin, en daar staat *inte* vóór het werkwoord: *att hon inte var där*." }
                   - { contains: ["att var hon", "att är hon"], tip: "Na *att* komt eerst het onderwerp, dan het werkwoord: *att hon inte var …*" }
                   - { contains: "att hon inte är", tip: "Je vertelt over toen: *att hon inte var där*." }
                   - { contains: ["sägde", "sagde", "olle sagt"], tip: "*säga* in de verleden tijd: *sa* (of *sade*)." }
