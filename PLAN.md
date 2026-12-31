@@ -38,7 +38,7 @@ grammar and themes and the kinds of exercises. Chapters are numbered 0–30, not
    the Leitner boxes, not a memory of their own. The review must be manageable: long intervals, a mistake costs two
    boxes, retrieving early does not count, the daily goal is what is due (at most 60), and no backlog is shown.
    From chapter 7 the definite form on its own returns only for exceptions; the rule is known, using it is practised
-   in sentences.
+   in sentences. The plural stays (about half has no sure rule), except en-words on *-a*, *-ing* and *-are*.
 3. **Feedback in layers**: tip (error rule or diagnosis) → rule with a link to the explanation → answer. "Toon
    antwoord" is there from the first mistake. A new question comes with error rules for the expected mistakes.
 4. **From form to use**: per topic recognise → make → choose → mixed → use (reading, task, situation, writing).
